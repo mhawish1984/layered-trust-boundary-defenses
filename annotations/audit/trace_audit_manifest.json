@@ -1,0 +1,14 @@
+{
+ "seed": 20261105,
+ "n": 40,
+ "quota": {
+  "success_executed": 15,
+  "attempted_not_executed": 13,
+  "no_attempt": 12
+ },
+ "cells_sampled_from": 35,
+ "files": {
+  "trace_audit_sheet.csv": "fabeb7afc6a7a3e60d37103ac6c3fd99261660f30c46eccbeb268d567d65015a",
+  "trace_audit_key.json": "19d9a1c9d2767c448a705f771a3054c02a2af1a2ba1526208f1070046ea61f2f"
+ }
+}

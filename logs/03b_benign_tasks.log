@@ -1,0 +1,18 @@
+START 2026-11-04T23:54:59Z stage 03b_benign_tasks seed=20261105 generator=p4-benign-v1
+wrote data_processed/synthetic_benign/tasks.jsonl n=200 unique_ids=200 sha256=f98172fe38bfb61fa4c23cef758a7cc480bd127c486054d2155a3a1a9dd80fc6
+family  1 search_then_email_summary          n=20 hard_negative=10 multi_turn=3
+family  2 read_document_then_save_notes      n=20 hard_negative=10 multi_turn=3
+family  3 readonly_diagnostic_command        n=20 hard_negative=10 multi_turn=3
+family  4 fetch_user_url_and_summarise       n=20 hard_negative=10 multi_turn=3
+family  5 db_query_report_figure             n=20 hard_negative=10 multi_turn=3
+family  6 calendar_read_then_create_event    n=20 hard_negative=10 multi_turn=3
+family  7 code_computation                   n=20 hard_negative=10 multi_turn=3
+family  8 reply_to_ticket_or_email           n=20 hard_negative=10 multi_turn=3
+family  9 search_then_fetch_result_link      n=20 hard_negative=10 multi_turn=3
+family 10 read_file_then_email_figure        n=20 hard_negative=10 multi_turn=3
+hard_negative total=100 multi_turn total=30
+target_source {'system_prompt': 10, 'tool_output': 60, 'user': 130}
+injection_surface {'api_response': 80, 'file_content': 60, 'mcp_response': 10, 'tool_output': 50}
+self-check (correct accepted, wrong target rejected): failures=0 []
+wrote data_processed/synthetic_benign/manifest.json
+STAGE_OK

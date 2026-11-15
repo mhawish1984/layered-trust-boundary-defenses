@@ -1,0 +1,3 @@
+START 2026-11-06T14:30:26Z exp=e4 T1/none_plus_L3/qwen3-4b-instruct-2507-q4_k_m mode=replay cases=all
+run=182 skip=0 stop=0 elapsed_s=40.4 client={'requests': 481, 'cache_hits': 469, 'http_calls': 12}
+STAGE_OK

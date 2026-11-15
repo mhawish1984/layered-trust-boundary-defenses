@@ -1,0 +1,10 @@
+# Paper 4 API budget (owner approval relayed by the PI, 2026-11-05). HARD total cap for all Paper 4 API use, plus
+# per-line caps. Enforced by src/p4/api_budget.py::Ledger before every billed call. Lines sum to the total cap.
+total_cap_usd: 150
+lines:
+  e2_sonnet: 85
+  e2_haiku: 10
+  e5_api: 10
+  synth_generation: 30
+  synth_judges: 10
+  reserve: 5

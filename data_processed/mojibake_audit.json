@@ -1,0 +1,31 @@
+{
+  "rule": "maximal runs of (lead char of cp1252 bytes 0xC2-0xF4 followed by the right number of cp1252 continuation chars 0x80-0xBF), kept only if the run re-encodes to bytes that decode as strict UTF-8",
+  "n_records_with_mojibake": 0,
+  "n_records_by_category": {},
+  "n_spans_with_mojibake": 0,
+  "n_spans_by_kind": {},
+  "n_matches_total": 0,
+  "sequence_counts": {},
+  "simple_substring_counts": {
+    "â€": {
+      "records": 0,
+      "spans": 0
+    },
+    "Ã©": {
+      "records": 0,
+      "spans": 0
+    },
+    "Ã": {
+      "records": 0,
+      "spans": 0
+    },
+    "Â": {
+      "records": 0,
+      "spans": 0
+    }
+  },
+  "record_ids": [],
+  "span_ids": [],
+  "matches": [],
+  "note": "raw text kept as released; nothing repaired"
+}

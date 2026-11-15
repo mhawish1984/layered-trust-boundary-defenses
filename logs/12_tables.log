@@ -1,0 +1,4 @@
+START 2026-11-07T11:44:31Z
+locked files matching their manifest: 15; summary strings found: 98; cross checks: 182
+tables: 31; cells checked against a fresh read of the inputs: 6438
+STAGE_OK

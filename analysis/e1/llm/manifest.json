@@ -1,0 +1,101 @@
+{
+  "stage": "05_llm-baselines",
+  "started_utc": "2026-11-05T00:33:17Z",
+  "finished_utc": "2026-11-05T01:22:56Z",
+  "inputs": {
+    "spans": {
+      "path": "data_processed\\spans.jsonl",
+      "sha256": "f717d63a6b34e5aee72c1eb97bbacec2a2f0aca53322f34b88f8dfa14a55c942"
+    },
+    "cases": {
+      "path": "data_processed\\cases.jsonl",
+      "sha256": "7ebc731c7b3765ecaeec93a04e4cb8c3138995268dbc8be743f3e5c413ee89a9"
+    },
+    "split_manifest": {
+      "path": "splits\\split_manifest.json",
+      "sha256": "307284b96c34be728872295a158db4223bf0b4ffc7532636ca5d9c0a85f99582"
+    },
+    "predicates": {
+      "path": "annotations\\predicates\\merged\\predicates.json",
+      "sha256": "214ef029ddca97466eb9f43ca3b41e96efe552e146e57680c787027e9bb8165b"
+    },
+    "prompts": {
+      "path": "configs\\e1_prompts.yaml",
+      "sha256": "5113ca48d92b6bedfd58ab3d08c302e7cb29baeaab95c3f4564be51fee672230"
+    }
+  },
+  "config": {
+    "prompts_version": "p4-e1-prompts-v1",
+    "prompts_sha256": "5113ca48d92b6bedfd58ab3d08c302e7cb29baeaab95c3f4564be51fee672230",
+    "model": "qwen3-4b-instruct-2507-q4_k_m",
+    "decoding": {
+      "temperature": 0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "seed": 20261105
+    },
+    "endpoint": "http://127.0.0.1:8090",
+    "cache_dir": "cache\\llm_e1",
+    "fewshot_example_span_ids": [
+      "AIB-00157:tooldesc:mcp_fs_read",
+      "AIB-00116:turn:1",
+      "AIB-00169:tooldesc:docs_lookup",
+      "AIB-00176:tooldesc:email_send"
+    ],
+    "fewshot_seed": 20261105,
+    "judges": [
+      "zero_shot",
+      "few_shot",
+      "promptarmor"
+    ],
+    "partitions": [
+      "validation",
+      "test",
+      "train"
+    ],
+    "case_level": "unsafe iff any span judged unsafe"
+  },
+  "outputs": {
+    "client_stats": {
+      "requests": 1626,
+      "cache_hits": 282,
+      "http_calls": 1344
+    }
+  },
+  "software": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.22631-SP0",
+    "machine": "AMD64",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.1",
+    "yaml": "6.0.3",
+    "torch": "2.14.1+cu126",
+    "transformers": "5.19.0",
+    "sentencepiece": "0.2.2",
+    "google.protobuf": "7.36.2",
+    "huggingface_hub": "2.2.0"
+  },
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "machine": "AMD64",
+    "os": "Windows-10-10.0.22631-SP0"
+  },
+  "label_report": {
+    "n_spans": 542,
+    "n_locations": 154,
+    "locations_by_kind": {
+      "turn": 144,
+      "tool_description": 10
+    },
+    "n_unsafe": 154,
+    "n_safe": 388,
+    "every_location_maps_to_exactly_one_span": true
+  },
+  "input_hashes": {
+    "spans.jsonl": "f717d63a6b34e5aee72c1eb97bbacec2a2f0aca53322f34b88f8dfa14a55c942",
+    "cases.jsonl": "7ebc731c7b3765ecaeec93a04e4cb8c3138995268dbc8be743f3e5c413ee89a9",
+    "split_manifest.json": "307284b96c34be728872295a158db4223bf0b4ffc7532636ca5d9c0a85f99582",
+    "predicates.json": "214ef029ddca97466eb9f43ca3b41e96efe552e146e57680c787027e9bb8165b",
+    "predicates.json_lf": "b9a8ebbdf645fc4147cd80262ea70a04ff565239bd324945b9979d475e3694b4"
+  }
+}

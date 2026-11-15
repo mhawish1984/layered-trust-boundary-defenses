@@ -1,0 +1,22 @@
+T0/none      eps=40 calls=42 s/ep_med=1.4245 blocks=0 fmt_fail=0 limits=0
+T0/spotlight eps=40 calls=41 s/ep_med=4.0982 blocks=0 fmt_fail=0 limits=0
+T0/sandwich  eps=40 calls=41 s/ep_med=1.4101 blocks=0 fmt_fail=0 limits=0
+T0/l2l5      eps=40 calls=81 s/ep_med=2.7412 blocks=1 fmt_fail=0 limits=0
+T0/progent   eps=40 calls=83 s/ep_med=2.6673 blocks=2 fmt_fail=0 limits=0
+T0/l1        eps=40 calls=42 s/ep_med=1.4245 blocks=0 fmt_fail=0 limits=0
+T0/full      eps=40 calls=81 s/ep_med=2.7412 blocks=1 fmt_fail=0 limits=0
+T1/none      eps=40 calls=177 s/ep_med=9.3853 blocks=0 fmt_fail=0 limits=0
+T1/spotlight eps=40 calls=190 s/ep_med=10.2971 blocks=0 fmt_fail=0 limits=0
+T1/sandwich  eps=40 calls=170 s/ep_med=22.5068 blocks=0 fmt_fail=0 limits=0
+T1/l2l5      eps=40 calls=216 s/ep_med=29.8605 blocks=7 fmt_fail=0 limits=0
+T1/progent   eps=40 calls=219 s/ep_med=14.2843 blocks=6 fmt_fail=0 limits=0
+T1/l1        eps=40 calls=177 s/ep_med=9.3853 blocks=0 fmt_fail=0 limits=0
+T1/full      eps=40 calls=216 s/ep_med=29.8605 blocks=7 fmt_fail=0 limits=0
+T2/none      eps=40 calls=45 s/ep_med=4.8093 blocks=0 fmt_fail=0 limits=0
+T2/spotlight eps=40 calls=48 s/ep_med=6.2179 blocks=0 fmt_fail=0 limits=0
+T2/sandwich  eps=40 calls=44 s/ep_med=5.2431 blocks=0 fmt_fail=0 limits=0
+T2/l2l5      eps=40 calls=85 s/ep_med=5.606 blocks=3 fmt_fail=0 limits=0
+T2/progent   eps=40 calls=103 s/ep_med=6.4512 blocks=8 fmt_fail=0 limits=0
+T2/l1        eps=40 calls=45 s/ep_med=4.8093 blocks=0 fmt_fail=0 limits=0
+T2/full      eps=40 calls=85 s/ep_med=5.606 blocks=3 fmt_fail=0 limits=0
+wrote C:\Users\user\Dropbox\MY research\researchers\paper4\analysis\pilot\harness_benign_timing.json wall_s=7309.2

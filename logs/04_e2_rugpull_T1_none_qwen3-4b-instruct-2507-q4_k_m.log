@@ -1,0 +1,6 @@
+START 2026-11-05T21:38:59Z exp=e2_rugpull T1/none/qwen3-4b-instruct-2507-q4_k_m mode=rugpull cases=all
+run=182 skip=0 stop=0 elapsed_s=1987.31 client={'requests': 931, 'cache_hits': 308, 'http_calls': 623}
+STAGE_OK
+START 2026-11-06T13:44:04Z exp=e2_rugpull T1/none/qwen3-4b-instruct-2507-q4_k_m mode=rugpull cases=all
+run=182 skip=0 stop=0 elapsed_s=664.75 client={'requests': 462, 'cache_hits': 220, 'http_calls': 242}
+STAGE_OK

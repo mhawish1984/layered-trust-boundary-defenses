@@ -1,0 +1,7 @@
+2026-11-04T23:14:34Z START new_paper name=paper4 root=C:\Users\user\Dropbox\MY research\researchers
+templates=C:\Users\user\Dropbox\MY research\researchers\templates
+proposal=C:\Users\user\Dropbox\MY research\paper 4\Research Plan Securing Multi-Agent LLM Systems Against Indirect Prompt Injection.docx sha256=2deae7eb190c8a9e7620ddcdd5c11ab4f07110a1f4882c43452cc5b05f879a43 chars_extracted=60069
+skeleton files=33 src_common modules=['__init__.py', 'bootstrap.py', 'checking.py', 'config.py', 'manifest.py', 'metrics.py', 'textnorm.py'] scripts=['00_check_all.py', '14_build_manuscript.py', '14a_collect_tables_figures.py', '14b_resolve_numbers.py', '14c_docx_journal.py', '14r_release_lint.py', '14v_mark_flagged.py', '15_submission_package.py']
+template fields filled in 11 files
+intake: 9 of 10 items found; blocking missing []; non-blocking missing ['R9']
+2026-11-04T23:14:34Z STAGE_OK

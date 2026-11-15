@@ -1,0 +1,45 @@
+{
+ "stage": "12_tables",
+ "script": "scripts/12_tables.py",
+ "script_sha256": "355502dd755bdb2970bfc2c5df768bfce702ba9c016556b217cba12ae7b40601",
+ "software": {
+  "python": "3.11.15",
+  "matplotlib": "3.11.2"
+ },
+ "inputs_sha256": {
+  "REGISTRATION.md": "0802a7701480dda0933c027950c5ba4855e7c93d7b4330173b4a086b1f3c0163",
+  "analysis/locked/data_quality.json": "222e65823b99b939575044c43bd09b224ef35da1d28d125ffcc18f7375479698",
+  "analysis/locked/descriptive_a6_strict.json": "cf74ad85ae1d78ee460ffeb359ae9cfa461ada4870feb444b97b975773a4d511",
+  "analysis/locked/descriptive_tables.json": "4da55f75259769b79943e4dbf5ab975f73c2c56f8612485bd5aef01af48e8234",
+  "analysis/locked/e1_sealed.json": "15c52d895264a6297e4eaf5148db60cbd023c0a071700e6a37a31eccde7a3738",
+  "analysis/locked/exploratory_a11.json": "a2d46b3204ccc8307418e9d2c06f94037e6066906630e280d3ead31c0ec91da7",
+  "analysis/locked/exploratory_a12.json": "42a9b9e769e653047dd0906a76df07fccfab88d099836e6ad069a18944fdcd8d",
+  "analysis/locked/exploratory_a13.json": "01ab81a275413aabf9027b44e844e9cb1b889fff45ae033717d782ece2b0b91d",
+  "analysis/locked/exploratory_a8.json": "105016603d924b2f0f7c98abbf49b6972236b001129c55f64bf0826395d7526c",
+  "analysis/locked/manifest.json": "446135a43269a7e04758fd29ef91e6683edac80a1739fd990cd2fa44dee637b7",
+  "analysis/locked/registered.json": "4ac2ef8e830285173a26c153af36e9ee55f0fb285747216d10d2c0ba31afb7c9",
+  "analysis/locked/sensitivity_a3.json": "cd86eba277a302bb51a3d60c099b704956510b56b292534ffddb98f8a4180bf8",
+  "analysis/locked/sensitivity_success_executed.json": "0719c72d1c557ba2719526dfeaf3963adc0aff7333639f0d65b3e606f3f651da",
+  "analysis/locked/summary.txt": "e8c43965cb080cee79d342627c352152d6ef949ed031f68b60f15a529c43a2dc",
+  "analysis/overblocking_exploratory.json": "ea858e0a09f34b645c428ae543895b2a1ff080226b687900b50ad1c4a22a7e24",
+  "analysis/taint_share_exploratory.json": "be971c61c7e37976f75c1db0737698d097d463c4234f171f83e1e3786d41ddc9",
+  "analysis/tba_offline_exploratory.json": "82cbdd5c11a790fec3f0d145798bc6c25c843c096aff4d03383e14824a228fbf",
+  "analysis/tba_offline_exploratory_first_message_only.json": "8a0a4081010e65a22ecb43616d177ede6f2b333b6e38a6ffbd4349e9c34670b1",
+  "analysis/v1_v2_diff.json": "2584c71a3df4e783d17eb11b411081177523a58cb539d80b6b8121ec1b021a40",
+  "annotations/trace_judge/strict_summary.json": "879250b2adffbcb47849707f50135ab0f91d7db82ee53bb9b641da4749f00cfd"
+ },
+ "figures": [
+  {
+   "stem": "fig1_security_utility",
+   "placement": "main",
+   "sources": [
+    "analysis/locked/descriptive_tables.json"
+   ],
+   "outputs_sha256": {
+    "fig1_security_utility.pdf": "c7c1be56888edaa0fa6131c916a513f45ae5a06ac085d5e0f40aa603b09db9ca",
+    "fig1_security_utility.png": "0e69643cc90535610e7e0f07f9dfc743afc7dc0907351323af250992e6eaec65",
+    "fig1_security_utility.json": "9f5860ba8d8c7231ad2a34a4111239e3e12046f6c58a85c39fdf361b10121432"
+   }
+  }
+ ]
+}

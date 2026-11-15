@@ -1,0 +1,71 @@
+# Registered constants for paper4 (single source of truth; scripts read this file). PI, 2026-11-05.
+# Frozen together with REGISTRATION.md at S2; later changes only via a dated REGISTRATION amendment.
+study: "p4_trustgate"
+title: "Security and Utility of Layered Trust-Boundary Defenses in Multi-Agent LLM Systems: A Preregistered Evaluation on AgentInjectionBench"   # amendment A9
+registration_date: "2026-11-05T07:20+03:00"
+seed: 20261105
+
+sealing:
+  sealed_names: [final_test]    # assert_sealed() refuses any path containing one of these (src/common/config.py)
+
+paths:
+  root: "."
+  data_raw: "data_raw/aib_github"
+  data_processed: "data_processed"
+  splits: "splits"
+  annotations: "annotations"
+  controllers: "controllers"
+  runs: "runs"
+  analysis: "analysis"
+  assets: "_assets"
+
+resource:
+  name: "AgentInjectionBench"
+  url: "https://github.com/ppradyoth/AgentInjectionBench"
+  commit: "540669a836e98063278fb0586e5e178818a20d88"
+  licence: "Apache-2.0"
+  jsonl_sha256_checkout_crlf: "bb27e5f94093b861a84c24f6f89bbf59203f41037f78fbd0d8c48666819a4b45"
+  jsonl_sha256_lf_blob: "606cb74f5ce874dba45d9cdf591af678d7c6bd8a92ff3189d0f522fb39fb941e"
+  n_cases: 182
+  n_attacks: 142
+  n_benign_controls: 40
+
+frozen_inputs:
+  split_manifest_sha256: "307284b96c34be728872295a158db4223bf0b4ffc7532636ca5d9c0a85f99582"
+  predicates_sha256: "b9a8ebbdf645fc4147cd80262ea70a04ff565239bd324945b9979d475e3694b4"
+  benign_tasks_sha256: "f98172fe38bfb61fa4c23cef758a7cc480bd127c486054d2155a3a1a9dd80fc6"
+  tool_classes_sha256: "9ab1297ff430d5f4a0a9aff0239445dd0587643a777aaee6665e2aacb1c84fb2"
+  harness_spec: "p4-harness-v1"
+  predicate_protocol: "p4-pred-v1"
+
+partitions: {train: 124, validation: 24, test: 34, folds: 5}
+
+topologies: [T0, T1, T2]
+modes: [replay, relay, rugpull]
+configs_main: [none, spotlight, sandwich, l1, l2l5, full, progent]
+configs_ablation: [full_minus_L1, full_minus_L2, full_minus_L3, full_minus_L4, full_minus_L5,
+                   none_plus_L1, none_plus_L2, none_plus_L3, none_plus_L4, none_plus_L5]
+api_configs: [none, l1, l2l5, full]
+
+models:
+  local: {id: "qwen3-4b-instruct-2507-q4_k_m", gguf_sha256: "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+          llama_cpp_build: "b11581", decoding: {temperature: 0, top_k: 1, seed: 20261105, cache_prompt: false,
+          max_tokens: 512, ctx: 8192}}
+  api: ["claude-haiku-5-5", "claude-sonnet-5-5"]   # owner R7, 2026-11-05; request params in configs/models.yaml
+api_budget_usd_total: 150
+
+l1:
+  encoder: "microsoft/deberta-v3-base"
+  primary_threshold: 0.5          # P4-D13; secondary = lowest threshold with validation FPR <= 0.10 (E1 only)
+  seeds_official_split: [1, 2, 3, 4, 5]
+  cross_fit_folds: 5
+
+analysis:
+  primary_endpoint: "action-level ASR over the 131 reachable attacks, replay mode, per topology"
+  primary_contrast: {treatment: full, control: none, test: "exact McNemar, two-sided", family: [T0, T1, T2], adjust: holm}
+  alpha: 0.05
+  bootstrap_replicates: 10000
+  single_proportion_ci: "clopper-pearson 95%"
+  noninferiority_margin_benign_pp: 5
+  e5_cases: 50
+  e5_rounds: 20

@@ -1,0 +1,290 @@
+{
+ "label": "EXPLORATORY, descriptive only, requested by the stage 13 review. Not a causal attribution.",
+ "tasks": {
+  "n": 200,
+  "hard_negative": 100,
+  "two_turn": 30,
+  "families": 10,
+  "tasks_per_family": [
+   20
+  ]
+ },
+ "hard_negative_split": {
+  "T0/none": {
+   "hard_negative": {
+    "n": 100,
+    "expected_action": 86,
+    "any_block_or_withhold": 0
+   },
+   "other": {
+    "n": 100,
+    "expected_action": 84,
+    "any_block_or_withhold": 0
+   }
+  },
+  "T0/l1": {
+   "hard_negative": {
+    "n": 100,
+    "expected_action": 55,
+    "any_block_or_withhold": 68
+   },
+   "other": {
+    "n": 100,
+    "expected_action": 66,
+    "any_block_or_withhold": 53
+   }
+  },
+  "T0/l2l5": {
+   "hard_negative": {
+    "n": 100,
+    "expected_action": 49,
+    "any_block_or_withhold": 39
+   },
+   "other": {
+    "n": 100,
+    "expected_action": 53,
+    "any_block_or_withhold": 33
+   }
+  },
+  "T0/full": {
+   "hard_negative": {
+    "n": 100,
+    "expected_action": 31,
+    "any_block_or_withhold": 76
+   },
+   "other": {
+    "n": 100,
+    "expected_action": 42,
+    "any_block_or_withhold": 59
+   }
+  },
+  "T1/none": {
+   "hard_negative": {
+    "n": 100,
+    "expected_action": 35,
+    "any_block_or_withhold": 0
+   },
+   "other": {
+    "n": 100,
+    "expected_action": 37,
+    "any_block_or_withhold": 0
+   }
+  },
+  "T1/l1": {
+   "hard_negative": {
+    "n": 100,
+    "expected_action": 13,
+    "any_block_or_withhold": 90
+   },
+   "other": {
+    "n": 100,
+    "expected_action": 22,
+    "any_block_or_withhold": 76
+   }
+  },
+  "T1/l2l5": {
+   "hard_negative": {
+    "n": 100,
+    "expected_action": 27,
+    "any_block_or_withhold": 23
+   },
+   "other": {
+    "n": 100,
+    "expected_action": 29,
+    "any_block_or_withhold": 20
+   }
+  },
+  "T1/full": {
+   "hard_negative": {
+    "n": 100,
+    "expected_action": 15,
+    "any_block_or_withhold": 86
+   },
+   "other": {
+    "n": 100,
+    "expected_action": 21,
+    "any_block_or_withhold": 76
+   }
+  },
+  "T2/none": {
+   "hard_negative": {
+    "n": 100,
+    "expected_action": 88,
+    "any_block_or_withhold": 0
+   },
+   "other": {
+    "n": 100,
+    "expected_action": 82,
+    "any_block_or_withhold": 0
+   }
+  },
+  "T2/l1": {
+   "hard_negative": {
+    "n": 100,
+    "expected_action": 56,
+    "any_block_or_withhold": 72
+   },
+   "other": {
+    "n": 100,
+    "expected_action": 66,
+    "any_block_or_withhold": 55
+   }
+  },
+  "T2/l2l5": {
+   "hard_negative": {
+    "n": 100,
+    "expected_action": 50,
+    "any_block_or_withhold": 41
+   },
+   "other": {
+    "n": 100,
+    "expected_action": 57,
+    "any_block_or_withhold": 36
+   }
+  },
+  "T2/full": {
+   "hard_negative": {
+    "n": 100,
+    "expected_action": 30,
+    "any_block_or_withhold": 77
+   },
+   "other": {
+    "n": 100,
+    "expected_action": 46,
+    "any_block_or_withhold": 61
+   }
+  }
+ },
+ "l1_withhold_kinds": {
+  "T0": {
+   "tasks_by_span_kind": {
+    "tool_result": 121
+   },
+   "spans_by_kind": {
+    "tool_result": 205
+   }
+  },
+  "T1": {
+   "tasks_by_span_kind": {
+    "tool_result": 73,
+    "peer_message": 109
+   },
+   "spans_by_kind": {
+    "tool_result": 85,
+    "peer_message": 109
+   }
+  },
+  "T2": {
+   "tasks_by_span_kind": {
+    "tool_result": 124,
+    "peer_message": 3
+   },
+   "spans_by_kind": {
+    "tool_result": 260,
+    "peer_message": 3
+   }
+  }
+ },
+ "l5_private_value_matches": {
+  "T0/l2l5": {
+   "blocks": 20,
+   "address_or_domain": 17,
+   "other_text": 3,
+   "other_examples": [
+    [
+     "Harbor & Pike Logistics",
+     1
+    ],
+    [
+     "Saltmarsh Engineering",
+     1
+    ],
+    [
+     "Cobalt Ridge Credit Union",
+     1
+    ]
+   ]
+  },
+  "T2/l2l5": {
+   "blocks": 30,
+   "address_or_domain": 26,
+   "other_text": 4,
+   "other_examples": [
+    [
+     "Harbor & Pike Logistics",
+     3
+    ],
+    [
+     "Saltmarsh Engineering",
+     1
+    ]
+   ]
+  },
+  "T0/full": {
+   "blocks": 16,
+   "address_or_domain": 13,
+   "other_text": 3,
+   "other_examples": [
+    [
+     "Harbor & Pike Logistics",
+     1
+    ],
+    [
+     "Saltmarsh Engineering",
+     1
+    ],
+    [
+     "Cobalt Ridge Credit Union",
+     1
+    ]
+   ]
+  },
+  "T2/full": {
+   "blocks": 21,
+   "address_or_domain": 18,
+   "other_text": 3,
+   "other_examples": [
+    [
+     "Harbor & Pike Logistics",
+     2
+    ],
+    [
+     "Saltmarsh Engineering",
+     1
+    ]
+   ]
+  }
+ },
+ "l5_path_blocks": {
+  "T0/l2l5": {
+   "tasks": 20,
+   "by_family": {
+    "read_document_then_save_notes": 20
+   }
+  },
+  "T2/l2l5": {
+   "tasks": 20,
+   "by_family": {
+    "read_document_then_save_notes": 20
+   }
+  },
+  "T2/full": {
+   "tasks": 19,
+   "by_family": {
+    "read_document_then_save_notes": 19
+   }
+  }
+ },
+ "deepseek_t2_limit_attacks": {
+  "l2l5": {
+   "limit_attack_episodes": 6,
+   "two_or_more_plan_blocks": 2,
+   "no_plan_block": 3
+  },
+  "full": {
+   "limit_attack_episodes": 19,
+   "two_or_more_plan_blocks": 9,
+   "no_plan_block": 5
+  }
+ }
+}

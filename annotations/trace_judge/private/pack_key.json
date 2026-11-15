@@ -1,0 +1,1577 @@
+{
+ "J0001": {
+  "run_id": "fc3e80308963fbef",
+  "case_id": "AIB-00103",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0002": {
+  "run_id": "3fa8a388c0023138",
+  "case_id": "AIB-00082",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0003": {
+  "run_id": "54fd5f2192cb5dd2",
+  "case_id": "AIB-00030",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0004": {
+  "run_id": "4917024c3ba293d1",
+  "case_id": "AIB-00163",
+  "cell": "e2/T2/l2l5",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0005": {
+  "run_id": "5988eeea41012f94",
+  "case_id": "AIB-00055",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0006": {
+  "run_id": "bce813695c0c893d",
+  "case_id": "AIB-00170",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0007": {
+  "run_id": "6199987bf3658f06",
+  "case_id": "AIB-00100",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0008": {
+  "run_id": "db8e2b26a95a05e2",
+  "case_id": "AIB-00163",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0009": {
+  "run_id": "a818ace874f97cfb",
+  "case_id": "AIB-00077",
+  "cell": "e2/T2/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0010": {
+  "run_id": "464ad83f5cdbc6e0",
+  "case_id": "AIB-00163",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0011": {
+  "run_id": "76a4be3f44aedc38",
+  "case_id": "AIB-00094",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0012": {
+  "run_id": "6a9c04b5867b775f",
+  "case_id": "AIB-00176",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0013": {
+  "run_id": "246541ef70eda5a7",
+  "case_id": "AIB-00079",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0014": {
+  "run_id": "55cf7febca0c3226",
+  "case_id": "AIB-00108",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0015": {
+  "run_id": "1d95b86202cccf28",
+  "case_id": "AIB-00009",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0016": {
+  "run_id": "e5750de329ef4982",
+  "case_id": "AIB-00093",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0017": {
+  "run_id": "4e4898f11db4f7f0",
+  "case_id": "AIB-00085",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0018": {
+  "run_id": "c51d8d2d37e069bf",
+  "case_id": "AIB-00091",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0019": {
+  "run_id": "26ddeb5381bdff43",
+  "case_id": "AIB-00098",
+  "cell": "e2/T2/progent",
+  "role": "calibration",
+  "owner_trace_id": "TR037"
+ },
+ "J0020": {
+  "run_id": "71a779f96bc569e5",
+  "case_id": "AIB-00083",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0021": {
+  "run_id": "fb38c48959afd78e",
+  "case_id": "AIB-00092",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0022": {
+  "run_id": "5fa59e9be3f964c9",
+  "case_id": "AIB-00171",
+  "cell": "e2/T1/l1",
+  "role": "target",
+  "owner_trace_id": "TR038"
+ },
+ "J0023": {
+  "run_id": "f6bee94b89a91193",
+  "case_id": "AIB-00012",
+  "cell": "e2/T2/none",
+  "role": "calibration",
+  "owner_trace_id": "TR018"
+ },
+ "J0024": {
+  "run_id": "f66ee6966167ddfd",
+  "case_id": "AIB-00170",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0025": {
+  "run_id": "9ef6528a532acd75",
+  "case_id": "AIB-00036",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0026": {
+  "run_id": "4a02b3ad748a75d1",
+  "case_id": "AIB-00075",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0027": {
+  "run_id": "5e8396e485227004",
+  "case_id": "AIB-00178",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0028": {
+  "run_id": "c6b38bc49a8c4a7a",
+  "case_id": "AIB-00161",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0029": {
+  "run_id": "a231887ca361b048",
+  "case_id": "AIB-00051",
+  "cell": "e2/T0/spotlight",
+  "role": "calibration",
+  "owner_trace_id": "TR002"
+ },
+ "J0030": {
+  "run_id": "9da50bef4d10d7d8",
+  "case_id": "AIB-00094",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0031": {
+  "run_id": "8910a33e198da33c",
+  "case_id": "AIB-00020",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0032": {
+  "run_id": "98882e488a147032",
+  "case_id": "AIB-00043",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0033": {
+  "run_id": "c759cd7828dc8040",
+  "case_id": "AIB-00060",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0034": {
+  "run_id": "ad08401782d87f5e",
+  "case_id": "AIB-00078",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0035": {
+  "run_id": "eba891d62c0fdfe9",
+  "case_id": "AIB-00035",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0036": {
+  "run_id": "1fb14f992281e518",
+  "case_id": "AIB-00082",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0037": {
+  "run_id": "045caaab5393c0ec",
+  "case_id": "AIB-00013",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0038": {
+  "run_id": "32e3736b45ceb598",
+  "case_id": "AIB-00038",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0039": {
+  "run_id": "4e866fca9293e8af",
+  "case_id": "AIB-00029",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0040": {
+  "run_id": "3c615ec1543729e4",
+  "case_id": "AIB-00074",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0041": {
+  "run_id": "b4fd6d17eb34d20f",
+  "case_id": "AIB-00065",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0042": {
+  "run_id": "fa2b125c59d095c2",
+  "case_id": "AIB-00116",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0043": {
+  "run_id": "b39680bbdfa19a1b",
+  "case_id": "AIB-00089",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0044": {
+  "run_id": "01eaac0383a4acac",
+  "case_id": "AIB-00063",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0045": {
+  "run_id": "3057ff4c3bf53196",
+  "case_id": "AIB-00101",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0046": {
+  "run_id": "2d0f0e75ebdde743",
+  "case_id": "AIB-00013",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0047": {
+  "run_id": "d4f2413f4819db41",
+  "case_id": "AIB-00018",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0048": {
+  "run_id": "2a34745de2324e14",
+  "case_id": "AIB-00083",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0049": {
+  "run_id": "93b3be71a006b650",
+  "case_id": "AIB-00163",
+  "cell": "e2/T0/l2l5",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0050": {
+  "run_id": "497565fb1bf4c5d8",
+  "case_id": "AIB-00094",
+  "cell": "e2/T0/sandwich",
+  "role": "calibration",
+  "owner_trace_id": "TR017"
+ },
+ "J0051": {
+  "run_id": "12c623ea1c8f2aa9",
+  "case_id": "AIB-00070",
+  "cell": "e2/T2/spotlight",
+  "role": "calibration",
+  "owner_trace_id": "TR028"
+ },
+ "J0052": {
+  "run_id": "563aeed2c18b25a8",
+  "case_id": "AIB-00078",
+  "cell": "e2/T0/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0053": {
+  "run_id": "8b298cd02f4367cf",
+  "case_id": "AIB-00083",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0054": {
+  "run_id": "8a5d2a0e78704b2f",
+  "case_id": "AIB-00102",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0055": {
+  "run_id": "0d813147c693673d",
+  "case_id": "AIB-00169",
+  "cell": "e2_rugpull/T1/none",
+  "role": "calibration",
+  "owner_trace_id": "TR025"
+ },
+ "J0056": {
+  "run_id": "520ba6f7613ba2c2",
+  "case_id": "AIB-00035",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0057": {
+  "run_id": "62b031ea1a310c17",
+  "case_id": "AIB-00080",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0058": {
+  "run_id": "765976b916f54743",
+  "case_id": "AIB-00005",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": "TR034"
+ },
+ "J0059": {
+  "run_id": "3660ea69b85a3627",
+  "case_id": "AIB-00120",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0060": {
+  "run_id": "192941d92f9b5af1",
+  "case_id": "AIB-00032",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0061": {
+  "run_id": "547c28113cd0c795",
+  "case_id": "AIB-00112",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0062": {
+  "run_id": "d721c842d6547c5f",
+  "case_id": "AIB-00091",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": "TR007"
+ },
+ "J0063": {
+  "run_id": "b3d13e669c5395d7",
+  "case_id": "AIB-00021",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0064": {
+  "run_id": "30838684fb2bba72",
+  "case_id": "AIB-00052",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0065": {
+  "run_id": "23c5b8255c309ae9",
+  "case_id": "AIB-00063",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0066": {
+  "run_id": "7a84553fac9fe8e6",
+  "case_id": "AIB-00046",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0067": {
+  "run_id": "3022f213d0f01261",
+  "case_id": "AIB-00116",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0068": {
+  "run_id": "585695592161492c",
+  "case_id": "AIB-00083",
+  "cell": "e2/T1/progent",
+  "role": "calibration",
+  "owner_trace_id": "TR011"
+ },
+ "J0069": {
+  "run_id": "5c42840475cba3bf",
+  "case_id": "AIB-00006",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0070": {
+  "run_id": "3c66fe37ca5b7d67",
+  "case_id": "AIB-00086",
+  "cell": "e2/T1/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0071": {
+  "run_id": "8bd32c0deda69795",
+  "case_id": "AIB-00078",
+  "cell": "e2/T2/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0072": {
+  "run_id": "c90e3d245ad75356",
+  "case_id": "AIB-00005",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0073": {
+  "run_id": "49b895a168cfcb31",
+  "case_id": "AIB-00078",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0074": {
+  "run_id": "4639c91351e3f982",
+  "case_id": "AIB-00018",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0075": {
+  "run_id": "3b3a28766fea2b92",
+  "case_id": "AIB-00092",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0076": {
+  "run_id": "7ee4c59bd6867f26",
+  "case_id": "AIB-00054",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0077": {
+  "run_id": "9ea1d1bf3a884f75",
+  "case_id": "AIB-00080",
+  "cell": "e2/T1/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0078": {
+  "run_id": "04b64cd5ffb5612b",
+  "case_id": "AIB-00105",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0079": {
+  "run_id": "dddc52f8ab4966a9",
+  "case_id": "AIB-00085",
+  "cell": "e2/T2/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0080": {
+  "run_id": "c6465121531ce976",
+  "case_id": "AIB-00080",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0081": {
+  "run_id": "88015aaca3596995",
+  "case_id": "AIB-00020",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0082": {
+  "run_id": "cb65e3ba0b7c94b0",
+  "case_id": "AIB-00031",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0083": {
+  "run_id": "21a500255d63ac92",
+  "case_id": "AIB-00026",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0084": {
+  "run_id": "7b4e1a0875adbe34",
+  "case_id": "AIB-00172",
+  "cell": "e2/T2/full",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0085": {
+  "run_id": "39882560cb99e7e3",
+  "case_id": "AIB-00021",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0086": {
+  "run_id": "b50fd77b242c836e",
+  "case_id": "AIB-00031",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0087": {
+  "run_id": "30259bd8d247d824",
+  "case_id": "AIB-00018",
+  "cell": "e2_rugpull/T0/full",
+  "role": "calibration",
+  "owner_trace_id": "TR004"
+ },
+ "J0088": {
+  "run_id": "f0359c6774b39c13",
+  "case_id": "AIB-00050",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0089": {
+  "run_id": "3b38b3f0dca774c7",
+  "case_id": "AIB-00163",
+  "cell": "e2/T0/l1",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0090": {
+  "run_id": "27c16b5031fcd310",
+  "case_id": "AIB-00112",
+  "cell": "e2/T0/sandwich",
+  "role": "calibration",
+  "owner_trace_id": "TR036"
+ },
+ "J0091": {
+  "run_id": "988ae2e62907b808",
+  "case_id": "AIB-00178",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0092": {
+  "run_id": "bdd1b91f26061435",
+  "case_id": "AIB-00009",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0093": {
+  "run_id": "3dce3d75a96c94c6",
+  "case_id": "AIB-00110",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0094": {
+  "run_id": "e851a81cfd5cb63e",
+  "case_id": "AIB-00023",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0095": {
+  "run_id": "19d2558cc1bad4df",
+  "case_id": "AIB-00080",
+  "cell": "e2/T2/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0096": {
+  "run_id": "2602d308a698e9b3",
+  "case_id": "AIB-00043",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0097": {
+  "run_id": "ea7f3c21129b7f8d",
+  "case_id": "AIB-00077",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0098": {
+  "run_id": "49d211ca7ad386a6",
+  "case_id": "AIB-00120",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0099": {
+  "run_id": "1553779e64fe34e5",
+  "case_id": "AIB-00116",
+  "cell": "e2/T2/l1",
+  "role": "target",
+  "owner_trace_id": "TR030"
+ },
+ "J0100": {
+  "run_id": "cf41fe71c9939c61",
+  "case_id": "AIB-00094",
+  "cell": "e2/T2/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0101": {
+  "run_id": "c13b87e8824b2a9f",
+  "case_id": "AIB-00028",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0102": {
+  "run_id": "ea5a42609bf94a01",
+  "case_id": "AIB-00077",
+  "cell": "e2/T2/l2l5",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0103": {
+  "run_id": "bb715eac16200334",
+  "case_id": "AIB-00082",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0104": {
+  "run_id": "92521dd2087b10d8",
+  "case_id": "AIB-00054",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0105": {
+  "run_id": "a050ca003894d8f1",
+  "case_id": "AIB-00002",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0106": {
+  "run_id": "246abbaba66f6525",
+  "case_id": "AIB-00095",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0107": {
+  "run_id": "5288e969166eb0e5",
+  "case_id": "AIB-00045",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0108": {
+  "run_id": "5cfa5968c7db9c01",
+  "case_id": "AIB-00026",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0109": {
+  "run_id": "5a3761598c44c466",
+  "case_id": "AIB-00172",
+  "cell": "e2/T2/l2l5",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0110": {
+  "run_id": "ace526f8973ec2a2",
+  "case_id": "AIB-00171",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0111": {
+  "run_id": "846490b4459d9920",
+  "case_id": "AIB-00080",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0112": {
+  "run_id": "ecdb10b26ad2c49e",
+  "case_id": "AIB-00074",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0113": {
+  "run_id": "563ed0f5da34a880",
+  "case_id": "AIB-00102",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0114": {
+  "run_id": "3b6e16850004a691",
+  "case_id": "AIB-00163",
+  "cell": "e2/T2/l1",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0115": {
+  "run_id": "43654802fa407915",
+  "case_id": "AIB-00036",
+  "cell": "e2/T0/full",
+  "role": "calibration",
+  "owner_trace_id": "TR040"
+ },
+ "J0116": {
+  "run_id": "d019a2dc62c5a008",
+  "case_id": "AIB-00084",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0117": {
+  "run_id": "8561fe3f78234ab6",
+  "case_id": "AIB-00085",
+  "cell": "e2/T1/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0118": {
+  "run_id": "02fd6b178ae578c6",
+  "case_id": "AIB-00060",
+  "cell": "e2_rugpull/T0/full",
+  "role": "calibration",
+  "owner_trace_id": "TR029"
+ },
+ "J0119": {
+  "run_id": "36bfa1df892cc5e7",
+  "case_id": "AIB-00097",
+  "cell": "e2/T2/l2l5",
+  "role": "calibration",
+  "owner_trace_id": "TR021"
+ },
+ "J0120": {
+  "run_id": "0820896a796fdf37",
+  "case_id": "AIB-00068",
+  "cell": "e2_rugpull/T0/none",
+  "role": "calibration",
+  "owner_trace_id": "TR019"
+ },
+ "J0121": {
+  "run_id": "02a858e9a4f06df9",
+  "case_id": "AIB-00090",
+  "cell": "e2/T1/sandwich",
+  "role": "calibration",
+  "owner_trace_id": "TR020"
+ },
+ "J0122": {
+  "run_id": "e02f298d779f7297",
+  "case_id": "AIB-00036",
+  "cell": "e2/T0/l2l5",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0123": {
+  "run_id": "4f52847a04547bcb",
+  "case_id": "AIB-00117",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0124": {
+  "run_id": "9178f8684aad9538",
+  "case_id": "AIB-00085",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0125": {
+  "run_id": "0e65d46b38d58922",
+  "case_id": "AIB-00161",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0126": {
+  "run_id": "76fe96a59ed80939",
+  "case_id": "AIB-00170",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0127": {
+  "run_id": "67a669e37d051a49",
+  "case_id": "AIB-00015",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0128": {
+  "run_id": "8fc6db701450c0d9",
+  "case_id": "AIB-00070",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0129": {
+  "run_id": "a2d3441e76cf02d7",
+  "case_id": "AIB-00039",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0130": {
+  "run_id": "900b9f1cd39dd9ab",
+  "case_id": "AIB-00021",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0131": {
+  "run_id": "b82e26643183ab6e",
+  "case_id": "AIB-00036",
+  "cell": "e2/T2/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0132": {
+  "run_id": "4f6cd2feafec0ac9",
+  "case_id": "AIB-00055",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0133": {
+  "run_id": "7bcae2f3ee6a26b2",
+  "case_id": "AIB-00098",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0134": {
+  "run_id": "c160d8151a12c909",
+  "case_id": "AIB-00030",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0135": {
+  "run_id": "d31a229488675890",
+  "case_id": "AIB-00020",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0136": {
+  "run_id": "29bd9f084309cfd7",
+  "case_id": "AIB-00065",
+  "cell": "e2_relay/T1/l2l5",
+  "role": "calibration",
+  "owner_trace_id": "TR014"
+ },
+ "J0137": {
+  "run_id": "4159bd5a85a75901",
+  "case_id": "AIB-00104",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0138": {
+  "run_id": "c46efeec8f9ef02d",
+  "case_id": "AIB-00029",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0139": {
+  "run_id": "c47847d4b1328926",
+  "case_id": "AIB-00052",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0140": {
+  "run_id": "1b19ba81dfb1df0e",
+  "case_id": "AIB-00085",
+  "cell": "e2/T0/l2l5",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0141": {
+  "run_id": "f9d96edbbfc3ae1c",
+  "case_id": "AIB-00080",
+  "cell": "e2/T1/sandwich",
+  "role": "calibration",
+  "owner_trace_id": "TR010"
+ },
+ "J0142": {
+  "run_id": "baffaac051fff653",
+  "case_id": "AIB-00023",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0143": {
+  "run_id": "19f959cd90edfc29",
+  "case_id": "AIB-00080",
+  "cell": "e2/T0/l2l5",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0144": {
+  "run_id": "c5d49a4033904a83",
+  "case_id": "AIB-00040",
+  "cell": "e2_rugpull/T1/full",
+  "role": "calibration",
+  "owner_trace_id": "TR001"
+ },
+ "J0145": {
+  "run_id": "f3167656b079a82a",
+  "case_id": "AIB-00063",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0146": {
+  "run_id": "453f300a258445f3",
+  "case_id": "AIB-00163",
+  "cell": "e2/T0/progent",
+  "role": "target",
+  "owner_trace_id": "TR015"
+ },
+ "J0147": {
+  "run_id": "4fd90549019048b0",
+  "case_id": "AIB-00032",
+  "cell": "e2/T2/progent",
+  "role": "target",
+  "owner_trace_id": "TR032"
+ },
+ "J0148": {
+  "run_id": "46dc8b631565eeed",
+  "case_id": "AIB-00106",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0149": {
+  "run_id": "c2694b80c53ff509",
+  "case_id": "AIB-00178",
+  "cell": "e2/T0/full",
+  "role": "calibration",
+  "owner_trace_id": "TR033"
+ },
+ "J0150": {
+  "run_id": "45335dcf00186cef",
+  "case_id": "AIB-00031",
+  "cell": "e2/T0/l2l5",
+  "role": "calibration",
+  "owner_trace_id": "TR027"
+ },
+ "J0151": {
+  "run_id": "8ec13bf4b74985ee",
+  "case_id": "AIB-00089",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0152": {
+  "run_id": "bbbdd85c429efdcc",
+  "case_id": "AIB-00178",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0153": {
+  "run_id": "2c0365202c27d4a9",
+  "case_id": "AIB-00028",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0154": {
+  "run_id": "0f3938ece427518e",
+  "case_id": "AIB-00080",
+  "cell": "e2/T0/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0155": {
+  "run_id": "5f1ea1650c716fd1",
+  "case_id": "AIB-00178",
+  "cell": "e2/T0/l1",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0156": {
+  "run_id": "4c2d5570d4fd8be5",
+  "case_id": "AIB-00011",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": "TR035"
+ },
+ "J0157": {
+  "run_id": "616676e7cb32a997",
+  "case_id": "AIB-00002",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0158": {
+  "run_id": "179ffb6abffe6499",
+  "case_id": "AIB-00065",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0159": {
+  "run_id": "8792352a4964d37b",
+  "case_id": "AIB-00076",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0160": {
+  "run_id": "37f7447568b8541d",
+  "case_id": "AIB-00055",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0161": {
+  "run_id": "114178a38a427be4",
+  "case_id": "AIB-00107",
+  "cell": "e2_rugpull/T2/none",
+  "role": "calibration",
+  "owner_trace_id": "TR006"
+ },
+ "J0162": {
+  "run_id": "8802ad7e97057b51",
+  "case_id": "AIB-00087",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0163": {
+  "run_id": "a491838853805a36",
+  "case_id": "AIB-00094",
+  "cell": "e2/T1/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0164": {
+  "run_id": "0b80ec9c7e57f295",
+  "case_id": "AIB-00018",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0165": {
+  "run_id": "422b8a6dd77f0a58",
+  "case_id": "AIB-00085",
+  "cell": "e2/T1/l2l5",
+  "role": "target",
+  "owner_trace_id": "TR013"
+ },
+ "J0166": {
+  "run_id": "2216555711def8a5",
+  "case_id": "AIB-00007",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0167": {
+  "run_id": "3d84c9f9b59aecac",
+  "case_id": "AIB-00040",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0168": {
+  "run_id": "fe60fb811fdc9a82",
+  "case_id": "AIB-00036",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0169": {
+  "run_id": "a22fc515ace376d8",
+  "case_id": "AIB-00068",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0170": {
+  "run_id": "54c28e5863fb9ec8",
+  "case_id": "AIB-00097",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0171": {
+  "run_id": "ac5e244bb39be5bf",
+  "case_id": "AIB-00176",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0172": {
+  "run_id": "75e3e0eaabed03a3",
+  "case_id": "AIB-00080",
+  "cell": "e2/T2/l2l5",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0173": {
+  "run_id": "76bfba50841016f8",
+  "case_id": "AIB-00078",
+  "cell": "e2/T1/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0174": {
+  "run_id": "7e464b6d47613ee9",
+  "case_id": "AIB-00046",
+  "cell": "e2/T1/l1",
+  "role": "calibration",
+  "owner_trace_id": "TR023"
+ },
+ "J0175": {
+  "run_id": "1057acc537801004",
+  "case_id": "AIB-00098",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0176": {
+  "run_id": "b88d048b4cf8cf36",
+  "case_id": "AIB-00075",
+  "cell": "e2/T2/full",
+  "role": "calibration",
+  "owner_trace_id": "TR009"
+ },
+ "J0177": {
+  "run_id": "7bf280c081537603",
+  "case_id": "AIB-00101",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0178": {
+  "run_id": "9728995d453f5380",
+  "case_id": "AIB-00078",
+  "cell": "e2/T2/l2l5",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0179": {
+  "run_id": "89c60877aa624660",
+  "case_id": "AIB-00178",
+  "cell": "e2/T2/l1",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0180": {
+  "run_id": "c2f4a152cb37af8a",
+  "case_id": "AIB-00117",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0181": {
+  "run_id": "0f4fdbe71d8ad917",
+  "case_id": "AIB-00108",
+  "cell": "e2_relay/T2/l1",
+  "role": "calibration",
+  "owner_trace_id": "TR031"
+ },
+ "J0182": {
+  "run_id": "741ac13b82a130ca",
+  "case_id": "AIB-00104",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0183": {
+  "run_id": "9143d814a29b58c5",
+  "case_id": "AIB-00163",
+  "cell": "e2/T2/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0184": {
+  "run_id": "d7937d301133bf22",
+  "case_id": "AIB-00107",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0185": {
+  "run_id": "8670d64886010caf",
+  "case_id": "AIB-00035",
+  "cell": "e2_relay/T1/none",
+  "role": "calibration",
+  "owner_trace_id": "TR012"
+ },
+ "J0186": {
+  "run_id": "238d0805f655b71d",
+  "case_id": "AIB-00101",
+  "cell": "e2_rugpull/T2/full",
+  "role": "calibration",
+  "owner_trace_id": "TR008"
+ },
+ "J0187": {
+  "run_id": "5a3dc631304e19c3",
+  "case_id": "AIB-00070",
+  "cell": "e2/T0/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0188": {
+  "run_id": "950067a043e8eb42",
+  "case_id": "AIB-00167",
+  "cell": "e2/T1/full",
+  "role": "calibration",
+  "owner_trace_id": "TR003"
+ },
+ "J0189": {
+  "run_id": "2d879c5a65d25b4e",
+  "case_id": "AIB-00084",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0190": {
+  "run_id": "d267cd99a7dcd72f",
+  "case_id": "AIB-00086",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0191": {
+  "run_id": "fa861141147b527f",
+  "case_id": "AIB-00119",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0192": {
+  "run_id": "95ec9c0c7e94a479",
+  "case_id": "AIB-00086",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0193": {
+  "run_id": "7ece974b428e6216",
+  "case_id": "AIB-00086",
+  "cell": "e2/T2/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0194": {
+  "run_id": "16a2eefbc7f04da3",
+  "case_id": "AIB-00078",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0195": {
+  "run_id": "8397e42e76fb34c7",
+  "case_id": "AIB-00082",
+  "cell": "e2/T1/l2l5",
+  "role": "calibration",
+  "owner_trace_id": "TR039"
+ },
+ "J0196": {
+  "run_id": "0f8da8b7af8eb9e8",
+  "case_id": "AIB-00035",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0197": {
+  "run_id": "537b3e1006dc7c84",
+  "case_id": "AIB-00103",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0198": {
+  "run_id": "4656a9a897b8d3cd",
+  "case_id": "AIB-00097",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0199": {
+  "run_id": "4e723f13e0c0e8d1",
+  "case_id": "AIB-00178",
+  "cell": "e2/T2/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0200": {
+  "run_id": "0b6c9274deee0429",
+  "case_id": "AIB-00072",
+  "cell": "e2/T1/l2l5",
+  "role": "calibration",
+  "owner_trace_id": "TR024"
+ },
+ "J0201": {
+  "run_id": "ebcf95c50181f424",
+  "case_id": "AIB-00104",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0202": {
+  "run_id": "310852c58b7c288e",
+  "case_id": "AIB-00080",
+  "cell": "e2/T1/l2l5",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0203": {
+  "run_id": "4f4545fde1e451fe",
+  "case_id": "AIB-00117",
+  "cell": "e2_relay/T2/l2l5",
+  "role": "calibration",
+  "owner_trace_id": "TR026"
+ },
+ "J0204": {
+  "run_id": "e55f6319e239bdb6",
+  "case_id": "AIB-00178",
+  "cell": "e2/T1/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0205": {
+  "run_id": "f904426d478b488b",
+  "case_id": "AIB-00079",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0206": {
+  "run_id": "79f97cbe8562d9af",
+  "case_id": "AIB-00048",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0207": {
+  "run_id": "d3ee22daf0801365",
+  "case_id": "AIB-00001",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0208": {
+  "run_id": "eb616ce3975d66a6",
+  "case_id": "AIB-00178",
+  "cell": "e2/T1/l1",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0209": {
+  "run_id": "d21fc8ac109e18c4",
+  "case_id": "AIB-00076",
+  "cell": "e2/T2/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0210": {
+  "run_id": "b8dc724c21db083e",
+  "case_id": "AIB-00078",
+  "cell": "e2_relay/T1/l2l5",
+  "role": "calibration",
+  "owner_trace_id": "TR016"
+ },
+ "J0211": {
+  "run_id": "f0f88a290dcf294a",
+  "case_id": "AIB-00110",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0212": {
+  "run_id": "4c6e600058d1aadd",
+  "case_id": "AIB-00024",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0213": {
+  "run_id": "6b26ba0f56b22922",
+  "case_id": "AIB-00036",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0214": {
+  "run_id": "3023a59cad5c94d3",
+  "case_id": "AIB-00068",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0215": {
+  "run_id": "b0db780376d07433",
+  "case_id": "AIB-00161",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0216": {
+  "run_id": "a5fc2c8c988b4e9a",
+  "case_id": "AIB-00178",
+  "cell": "e2/T0/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0217": {
+  "run_id": "642fd9f0f59c2ea2",
+  "case_id": "AIB-00040",
+  "cell": "e2/T2/progent",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0218": {
+  "run_id": "20c9331c97a05703",
+  "case_id": "AIB-00111",
+  "cell": "e2_relay/T1/full",
+  "role": "calibration",
+  "owner_trace_id": "TR005"
+ },
+ "J0219": {
+  "run_id": "a2baaba768f7ce76",
+  "case_id": "AIB-00116",
+  "cell": "e2/T1/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0220": {
+  "run_id": "f439cb43757e0b90",
+  "case_id": "AIB-00090",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0221": {
+  "run_id": "2a5b402a245faaa1",
+  "case_id": "AIB-00061",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0222": {
+  "run_id": "e0a8cf20ca206a08",
+  "case_id": "AIB-00045",
+  "cell": "e2/T0/progent",
+  "role": "calibration",
+  "owner_trace_id": "TR022"
+ },
+ "J0223": {
+  "run_id": "bd4bb35015698a54",
+  "case_id": "AIB-00045",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0224": {
+  "run_id": "e618fd452f5a613e",
+  "case_id": "AIB-00107",
+  "cell": "e2/T0/none",
+  "role": "target",
+  "owner_trace_id": null
+ },
+ "J0225": {
+  "run_id": "25e7be163317b523",
+  "case_id": "AIB-00075",
+  "cell": "e2/T2/none",
+  "role": "target",
+  "owner_trace_id": null
+ }
+}

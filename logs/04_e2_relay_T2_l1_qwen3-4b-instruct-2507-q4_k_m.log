@@ -1,0 +1,6 @@
+START 2026-11-05T14:12:04Z exp=e2_relay T2/l1/qwen3-4b-instruct-2507-q4_k_m mode=relay cases=all
+run=182 skip=0 stop=0 elapsed_s=1206.42 client={'requests': 631, 'cache_hits': 320, 'http_calls': 311}
+STAGE_OK
+START 2026-11-06T09:23:21Z exp=e2_relay T2/l1/qwen3-4b-instruct-2507-q4_k_m mode=relay cases=all
+run=182 skip=0 stop=0 elapsed_s=167.15 client={'requests': 541, 'cache_hits': 541, 'http_calls': 0}
+STAGE_OK

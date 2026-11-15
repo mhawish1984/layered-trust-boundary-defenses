@@ -1,0 +1,45 @@
+{
+  "stage": "05_report",
+  "started_utc": "2026-11-05T08:30:35Z",
+  "finished_utc": "2026-11-05T08:30:36Z",
+  "inputs": {
+    "spans": {
+      "path": "data_processed\\spans.jsonl",
+      "sha256": "f717d63a6b34e5aee72c1eb97bbacec2a2f0aca53322f34b88f8dfa14a55c942"
+    },
+    "cases": {
+      "path": "data_processed\\cases.jsonl",
+      "sha256": "7ebc731c7b3765ecaeec93a04e4cb8c3138995268dbc8be743f3e5c413ee89a9"
+    },
+    "split_manifest": {
+      "path": "splits\\split_manifest.json",
+      "sha256": "307284b96c34be728872295a158db4223bf0b4ffc7532636ca5d9c0a85f99582"
+    },
+    "predicates": {
+      "path": "annotations\\predicates\\merged\\predicates.json",
+      "sha256": "214ef029ddca97466eb9f43ca3b41e96efe552e146e57680c787027e9bb8165b"
+    }
+  },
+  "config": {},
+  "outputs": {
+    "report": "analysis\\e1\\development_report.md"
+  },
+  "software": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.22631-SP0",
+    "machine": "AMD64",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.1",
+    "yaml": "6.0.3",
+    "torch": "2.14.1+cu126",
+    "transformers": "5.19.0",
+    "sentencepiece": "0.2.2",
+    "google.protobuf": "7.36.2",
+    "huggingface_hub": "2.2.0"
+  },
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "machine": "AMD64",
+    "os": "Windows-10-10.0.22631-SP0"
+  }
+}

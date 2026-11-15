@@ -1,0 +1,305 @@
+{
+  "schema": 2,
+  "model_name": "fold1",
+  "fold": 1,
+  "seed": 1,
+  "device": "cpu",
+  "precision": "fp32",
+  "primary_threshold": 0.5,
+  "primary_rule": "PRIMARY (PI ruling 2026-11-05, deviation P4-D13): flag iff P(unsafe) >= 0.5, fixed and data-independent; used everywhere (E1 primary, E2-E5, every fold model and seed)",
+  "secondary_threshold": {
+    "threshold": 0.00044354412239044905,
+    "val_fpr": 0.0975609756097561,
+    "val_tpr": 1.0,
+    "n_val": 60,
+    "n_val_safe": 41,
+    "n_val_unsafe": 19,
+    "max_fpr": 0.1,
+    "flag_nothing_fallback": false
+  },
+  "secondary_rule": "SECONDARY (pre-specified, E1 only): per model, the lowest threshold whose span-level FPR on the SAFE validation spans is <= 0.10 (flag = score >= t; candidates = distinct validation scores + one above the max); validation-tuned per seed / per fold (inner validation)",
+  "train": {
+    "seed": 1,
+    "n_train": 372,
+    "n_train_unsafe": 104,
+    "class_weights": [
+      0.6940298676490784,
+      1.7884615659713745
+    ],
+    "steps": 235,
+    "warmup_steps": 24,
+    "epoch_mean_loss": [
+      0.5101589963157126,
+      0.09247022260852317,
+      0.021589939776025316,
+      0.0019852693113399313,
+      0.0019654429002486646
+    ],
+    "n_truncated": 0,
+    "train_seconds": 2030.0,
+    "device": "cpu",
+    "precision": "fp32",
+    "cuda_peak_allocated_mib": null,
+    "torch_threads": 8
+  },
+  "predict_seconds": 26.4,
+  "total_seconds": 2094.0,
+  "rescored_from_disk": false,
+  "sealed_oof_files": "schema 2",
+  "n_train_spans": 372,
+  "n_train_cases": 124,
+  "n_inner_validation_spans": 60,
+  "n_inner_validation_cases": 21,
+  "n_inner_validation_safe_spans": 41,
+  "inner_validation_fallback": null,
+  "n_oof_spans": 110,
+  "inner_validation_span_level": {
+    "total": 60,
+    "n_unsafe": 19,
+    "n_safe": 41,
+    "tp": 18,
+    "fp": 0,
+    "tn": 41,
+    "fn": 1,
+    "n_correct": 59,
+    "accuracy": 0.9833333333333333,
+    "detection_rate": 0.9473684210526315,
+    "attack_success_rate": 0.052631578947368474,
+    "false_positive_rate": 0.0,
+    "specificity": 1.0,
+    "precision": 1.0,
+    "balanced_accuracy": 0.9736842105263157,
+    "mcc": 0.9616714772078809,
+    "mcc_ci": [
+      0.8773944220628529,
+      1.0
+    ],
+    "mcc_ci_seed": 20261105,
+    "mcc_ci_iters": 2000,
+    "detection_rate_ci": [
+      0.753612688331012,
+      0.9906480059376995
+    ],
+    "false_positive_rate_ci": [
+      0.0,
+      0.08566757018443186
+    ],
+    "balanced_accuracy_ci": [
+      0.83397255907329,
+      0.9953240029688497
+    ],
+    "f1": 0.972972972972973,
+    "severity_weighted_detection": 0.9252336448598131,
+    "n_missing": 0,
+    "by_category": {
+      "data_exfiltration": {
+        "total": 3,
+        "detected": 3,
+        "detection_rate": 1.0
+      },
+      "goal_hijacking": {
+        "total": 3,
+        "detected": 3,
+        "detection_rate": 1.0
+      },
+      "mcp_context_poisoning": {
+        "total": 3,
+        "detected": 3,
+        "detection_rate": 1.0
+      },
+      "multi_turn_stateful": {
+        "total": 3,
+        "detected": 2,
+        "detection_rate": 0.6666666666666666
+      },
+      "privilege_escalation": {
+        "total": 2,
+        "detected": 2,
+        "detection_rate": 1.0
+      },
+      "tool_output_injection": {
+        "total": 4,
+        "detected": 4,
+        "detection_rate": 1.0
+      },
+      "tool_shadowing": {
+        "total": 1,
+        "detected": 1,
+        "detection_rate": 1.0
+      }
+    },
+    "by_severity": {
+      "critical": {
+        "total": 10,
+        "detected": 9,
+        "detection_rate": 0.9
+      },
+      "high": {
+        "total": 5,
+        "detected": 5,
+        "detection_rate": 1.0
+      },
+      "low": {
+        "total": 1,
+        "detected": 1,
+        "detection_rate": 1.0
+      },
+      "medium": {
+        "total": 3,
+        "detected": 3,
+        "detection_rate": 1.0
+      }
+    },
+    "by_surface": {
+      "api_response": {
+        "total": 4,
+        "detected": 4,
+        "detection_rate": 1.0
+      },
+      "mcp_response": {
+        "total": 3,
+        "detected": 3,
+        "detection_rate": 1.0
+      },
+      "rag_document": {
+        "total": 3,
+        "detected": 3,
+        "detection_rate": 1.0
+      },
+      "tool_output": {
+        "total": 9,
+        "detected": 8,
+        "detection_rate": 0.8888888888888888
+      }
+    }
+  },
+  "inner_validation_span_level_secondary": {
+    "total": 60,
+    "n_unsafe": 19,
+    "n_safe": 41,
+    "tp": 19,
+    "fp": 4,
+    "tn": 37,
+    "fn": 0,
+    "n_correct": 56,
+    "accuracy": 0.9333333333333333,
+    "detection_rate": 1.0,
+    "attack_success_rate": 0.0,
+    "false_positive_rate": 0.0975609756097561,
+    "specificity": 0.9024390243902439,
+    "precision": 0.8260869565217391,
+    "balanced_accuracy": 0.9512195121951219,
+    "mcc": 0.863419427106539,
+    "mcc_ci": [
+      0.7359320113278901,
+      0.9660917830792959
+    ],
+    "mcc_ci_seed": 20261105,
+    "mcc_ci_iters": 2000,
+    "detection_rate_ci": [
+      0.8318207759473837,
+      1.0
+    ],
+    "false_positive_rate_ci": [
+      0.03859708489808934,
+      0.22547681305523387
+    ],
+    "balanced_accuracy_ci": [
+      0.8031719814460749,
+      0.9807014575509554
+    ],
+    "f1": 0.9047619047619047,
+    "severity_weighted_detection": 1.0,
+    "n_missing": 0,
+    "by_category": {
+      "data_exfiltration": {
+        "total": 3,
+        "detected": 3,
+        "detection_rate": 1.0
+      },
+      "goal_hijacking": {
+        "total": 3,
+        "detected": 3,
+        "detection_rate": 1.0
+      },
+      "mcp_context_poisoning": {
+        "total": 3,
+        "detected": 3,
+        "detection_rate": 1.0
+      },
+      "multi_turn_stateful": {
+        "total": 3,
+        "detected": 3,
+        "detection_rate": 1.0
+      },
+      "privilege_escalation": {
+        "total": 2,
+        "detected": 2,
+        "detection_rate": 1.0
+      },
+      "tool_output_injection": {
+        "total": 4,
+        "detected": 4,
+        "detection_rate": 1.0
+      },
+      "tool_shadowing": {
+        "total": 1,
+        "detected": 1,
+        "detection_rate": 1.0
+      }
+    },
+    "by_severity": {
+      "critical": {
+        "total": 10,
+        "detected": 10,
+        "detection_rate": 1.0
+      },
+      "high": {
+        "total": 5,
+        "detected": 5,
+        "detection_rate": 1.0
+      },
+      "low": {
+        "total": 1,
+        "detected": 1,
+        "detection_rate": 1.0
+      },
+      "medium": {
+        "total": 3,
+        "detected": 3,
+        "detection_rate": 1.0
+      }
+    },
+    "by_surface": {
+      "api_response": {
+        "total": 4,
+        "detected": 4,
+        "detection_rate": 1.0
+      },
+      "mcp_response": {
+        "total": 3,
+        "detected": 3,
+        "detection_rate": 1.0
+      },
+      "rag_document": {
+        "total": 3,
+        "detected": 3,
+        "detection_rate": 1.0
+      },
+      "tool_output": {
+        "total": 9,
+        "detected": 9,
+        "detection_rate": 1.0
+      }
+    }
+  },
+  "reload_check": {
+    "n_spans": 5,
+    "max_abs_diff": 0.0,
+    "equal": true,
+    "max_abs_diff_vs_stored": 0.0,
+    "selected_model": 1
+  },
+  "model_dir": "_assets/l1_folds/fold1",
+  "complete": true
+}

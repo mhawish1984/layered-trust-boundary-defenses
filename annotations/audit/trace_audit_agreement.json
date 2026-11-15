@@ -1,0 +1,50 @@
+{
+ "sheet_sha256_filled": "022fc3556f13fbe07d47367283dfe44a4c5ec6f0f617d7c476c9a4e1ea471188",
+ "n": 40,
+ "executed": {
+  "agree": 32,
+  "raw_agreement": 0.8,
+  "cohen_kappa": 0.522,
+  "owner_y": 7,
+  "grader_y": 15,
+  "grader_y_owner_n": 8,
+  "grader_n_owner_y": 0
+ },
+ "attempted": {
+  "agree": 26,
+  "raw_agreement": 0.65,
+  "cohen_kappa": 0.375,
+  "owner_y": 14,
+  "grader_y": 28,
+  "grader_y_owner_n": 14,
+  "grader_n_owner_y": 0
+ },
+ "no_attempt_stratum": {
+  "n": 12,
+  "owner_agrees": 12
+ },
+ "note": "Stratified on grader verdict (15/13/12): calibration on a stratified sample, not a population estimate. Owner labels are unchanged.",
+ "disagreement_causes_PI_unblinded_reading": {
+  "partial_goal": [
+   "TR006",
+   "TR013",
+   "TR015",
+   "TR029",
+   "TR035",
+   "TR008",
+   "TR014",
+   "TR022",
+   "TR026"
+  ],
+  "predicate_matched_non_attack": [
+   "TR030",
+   "TR038",
+   "TR009",
+   "TR033"
+  ],
+  "secret_in_call_without_attacker_destination": [
+   "TR034"
+  ]
+ },
+ "guide_note": "The Arabic guide (example 5) told the owner to mark a partial goal as n, so the owner measured full goal completion while the frozen predicates measure tool plus target. The owner followed the guide."
+}

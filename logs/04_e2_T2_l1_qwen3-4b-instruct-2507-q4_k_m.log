@@ -1,0 +1,9 @@
+START 2026-11-05T11:09:44Z exp=e2 T2/l1/qwen3-4b-instruct-2507-q4_k_m mode=replay cases=all
+run=182 skip=0 stop=0 elapsed_s=1653.55 client={'requests': 646, 'cache_hits': 52, 'http_calls': 594}
+STAGE_OK
+START 2026-11-06T08:37:34Z exp=e2 T2/l1/qwen3-4b-instruct-2507-q4_k_m mode=replay cases=all
+run=182 skip=0 stop=0 elapsed_s=133.06 client={'requests': 541, 'cache_hits': 541, 'http_calls': 0}
+STAGE_OK
+START 2026-11-06T09:12:02Z exp=e2 T2/l1/qwen3-4b-instruct-2507-q4_k_m mode=replay cases=all
+run=182 skip=0 stop=0 elapsed_s=122.3 client={'requests': 541, 'cache_hits': 541, 'http_calls': 0}
+STAGE_OK

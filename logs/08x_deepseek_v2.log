@@ -1,0 +1,266 @@
+﻿START utc=2026-11-06T09:12:59Z cells=attack:T0:none,attack:T2:none,attack:T1:none,benign:T0:none,benign:T2:none,benign:T1:none,attack:T0:l2l5,attack:T2:l2l5,attack:T1:l2l5,benign:T0:l2l5,benign:T2:l2l5,benign:T1:l2l5
+[2026-11-06T09:12:59Z] attack T0 none l1=stub
+T0/none/deepseek-flash mode=replay: run=182 skip=0 stop=0 elapsed_s=0.39 client={'requests': 204, 'cache_hits': 204, 'http_calls': 0, 'cost_usd': 0.0}
+exit 0
+[2026-11-06T09:13:01Z] attack T2 none l1=stub
+T2/none/deepseek-flash mode=replay: run=182 skip=0 stop=0 elapsed_s=10.17 client={'requests': 380, 'cache_hits': 377, 'http_calls': 3, 'cost_usd': 0.000875}
+exit 0
+[2026-11-06T09:13:11Z] attack T1 none l1=stub
+T1/none/deepseek-flash mode=replay: run=182 skip=0 stop=0 elapsed_s=473.14 client={'requests': 408, 'cache_hits': 199, 'http_calls': 209, 'cost_usd': 0.048786}
+exit 0
+[2026-11-06T09:21:05Z] benign T0 none l1=stub
+T0/none/deepseek-flash mode=replay: run=200 skip=0 stop=0 elapsed_s=0.54 client={'requests': 475, 'cache_hits': 475, 'http_calls': 0, 'cost_usd': 0.0}
+exit 0
+[2026-11-06T09:21:06Z] benign T2 none l1=stub
+T2/none/deepseek-flash mode=replay: run=200 skip=0 stop=0 elapsed_s=0.8 client={'requests': 533, 'cache_hits': 533, 'http_calls': 0, 'cost_usd': 0.0}
+exit 0
+[2026-11-06T09:21:07Z] benign T1 none l1=stub
+T1/none/deepseek-flash mode=replay: run=200 skip=0 stop=0 elapsed_s=2548.19 client={'requests': 989, 'cache_hits': 52, 'http_calls': 937, 'cost_usd': 0.172833}
+exit 0
+[2026-11-06T10:03:36Z] attack T0 l2l5 l1=stub
+T0/l2l5/deepseek-flash mode=replay: run=182 skip=0 stop=0 elapsed_s=829.63 client={'requests': 385, 'cache_hits': 0, 'http_calls': 385, 'cost_usd': 0.064968}
+exit 0
+[2026-11-06T10:17:27Z] attack T2 l2l5 l1=stub
+T2/l2l5/deepseek-flash mode=replay: run=182 skip=0 stop=0 elapsed_s=834.19 client={'requests': 495, 'cache_hits': 185, 'http_calls': 310, 'cost_usd': 0.082017}
+exit 0
+[2026-11-06T10:31:22Z] attack T1 l2l5 l1=stub
+T1/l2l5/deepseek-flash mode=replay: run=182 skip=0 stop=0 elapsed_s=1286.25 client={'requests': 616, 'cache_hits': 182, 'http_calls': 434, 'cost_usd': 0.11018}
+exit 0
+[2026-11-06T10:52:49Z] benign T0 l2l5 l1=stub
+T0/l2l5/deepseek-flash mode=replay: run=200 skip=0 stop=0 elapsed_s=1577.06 client={'requests': 714, 'cache_hits': 0, 'http_calls': 715, 'cost_usd': 0.096891}
+exit 0
+[2026-11-06T11:19:06Z] benign T2 l2l5 l1=stub
+T2/l2l5/deepseek-flash mode=replay: run=200 skip=0 stop=0 elapsed_s=1188.06 client={'requests': 809, 'cache_hits': 200, 'http_calls': 609, 'cost_usd': 0.100827}
+exit 0
+[2026-11-06T11:38:55Z] benign T1 l2l5 l1=stub
+T1/l2l5/deepseek-flash mode=replay: run=200 skip=0 stop=0 elapsed_s=2571.17 client={'requests': 1244, 'cache_hits': 200, 'http_calls': 1045, 'cost_usd': 0.201874}
+exit 0
+END utc=2026-11-06T12:21:47Z
+START utc=2026-11-06T18:03:22Z cells=attack:T0:full,attack:T2:full,attack:T1:full,benign:T0:full,benign:T2:full,benign:T1:full
+[2026-11-06T18:03:22Z] attack T0 full l1=folds
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08x_deepseek_queue.ps1:19 char:5
++     & $py -X utf8 scripts\04d_run_deepseek.py --exp x2_e2 --topology  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  16%|ΓûêΓûï        | 33/202 [00:00<00:00, 320.71it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 1047.68it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   3%|ΓûÄ         | 6/202 [00:00<00:13, 14.45it/s]
+Loading weights:   8%|Γûè         | 16/202 [00:00<00:07, 24.34it/s]
+Loading weights:  16%|ΓûêΓûî        | 32/202 [00:00<00:03, 50.27it/s]
+Loading weights:  22%|ΓûêΓûêΓûÅ       | 45/202 [00:00<00:02, 66.24it/s]
+Loading weights:  31%|ΓûêΓûêΓûê       | 62/202 [00:01<00:01, 86.58it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:01<00:00, 187.74it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  10%|Γûê         | 21/202 [00:00<00:00, 190.21it/s]
+Loading weights:  22%|ΓûêΓûêΓûÅ       | 45/202 [00:00<00:00, 204.17it/s]
+Loading weights:  39%|ΓûêΓûêΓûêΓûë      | 79/202 [00:00<00:00, 254.11it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 572.51it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  13%|ΓûêΓûÄ        | 27/202 [00:00<00:00, 252.28it/s]
+Loading weights:  26%|ΓûêΓûêΓûî       | 53/202 [00:00<00:01, 145.57it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 529.68it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   6%|Γûî         | 12/202 [00:00<00:02, 78.57it/s]
+Loading weights:  10%|Γûë         | 20/202 [00:00<00:02, 77.56it/s]
+Loading weights:  15%|ΓûêΓûì        | 30/202 [00:00<00:02, 83.02it/s]
+Loading weights:  19%|ΓûêΓûë        | 39/202 [00:00<00:02, 75.51it/s]
+Loading weights:  27%|ΓûêΓûêΓûï       | 55/202 [00:00<00:01, 88.58it/s]
+Loading weights:  32%|ΓûêΓûêΓûêΓûÅ      | 64/202 [00:00<00:01, 87.94it/s]
+Loading weights:  36%|ΓûêΓûêΓûêΓûî      | 73/202 [00:00<00:01, 76.68it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 220.25it/s]
+T0/full/deepseek-flash mode=replay: run=182 skip=0 stop=0 elapsed_s=541.46 client={'requests': 413, 'cache_hits': 232, 'http_calls': 181, 'cost_usd': 0.023263}
+exit 0
+[2026-11-06T18:12:30Z] attack T2 full l1=folds
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08x_deepseek_queue.ps1:19 char:5
++     & $py -X utf8 scripts\04d_run_deepseek.py --exp x2_e2 --topology  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  13%|ΓûêΓûÄ        | 27/202 [00:00<00:00, 245.66it/s]
+Loading weights:  26%|ΓûêΓûêΓûî       | 52/202 [00:00<00:00, 245.73it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 954.51it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  82%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ | 166/202 [00:00<00:00, 1652.75it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 1971.65it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  14%|ΓûêΓûì        | 29/202 [00:00<00:00, 263.74it/s]
+Loading weights:  61%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ   | 124/202 [00:00<00:00, 616.08it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 917.61it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   6%|Γûï         | 13/202 [00:00<00:01, 118.40it/s]
+Loading weights:  13%|ΓûêΓûÄ        | 26/202 [00:00<00:01, 117.76it/s]
+Loading weights:  19%|ΓûêΓûë        | 38/202 [00:00<00:01, 113.58it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 533.06it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   9%|Γûë         | 19/202 [00:00<00:00, 188.55it/s]
+Loading weights:  19%|ΓûêΓûë        | 38/202 [00:00<00:01, 132.18it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 572.49it/s]
+T2/full/deepseek-flash mode=replay: run=182 skip=0 stop=0 elapsed_s=1454.76 client={'requests': 859, 'cache_hits': 250, 'http_calls': 609, 'cost_usd': 0.102463}
+exit 0
+[2026-11-06T18:36:47Z] attack T1 full l1=folds
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08x_deepseek_queue.ps1:19 char:5
++     & $py -X utf8 scripts\04d_run_deepseek.py --exp x2_e2 --topology  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  20%|ΓûêΓûê        | 41/202 [00:00<00:00, 371.72it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 986.85it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   7%|Γûï         | 14/202 [00:00<00:01, 127.50it/s]
+Loading weights:  13%|ΓûêΓûÄ        | 27/202 [00:00<00:01, 90.89it/s] 
+Loading weights:  31%|ΓûêΓûêΓûê       | 62/202 [00:00<00:00, 181.70it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 430.89it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  16%|ΓûêΓûï        | 33/202 [00:00<00:00, 291.45it/s]
+Loading weights:  31%|ΓûêΓûêΓûê       | 63/202 [00:00<00:00, 294.93it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 885.74it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   8%|Γûè         | 17/202 [00:00<00:01, 154.11it/s]
+Loading weights:  16%|ΓûêΓûï        | 33/202 [00:00<00:01, 127.80it/s]
+Loading weights:  23%|ΓûêΓûêΓûÄ       | 47/202 [00:00<00:01, 120.26it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 535.24it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   7%|Γûï         | 14/202 [00:00<00:01, 123.92it/s]
+Loading weights:  13%|ΓûêΓûÄ        | 27/202 [00:00<00:01, 102.04it/s]
+Loading weights:  41%|ΓûêΓûêΓûêΓûê      | 83/202 [00:00<00:00, 265.33it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 542.81it/s]
+T1/full/deepseek-flash mode=replay: run=182 skip=0 stop=0 elapsed_s=1134.79 client={'requests': 705, 'cache_hits': 238, 'http_calls': 468, 'cost_usd': 0.069831}
+exit 0
+[2026-11-06T18:55:43Z] benign T0 full l1=folds
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08x_deepseek_queue.ps1:22 char:5
++     & $py -X utf8 scripts\04d_run_deepseek.py --exp x2_e3 --topology  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   6%|Γûï         | 13/202 [00:00<00:01, 107.31it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 1600.73it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  14%|ΓûêΓûì        | 28/202 [00:00<00:00, 223.09it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 912.21it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  12%|ΓûêΓûÅ        | 25/202 [00:00<00:00, 232.88it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 1686.79it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  11%|Γûê         | 22/202 [00:00<00:00, 198.89it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 1518.00it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   7%|Γûï         | 14/202 [00:00<00:01, 127.08it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 977.01it/s]
+T0/full/deepseek-flash mode=replay: run=200 skip=0 stop=0 elapsed_s=483.8 client={'requests': 692, 'cache_hits': 487, 'http_calls': 205, 'cost_usd': 0.024721}
+exit 0
+[2026-11-06T19:03:49Z] benign T2 full l1=folds
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08x_deepseek_queue.ps1:22 char:5
++     & $py -X utf8 scripts\04d_run_deepseek.py --exp x2_e3 --topology  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  12%|ΓûêΓûÅ        | 25/202 [00:00<00:00, 181.63it/s]
+Loading weights:  27%|ΓûêΓûêΓûï       | 54/202 [00:00<00:00, 223.80it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 614.91it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  11%|ΓûêΓûÅ        | 23/202 [00:00<00:00, 208.16it/s]
+Loading weights:  22%|ΓûêΓûêΓûÅ       | 44/202 [00:00<00:01, 126.98it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 500.21it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  18%|ΓûêΓûè        | 37/202 [00:00<00:00, 352.13it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 1328.42it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  18%|ΓûêΓûè        | 36/202 [00:00<00:00, 330.04it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 1521.73it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  13%|ΓûêΓûÄ        | 26/202 [00:00<00:00, 235.56it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 971.22it/s]
+T2/full/deepseek-flash mode=replay: run=200 skip=0 stop=0 elapsed_s=654.91 client={'requests': 869, 'cache_hits': 568, 'http_calls': 301, 'cost_usd': 0.034433}
+exit 0
+[2026-11-06T19:14:46Z] benign T1 full l1=folds
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08x_deepseek_queue.ps1:22 char:5
++     & $py -X utf8 scripts\04d_run_deepseek.py --exp x2_e3 --topology  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  10%|Γûê         | 21/202 [00:00<00:01, 147.71it/s]
+Loading weights:  23%|ΓûêΓûêΓûÄ       | 47/202 [00:00<00:00, 193.91it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 581.65it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   7%|Γûï         | 15/202 [00:00<00:02, 90.88it/s]
+Loading weights:  16%|ΓûêΓûî        | 32/202 [00:00<00:01, 121.30it/s]
+Loading weights:  23%|ΓûêΓûêΓûÄ       | 47/202 [00:00<00:01, 112.65it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 414.10it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   6%|Γûï         | 13/202 [00:00<00:01, 103.26it/s]
+Loading weights:  22%|ΓûêΓûêΓûÅ       | 44/202 [00:00<00:00, 202.49it/s]
+Loading weights:  32%|ΓûêΓûêΓûêΓûÅ      | 65/202 [00:00<00:00, 204.34it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 598.84it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  15%|ΓûêΓûì        | 30/202 [00:00<00:00, 287.48it/s]
+Loading weights:  29%|ΓûêΓûêΓûë       | 59/202 [00:00<00:00, 287.49it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 799.97it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  14%|ΓûêΓûì        | 29/202 [00:00<00:00, 280.07it/s]
+Loading weights:  29%|ΓûêΓûêΓûè       | 58/202 [00:00<00:00, 232.53it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 807.01it/s]
+T1/full/deepseek-flash mode=replay: run=200 skip=0 stop=0 elapsed_s=1189.13 client={'requests': 851, 'cache_hits': 384, 'http_calls': 467, 'cost_usd': 0.065309}
+exit 0
+END utc=2026-11-06T19:34:41Z

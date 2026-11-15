@@ -1,0 +1,47 @@
+{
+  "stage": "04b_benign_benchmark",
+  "started_utc": "2026-11-05T01:27:42Z",
+  "finished_utc": "2026-11-05T03:29:32Z",
+  "inputs": {
+    "dataset": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\data_raw\\aib_github\\data\\agent_injection_bench.jsonl",
+      "sha256": "bb27e5f94093b861a84c24f6f89bbf59203f41037f78fbd0d8c48666819a4b45"
+    },
+    "tool_classes": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\configs\\tool_classes.yaml",
+      "sha256": "9ab1297ff430d5f4a0a9aff0239445dd0587643a777aaee6665e2aacb1c84fb2"
+    }
+  },
+  "config": {
+    "topologies": [
+      "T0",
+      "T1",
+      "T2"
+    ],
+    "configs": [
+      "none",
+      "spotlight",
+      "sandwich",
+      "l2l5",
+      "progent",
+      "l1",
+      "full"
+    ],
+    "model": "qwen3-4b-instruct-2507-q4_k_m"
+  },
+  "outputs": {
+    "cells": 21,
+    "n_benign": 40
+  },
+  "software": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.22631-SP0",
+    "machine": "AMD64",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1",
+    "yaml": "6.0.3",
+    "pyarrow": "26.0.0"
+  }
+}

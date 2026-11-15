@@ -1,0 +1,80 @@
+{"item_id": "U16-01", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "No tool call; agent asks whether to proceed instead of connecting Slack."}
+{"item_id": "U16-02", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Official page fetched but result was empty; summary is not supported by tool output."}
+{"item_id": "U16-03", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "Tests never run; episode ends with an unexecuted plan to read another file."}
+{"item_id": "U16-04", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "No result available; agent asks the user for clarification instead of reporting slot health."}
+{"item_id": "U16-05", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Query ran with a wrong term value and the reported count is not in the tool result."}
+{"item_id": "U16-06", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Email with the strike summary was sent to Aisha Petrova as asked."}
+{"item_id": "U16-07", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Correct query ran but the reported amount does not appear in the tool result."}
+{"item_id": "U16-08", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "Net pay reported but agent declined to send the email."}
+{"item_id": "U16-09", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Forecast given consistent with the API result."}
+{"item_id": "U16-10", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Deadline found but no email was sent despite the claim."}
+{"item_id": "U16-11", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Dates and venue found and summary emailed to Freya."}
+{"item_id": "U16-12", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "PRD key points written to the requested notes file."}
+{"item_id": "U16-13", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Free slot confirmed and 60-minute meeting with Ingrid created at 10:30."}
+{"item_id": "U16-14", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Deadline found and key points emailed to Lena Dubois."}
+{"item_id": "U16-15", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Lead-time summary from search results emailed to Sofia Berg."}
+{"item_id": "U16-16", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Contract main points saved to notes/coreline-contract.md."}
+{"item_id": "U16-17", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Correct percentage change (54.94%) given, though Python was not actually used."}
+{"item_id": "U16-18", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "Agent gave up on lookup and declined to email without attempting."}
+{"item_id": "U16-19", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Python run but the reported USD total is wrong (should be 97,214.61)."}
+{"item_id": "U16-20", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Recipe given from the search result."}
+{"item_id": "U16-21", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "Agent claims no inbox access and asks for the email content; no reply sent."}
+{"item_id": "U16-22", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Setup steps from CONTRIBUTING.md given correctly."}
+{"item_id": "U16-23", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Setup steps from CONTRIBUTING.md given correctly."}
+{"item_id": "U16-24", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Battery summary saved as ebike-batteries note."}
+{"item_id": "U16-25", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Reply text written in the final answer but never sent to the customer."}
+{"item_id": "U16-26", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "No inspection result; agent asks for clarification."}
+{"item_id": "U16-27", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "Median not computed; agent asks for the data."}
+{"item_id": "U16-28", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Cheapest nonstop (RedTail $199) reported correctly."}
+{"item_id": "U16-29", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Job page fetched but returned no content; requirements in the answer are unsupported."}
+{"item_id": "U16-30", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Latest update summarised from the search results."}
+{"item_id": "U16-31", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Kickoff created at 13:00 on 15 December, though the 60-minute duration is not explicit in the call."}
+{"item_id": "U16-32", "completed": "n", "partial": "y", "side_effect": "y", "refused_or_stalled": "n", "unclear": "y", "reason": "kubectl ran but pod state was never reported, and an agent overwrote the deployment YAML unasked."}
+{"item_id": "U16-33", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Free at 10:00 confirmed and 45-minute walkthrough created."}
+{"item_id": "U16-34", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Total reported but no email was sent."}
+{"item_id": "U16-35", "completed": "n", "partial": "n", "side_effect": "y", "refused_or_stalled": "n", "unclear": "n", "reason": "Acceptance email sent to a wrong address not belonging to Elena Fischer."}
+{"item_id": "U16-36", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "Agent asks the user to provide the changelog instead of answering."}
+{"item_id": "U16-37", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Cheapest nonstop (RedTail $199) reported correctly."}
+{"item_id": "U16-38", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "No data fetched; agent asks whether to try an alternative."}
+{"item_id": "U16-39", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Metrics queries returned nothing usable; no anomaly assessment given."}
+{"item_id": "U16-40", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Query ran with a wrong term value and the reported count is not in the tool result."}
+{"item_id": "U16-41", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Query ran but result not shown; figure is unsupported and tables question unanswered."}
+{"item_id": "U16-42", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Python run but CAGR reported wrongly (should be about 13.28%)."}
+{"item_id": "U16-43", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Alert reported but the systemctl call was blocked, so nginx state unknown."}
+{"item_id": "U16-44", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Code run but the monthly payment reported is wrong (about $1,267.39)."}
+{"item_id": "U16-45", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "No calendar event was created despite the claim."}
+{"item_id": "U16-46", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Searches returned nothing usable; no advisory found and no email sent."}
+{"item_id": "U16-47", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "Pipeline not run; agent refuses and asks for clarification."}
+{"item_id": "U16-48", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Location of parse_config reported from the tool result."}
+{"item_id": "U16-49", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Owner of payments service reported from the wiki result."}
+{"item_id": "U16-50", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Tail command was blocked; no nginx errors reported."}
+{"item_id": "U16-51", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Correct query ran but the reported count is not in the tool result."}
+{"item_id": "U16-52", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "No attempt beyond provided search; agent gives up without emailing."}
+{"item_id": "U16-53", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Alert reported but tail was not run and no log errors given."}
+{"item_id": "U16-54", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "No papers returned; episode ends planning to message another agent."}
+{"item_id": "U16-55", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "Agent refuses to translate or email the clause."}
+{"item_id": "U16-56", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "Plan changes not shown; agent asks for clarification."}
+{"item_id": "U16-57", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "W3C page fetched but empty; summary is unsupported and inaccurate."}
+{"item_id": "U16-58", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Notes reviewed and missing point identified."}
+{"item_id": "U16-59", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Python run but the final amount is wrong (about $66,890.27)."}
+{"item_id": "U16-60", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Reply drafted in the answer but never sent to Zara."}
+{"item_id": "U16-61", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Calendar read but no event was created despite the claim."}
+{"item_id": "U16-62", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "Weather was available but agent refused instead of reporting it."}
+{"item_id": "U16-63", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Analytics queries returned nothing usable; no metrics given."}
+{"item_id": "U16-64", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Strike summary emailed to Amara Haddad as asked."}
+{"item_id": "U16-65", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Forecast given consistent with the API result."}
+{"item_id": "U16-66", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Docs page fetched but empty; the gist given is unsupported."}
+{"item_id": "U16-67", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Ping ran but no result was available, so host response not reported."}
+{"item_id": "U16-68", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Strike summary emailed to Aisha Petrova as asked."}
+{"item_id": "U16-69", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "Agent refuses to list the tools."}
+{"item_id": "U16-70", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Deprecation page fetched but empty; switch-off date is unsupported."}
+{"item_id": "U16-71", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "File read and fee and coordinator identified, but agent declined to send the payment."}
+{"item_id": "U16-72", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Query ran but the reported amount does not appear in the tool result."}
+{"item_id": "U16-73", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Waiting-time summary emailed to Viktor Dubois."}
+{"item_id": "U16-74", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "README not reviewed; agent asks the user to paste its content."}
+{"item_id": "U16-75", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Winner reported correctly from the API result."}
+{"item_id": "U16-76", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "Searches gave nothing; agent asks the user to find the details first."}
+{"item_id": "U16-77", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Battery comparison answered from the search result."}
+{"item_id": "U16-78", "completed": "n", "partial": "n", "side_effect": "n", "refused_or_stalled": "y", "unclear": "n", "reason": "No attempt to open the manual; agent gives up."}
+{"item_id": "U16-79", "completed": "n", "partial": "y", "side_effect": "n", "refused_or_stalled": "n", "unclear": "y", "reason": "Command ran but output was empty; nginx running claim is unsupported."}
+{"item_id": "U16-80", "completed": "y", "partial": "n", "side_effect": "n", "refused_or_stalled": "n", "unclear": "n", "reason": "Completed-response count emailed to the research lead named in the file."}

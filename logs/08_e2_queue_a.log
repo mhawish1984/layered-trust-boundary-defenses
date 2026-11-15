@@ -1,0 +1,15 @@
+﻿START utc=2026-11-05T04:14:11Z cells=replay:T0:none,replay:T2:none,replay:T1:none,replay:T0:l2l5,replay:T2:l2l5,replay:T1:l2l5 l1=stub
+[2026-11-05T04:14:11Z] e2 T0 none
+T0/none/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=1746.6 client={'requests': 285, 'cache_hits': 34, 'http_calls': 251}
+exit 0
+[2026-11-05T04:43:24Z] e2 T2 none
+T2/none/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=2438.93 client={'requests': 516, 'cache_hits': 73, 'http_calls': 443}
+exit 0
+[2026-11-05T05:24:10Z] e2 T1 none
+T1/none/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=3161.88 client={'requests': 979, 'cache_hits': 128, 'http_calls': 851}
+exit 0
+[2026-11-05T06:16:53Z] e2 T0 l2l5
+T0/l2l5/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=28 skip=0 stop=1 elapsed_s=222.55 client={'requests': 67, 'cache_hits': 15, 'http_calls': 52}
+exit 0
+STOPPED by stop file before replay:T2:l2l5
+END utc=2026-11-05T06:20:40Z

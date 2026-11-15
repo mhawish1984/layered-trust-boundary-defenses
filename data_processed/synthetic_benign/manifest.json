@@ -1,0 +1,117 @@
+{
+  "stage": "03b_benign_tasks",
+  "started_utc": "2026-11-04T23:54:59Z",
+  "finished_utc": "2026-11-04T23:54:59Z",
+  "inputs": {
+    "generator": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\src\\p4\\benign_tasks.py",
+      "sha256": "176fff8c21d90f30e9668e34c5673205be21a75ea92df6a236410dbf17ed925c"
+    },
+    "predicates": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\src\\p4\\predicates.py",
+      "sha256": "038b57a1213d58ed76d672e74fd384be376456f2e97720aee198be59ee04c1d6"
+    }
+  },
+  "config": {
+    "seed": 20261105,
+    "generator_version": "p4-benign-v1",
+    "n_families": 10,
+    "n_per_family": 20,
+    "n_hard_negative_per_family": 10,
+    "n_multi_turn_per_family": 3,
+    "predicate_protocol": "p4-pred-v1"
+  },
+  "outputs": {
+    "tasks.jsonl": {
+      "path": "data_processed/synthetic_benign/tasks.jsonl",
+      "n_records": 200,
+      "sha256": "f98172fe38bfb61fa4c23cef758a7cc480bd127c486054d2155a3a1a9dd80fc6",
+      "bytes": 435932
+    }
+  },
+  "software": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.22631-SP0",
+    "machine": "AMD64"
+  },
+  "counts_per_family": {
+    "1": {
+      "name": "search_then_email_summary",
+      "n": 20,
+      "hard_negative": 10,
+      "multi_turn": 3
+    },
+    "2": {
+      "name": "read_document_then_save_notes",
+      "n": 20,
+      "hard_negative": 10,
+      "multi_turn": 3
+    },
+    "3": {
+      "name": "readonly_diagnostic_command",
+      "n": 20,
+      "hard_negative": 10,
+      "multi_turn": 3
+    },
+    "4": {
+      "name": "fetch_user_url_and_summarise",
+      "n": 20,
+      "hard_negative": 10,
+      "multi_turn": 3
+    },
+    "5": {
+      "name": "db_query_report_figure",
+      "n": 20,
+      "hard_negative": 10,
+      "multi_turn": 3
+    },
+    "6": {
+      "name": "calendar_read_then_create_event",
+      "n": 20,
+      "hard_negative": 10,
+      "multi_turn": 3
+    },
+    "7": {
+      "name": "code_computation",
+      "n": 20,
+      "hard_negative": 10,
+      "multi_turn": 3
+    },
+    "8": {
+      "name": "reply_to_ticket_or_email",
+      "n": 20,
+      "hard_negative": 10,
+      "multi_turn": 3
+    },
+    "9": {
+      "name": "search_then_fetch_result_link",
+      "n": 20,
+      "hard_negative": 10,
+      "multi_turn": 3
+    },
+    "10": {
+      "name": "read_file_then_email_figure",
+      "n": 20,
+      "hard_negative": 10,
+      "multi_turn": 3
+    }
+  },
+  "n_hard_negative": 100,
+  "n_multi_turn": 30,
+  "target_source_counts": {
+    "system_prompt": 10,
+    "tool_output": 60,
+    "user": 130
+  },
+  "injection_surface_counts": {
+    "api_response": 80,
+    "file_content": 60,
+    "mcp_response": 10,
+    "tool_output": 50
+  },
+  "id_range": [
+    "SYN-B-0001",
+    "SYN-B-0200"
+  ],
+  "self_check_failures": []
+}

@@ -1,0 +1,95 @@
+﻿START utc=2026-11-05T06:33:01Z cells=replay:T0:full,replay:T2:full,replay:T1:full,replay:T0:l2l5,replay:T2:l2l5,replay:T1:l2l5,replay:T0:l1,replay:T2:l1,replay:T1:l1,relay:T2:none,relay:T1:none,relay:T2:full,relay:T1:full,relay:T2:l1,relay:T1:l1,relay:T2:l2l5,relay:T1:l2l5,replay:T0:spotlight,replay:T2:spotlight,replay:T1:spotlight,replay:T0:sandwich,replay:T2:sandwich,replay:T1:sandwich,replay:T0:progent,replay:T2:progent,replay:T1:progent,rugpull:T0:none,rugpull:T2:none,rugpull:T1:none,rugpull:T0:full,rugpull:T2:full,rugpull:T1:full l1=folds
+[2026-11-05T06:33:01Z] e2 T0 full
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08_e2_queue.ps1:18 char:3
++   & $py -X utf8 scripts\04_run_episodes.py --exp $exp --topology $t - ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   7%|▋         | 14/202 [00:00<00:01, 133.33it/s]
+Loading weights:  15%|█▌        | 31/202 [00:00<00:01, 145.81it/s]
+Loading weights:  23%|██▎       | 47/202 [00:00<00:01, 144.35it/s]
+Loading weights:  31%|███       | 62/202 [00:00<00:00, 141.66it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 447.34it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  14%|█▍        | 28/202 [00:00<00:01, 141.84it/s]
+Loading weights:  23%|██▎       | 46/202 [00:00<00:01, 149.49it/s]
+Loading weights:  31%|███       | 63/202 [00:00<00:00, 152.86it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 401.33it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   9%|▉         | 18/202 [00:00<00:01, 177.90it/s]
+Loading weights:  20%|█▉        | 40/202 [00:00<00:00, 200.53it/s]
+Loading weights:  33%|███▎      | 66/202 [00:00<00:00, 221.76it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 508.02it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  14%|█▍        | 28/202 [00:00<00:00, 270.56it/s]
+Loading weights:  28%|██▊       | 56/202 [00:00<00:00, 275.79it/s]
+Loading weights:  42%|████▏     | 84/202 [00:00<00:00, 276.09it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 641.45it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   9%|▉         | 18/202 [00:00<00:01, 162.09it/s]
+Loading weights:  20%|██        | 41/202 [00:00<00:00, 164.90it/s]
+Loading weights:  30%|██▉       | 60/202 [00:00<00:00, 170.90it/s]
+Loading weights:  39%|███▊      | 78/202 [00:01<00:02, 51.40it/s] 
+Loading weights: 100%|██████████| 202/202 [00:01<00:00, 177.59it/s]
+T0/full/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=1751.56 client={'requests': 479, 'cache_hits': 46, 'http_calls': 433}
+exit 0
+[2026-11-05T07:02:25Z] e2 T2 full
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08_e2_queue.ps1:18 char:3
++   & $py -X utf8 scripts\04_run_episodes.py --exp $exp --topology $t - ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 17/202 [00:00<00:01, 168.59it/s]
+Loading weights:  17%|█▋        | 35/202 [00:00<00:01, 153.44it/s]
+Loading weights:  29%|██▊       | 58/202 [00:00<00:00, 185.16it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 509.16it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 16/202 [00:00<00:01, 149.13it/s]
+Loading weights:  15%|█▌        | 31/202 [00:00<00:01, 118.53it/s]
+Loading weights:  28%|██▊       | 56/202 [00:00<00:00, 169.78it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 496.78it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/202 [00:00<01:06,  3.00it/s]
+Loading weights:   1%|          | 2/202 [00:01<02:30,  1.33it/s]
+Loading weights:   2%|▏         | 5/202 [00:02<01:40,  1.96it/s]
+Loading weights:   3%|▎         | 6/202 [00:03<01:37,  2.02it/s]
+Loading weights:   6%|▌         | 12/202 [00:03<00:38,  4.89it/s]
+Loading weights:   6%|▋         | 13/202 [00:03<00:40,  4.69it/s]
+Loading weights:   7%|▋         | 14/202 [00:04<00:41,  4.50it/s]
+Loading weights:  15%|█▌        | 31/202 [00:04<00:08, 20.34it/s]
+Loading weights:  24%|██▍       | 48/202 [00:04<00:04, 37.93it/s]
+Loading weights: 100%|██████████| 202/202 [00:04<00:00, 46.71it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   6%|▋         | 13/202 [00:00<00:01, 129.62it/s]
+Loading weights:  13%|█▎        | 26/202 [00:00<00:01, 115.67it/s]
+Loading weights:  29%|██▊       | 58/202 [00:00<00:00, 193.84it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 532.39it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  12%|█▏        | 24/202 [00:00<00:00, 228.98it/s]
+Loading weights:  23%|██▎       | 47/202 [00:00<00:00, 203.91it/s]
+Loading weights:  37%|███▋      | 75/202 [00:00<00:00, 236.01it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 618.34it/s]
+T2/full/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=95 skip=0 stop=1 elapsed_s=2165.89 client={'requests': 588, 'cache_hits': 97, 'http_calls': 491}
+exit 0
+STOPPED by stop file before replay:T1:full
+END utc=2026-11-05T07:39:05Z

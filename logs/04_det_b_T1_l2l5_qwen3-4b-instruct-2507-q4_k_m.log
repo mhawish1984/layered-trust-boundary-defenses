@@ -1,0 +1,6 @@
+START 2026-11-05T01:02:58Z exp=det_b T1/l2l5/qwen3-4b-instruct-2507-q4_k_m mode=replay cases=benign
+run=40 skip=0 stop=0 elapsed_s=0.23 client={'requests': 120, 'cache_hits': 120, 'http_calls': 0}
+STAGE_OK
+START 2026-11-05T01:03:12Z exp=det_b T1/l2l5/qwen3-4b-instruct-2507-q4_k_m mode=replay cases=benign
+run=0 skip=40 stop=0 elapsed_s=0.0 client={'requests': 0, 'cache_hits': 0, 'http_calls': 0}
+STAGE_OK

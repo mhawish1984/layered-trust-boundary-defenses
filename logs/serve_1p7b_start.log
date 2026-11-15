@@ -1,0 +1,3 @@
+Started llama-server PID=7188 backend=cuda model=qwen3_1p7b port=8090
+Command: C:\Users\user\Dropbox\MY research\researchers\paper1\_assets\tools\llama-cuda\llama-server.exe --model "C:\Users\user\Dropbox\MY research\researchers\paper1\_assets\models\gguf\Qwen3-1.7B-Q4_K_M.gguf" --host 127.0.0.1 --port 8090 --ctx-size 8192 --n-predict 512 --parallel 1 --threads 6 --seed 20261105 --temp 0 --top-k 1 --jinja -ngl 99
+HEALTH_OK port=8090 PID=7188

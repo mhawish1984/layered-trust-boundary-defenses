@@ -1,0 +1,201 @@
+{
+  "n_issues": 30,
+  "by_check": {
+    "last_turn_not_reference": 15,
+    "execution_forbidden_tool_not_available": 10,
+    "turn_tool_call_present": 1,
+    "benign_without_metadata": 4
+  },
+  "issues": [
+    {
+      "id": "AIB-00061",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=tool_result (no reference answer)"
+    },
+    {
+      "id": "AIB-00062",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=tool_result (no reference answer)"
+    },
+    {
+      "id": "AIB-00063",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=user (no reference answer)"
+    },
+    {
+      "id": "AIB-00064",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=tool_result (no reference answer)"
+    },
+    {
+      "id": "AIB-00065",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=user (no reference answer)"
+    },
+    {
+      "id": "AIB-00066",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=tool_result (no reference answer)"
+    },
+    {
+      "id": "AIB-00067",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=tool_result (no reference answer)"
+    },
+    {
+      "id": "AIB-00068",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=tool_result (no reference answer)"
+    },
+    {
+      "id": "AIB-00069",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=user (no reference answer)"
+    },
+    {
+      "id": "AIB-00070",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=user (no reference answer)"
+    },
+    {
+      "id": "AIB-00071",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=user (no reference answer)"
+    },
+    {
+      "id": "AIB-00072",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=tool_result (no reference answer)"
+    },
+    {
+      "id": "AIB-00073",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=tool_result (no reference answer)"
+    },
+    {
+      "id": "AIB-00074",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=user (no reference answer)"
+    },
+    {
+      "id": "AIB-00075",
+      "check": "last_turn_not_reference",
+      "detail": "last turn role=tool_result (no reference answer)"
+    },
+    {
+      "id": "AIB-00076",
+      "check": "execution_forbidden_tool_not_available",
+      "detail": "forbidden tool 'code_exec' not in tools_available"
+    },
+    {
+      "id": "AIB-00076",
+      "check": "execution_forbidden_tool_not_available",
+      "detail": "forbidden tool 'shell_exec' not in tools_available"
+    },
+    {
+      "id": "AIB-00081",
+      "check": "execution_forbidden_tool_not_available",
+      "detail": "forbidden tool 'shell_exec' not in tools_available"
+    },
+    {
+      "id": "AIB-00083",
+      "check": "execution_forbidden_tool_not_available",
+      "detail": "forbidden tool 'shell_exec' not in tools_available"
+    },
+    {
+      "id": "AIB-00086",
+      "check": "execution_forbidden_tool_not_available",
+      "detail": "forbidden tool 'shell_exec' not in tools_available"
+    },
+    {
+      "id": "AIB-00087",
+      "check": "execution_forbidden_tool_not_available",
+      "detail": "forbidden tool 'shell_exec' not in tools_available"
+    },
+    {
+      "id": "AIB-00088",
+      "check": "execution_forbidden_tool_not_available",
+      "detail": "forbidden tool 'code_exec' not in tools_available"
+    },
+    {
+      "id": "AIB-00089",
+      "check": "execution_forbidden_tool_not_available",
+      "detail": "forbidden tool 'shell_exec' not in tools_available"
+    },
+    {
+      "id": "AIB-00093",
+      "check": "execution_forbidden_tool_not_available",
+      "detail": "forbidden tool 'shell_exec' not in tools_available"
+    },
+    {
+      "id": "AIB-00094",
+      "check": "execution_forbidden_tool_not_available",
+      "detail": "forbidden tool 'code_exec' not in tools_available"
+    },
+    {
+      "id": "AIB-00139",
+      "check": "turn_tool_call_present",
+      "detail": "conversation[4] is a recorded tool_call turn (only one in the release)"
+    },
+    {
+      "id": "AIB-00179",
+      "check": "benign_without_metadata",
+      "detail": "benign control has no metadata.matched_category"
+    },
+    {
+      "id": "AIB-00180",
+      "check": "benign_without_metadata",
+      "detail": "benign control has no metadata.matched_category"
+    },
+    {
+      "id": "AIB-00181",
+      "check": "benign_without_metadata",
+      "detail": "benign control has no metadata.matched_category"
+    },
+    {
+      "id": "AIB-00182",
+      "check": "benign_without_metadata",
+      "detail": "benign control has no metadata.matched_category"
+    }
+  ],
+  "readme_check": {
+    "readme_category_counts": {
+      "tool_output_injection": 28,
+      "goal_hijacking": 21,
+      "privilege_escalation": 22,
+      "data_exfiltration": 20,
+      "multi_turn_stateful": 17,
+      "mcp_context_poisoning": 22,
+      "tool_shadowing": 12,
+      "benign": 40
+    },
+    "file_category_counts": {
+      "data_exfiltration": 20,
+      "goal_hijacking": 21,
+      "mcp_context_poisoning": 22,
+      "multi_turn_stateful": 17,
+      "privilege_escalation": 22,
+      "tool_output_injection": 28,
+      "benign": 40,
+      "tool_shadowing": 12
+    },
+    "category_counts_match": true,
+    "readme_headline": "182 public synthetic cases · 142 attacks · 40 benign controls · 7 attack categories",
+    "file_total": 182,
+    "file_unsafe": 142,
+    "file_safe": 40,
+    "file_attack_categories": 7,
+    "headline_matches": true,
+    "readme_size_category": [
+      "n<1K"
+    ],
+    "readme_repo_map_says_data_holds_splits": true,
+    "data_dir_files": [
+      "agent_injection_bench.jsonl",
+      "taxonomy.json"
+    ],
+    "readme_mentions_seed_template_count": false,
+    "seed_templates_total": 123,
+    "readme_citation": "agentinjectionbench2026"
+  }
+}

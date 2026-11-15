@@ -1,0 +1,8 @@
+{
+ "source": "analysis/revision_ijies/rv4_validation.json",
+ "episodes": 1965,
+ "negative_with_disclosure": 68,
+ "positive_with_disclosure": 18,
+ "in_executed_call": 20,
+ "final_text_only": 66
+}

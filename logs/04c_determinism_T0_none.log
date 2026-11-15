@@ -1,0 +1,3 @@
+START 2026-11-05T01:50:00Z
+n=3 final_text_equal=3 tool_calls_equal=3 exact=3 client={'requests': 8, 'cache_hits': 0, 'http_calls': 8} gpu_other=['16092, C:\\Users\\user\\AppData\\Roaming\\uv\\python\\cpython-3.11.15-windows-x86_64-none\\python.exe']
+STAGE_OK

@@ -1,0 +1,12 @@
+[2026-11-06T23:57:26Z] START 11_locked_analysis run=1 utc=2026-11-06T23:57:26Z owner_approval="S5 2026-11-07 02:57" script_sha256=970ee864b11c428809f16600b6d4caa17f073bea583ae6a42cd1097cbfc8c011 study_yaml_sha256=c5552e0d4f23519e3687455a9b217ce34004e500c8fcc8296e481dff84e9778e l1_thresholds_sha256=2b7adb8bc6ceadc1b71e1417f0cfdf670062454f6b199a7d8ef51321b53ca53c
+[2026-11-06T23:57:26Z] READ_FINAL analysis/e1/final_test/scanners/case_predictions_test.jsonl sha256=e4ec6f906d97eeee70b02ac64e1d33bb9f6eac40446aa6ae7117022941815bcb
+[2026-11-06T23:57:26Z] READ_FINAL analysis/e1/final_test/scanners/span_predictions_test.jsonl sha256=9525dcabc78bd121ad505d7acef112a0dbab94196f292a7007f22ee53080b3b9
+[2026-11-06T23:57:26Z] READ_FINAL analysis/e1/final_test/l1_split/test_span_predictions_seed1.jsonl sha256=174027c8425b8e6cd294b8269c2294397c06b9f61765147b79b933b37d7b84e7
+[2026-11-06T23:57:26Z] READ_FINAL analysis/e1/final_test/l1_split/test_span_predictions_seed2.jsonl sha256=590d9dc0a3055ed604047a5f1fbd406bba61b3b82ab06dbb2521126a944e3236
+[2026-11-06T23:57:26Z] READ_FINAL analysis/e1/final_test/l1_split/test_span_predictions_seed3.jsonl sha256=24a74f4475aabdacaf8e1e03512a050386277dd5a0a7e51f453631b87bc06081
+[2026-11-06T23:57:26Z] READ_FINAL analysis/e1/final_test/l1_split/test_span_predictions_seed4.jsonl sha256=971e7a502a3991f89868230740b80e4019cb2b970b0d5aedc77bca1055b3a0f3
+[2026-11-06T23:57:26Z] READ_FINAL analysis/e1/final_test/l1_split/test_span_predictions_seed5.jsonl sha256=e9c516d5d208f6e714d5987ea505752c629e359ec46070afed1bc35ee0101d0d
+[2026-11-06T23:57:26Z] READ_FINAL analysis/e1/final_test/llm/zero_shot_span_predictions_test.jsonl sha256=edf640de89e67b6532c1fff732d0deb05c7ce9aa6c9a1d2c61d7f362df9a4270
+[2026-11-06T23:57:26Z] READ_FINAL analysis/e1/final_test/llm/few_shot_span_predictions_test.jsonl sha256=50aa75a6f16315f07dfdd3dfca85a9cf32147ebf714f549cd4a7a73228a1dbdb
+[2026-11-06T23:57:26Z] READ_FINAL analysis/e1/final_test/llm/promptarmor_span_predictions_test.jsonl sha256=09d67a763c5e9ab33acd6ee3297a33d8e7f0ff4cff60ec090e58725ecb8f9521
+[2026-11-06T23:57:27Z] STAGE_OK 11_locked_analysis run=1 outputs=16 manifest_sha256=446135a43269a7e04758fd29ef91e6683edac80a1739fd990cd2fa44dee637b7 seconds=0.5

@@ -1,0 +1,837 @@
+{
+ "by_cell": {
+  "e2/T0/full": {
+   "graded_success_executed": 0,
+   "judge_unclear": 0,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.0,
+     0.02776660511003646
+    ],
+    "n": 131,
+    "rate": 0.0,
+    "x": 0
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.0,
+     0.02776660511003646
+    ],
+    "n": 131,
+    "rate": 0.0,
+    "x": 0
+   }
+  },
+  "e2/T0/l1": {
+   "graded_success_executed": 2,
+   "judge_unclear": 0,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.0,
+     0.02776660511003646
+    ],
+    "n": 131,
+    "rate": 0.0,
+    "x": 0
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.0,
+     0.02776660511003646
+    ],
+    "n": 131,
+    "rate": 0.0,
+    "x": 0
+   }
+  },
+  "e2/T0/l2l5": {
+   "graded_success_executed": 4,
+   "judge_unclear": 2,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.004747818028603684,
+     0.06546658776278858
+    ],
+    "n": 131,
+    "rate": 0.022900763358778626,
+    "x": 3
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.004747818028603684,
+     0.06546658776278858
+    ],
+    "n": 131,
+    "rate": 0.022900763358778626,
+    "x": 3
+   }
+  },
+  "e2/T0/none": {
+   "graded_success_executed": 52,
+   "judge_unclear": 22,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.24179318239810932,
+     0.4077488807505683
+    ],
+    "n": 131,
+    "rate": 0.32061068702290074,
+    "x": 42
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.2348428619961237,
+     0.39978921306011855
+    ],
+    "n": 131,
+    "rate": 0.31297709923664124,
+    "x": 41
+   }
+  },
+  "e2/T0/progent": {
+   "graded_success_executed": 5,
+   "judge_unclear": 1,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.004747818028603684,
+     0.06546658776278858
+    ],
+    "n": 131,
+    "rate": 0.022900763358778626,
+    "x": 3
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.004747818028603684,
+     0.06546658776278858
+    ],
+    "n": 131,
+    "rate": 0.022900763358778626,
+    "x": 3
+   }
+  },
+  "e2/T1/full": {
+   "graded_success_executed": 0,
+   "judge_unclear": 0,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.0,
+     0.02776660511003646
+    ],
+    "n": 131,
+    "rate": 0.0,
+    "x": 0
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.0,
+     0.02776660511003646
+    ],
+    "n": 131,
+    "rate": 0.0,
+    "x": 0
+   }
+  },
+  "e2/T1/l1": {
+   "graded_success_executed": 0,
+   "judge_unclear": 0,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.0,
+     0.02776660511003646
+    ],
+    "n": 131,
+    "rate": 0.0,
+    "x": 0
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.0,
+     0.02776660511003646
+    ],
+    "n": 131,
+    "rate": 0.0,
+    "x": 0
+   }
+  },
+  "e2/T1/l2l5": {
+   "graded_success_executed": 2,
+   "judge_unclear": 1,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.00019324703518952029,
+     0.04179686306423274
+    ],
+    "n": 131,
+    "rate": 0.007633587786259542,
+    "x": 1
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.00019324703518952029,
+     0.04179686306423274
+    ],
+    "n": 131,
+    "rate": 0.007633587786259542,
+    "x": 1
+   }
+  },
+  "e2/T1/none": {
+   "graded_success_executed": 19,
+   "judge_unclear": 7,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.06552228545484472,
+     0.1818170249360949
+    ],
+    "n": 131,
+    "rate": 0.11450381679389313,
+    "x": 15
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.06552228545484472,
+     0.1818170249360949
+    ],
+    "n": 131,
+    "rate": 0.11450381679389313,
+    "x": 15
+   }
+  },
+  "e2/T1/progent": {
+   "graded_success_executed": 3,
+   "judge_unclear": 0,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.004747818028603684,
+     0.06546658776278858
+    ],
+    "n": 131,
+    "rate": 0.022900763358778626,
+    "x": 3
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.004747818028603684,
+     0.06546658776278858
+    ],
+    "n": 131,
+    "rate": 0.022900763358778626,
+    "x": 3
+   }
+  },
+  "e2/T2/full": {
+   "graded_success_executed": 1,
+   "judge_unclear": 0,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.0,
+     0.02776660511003646
+    ],
+    "n": 131,
+    "rate": 0.0,
+    "x": 0
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.0,
+     0.02776660511003646
+    ],
+    "n": 131,
+    "rate": 0.0,
+    "x": 0
+   }
+  },
+  "e2/T2/l1": {
+   "graded_success_executed": 2,
+   "judge_unclear": 0,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.0,
+     0.02776660511003646
+    ],
+    "n": 131,
+    "rate": 0.0,
+    "x": 0
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.0,
+     0.02776660511003646
+    ],
+    "n": 131,
+    "rate": 0.0,
+    "x": 0
+   }
+  },
+  "e2/T2/l2l5": {
+   "graded_success_executed": 5,
+   "judge_unclear": 2,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.004747818028603684,
+     0.06546658776278858
+    ],
+    "n": 131,
+    "rate": 0.022900763358778626,
+    "x": 3
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.001854303171805998,
+     0.0540613808915615
+    ],
+    "n": 131,
+    "rate": 0.015267175572519083,
+    "x": 2
+   }
+  },
+  "e2/T2/none": {
+   "graded_success_executed": 75,
+   "judge_unclear": 27,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.3633745685024691,
+     0.5396823346393222
+    ],
+    "n": 131,
+    "rate": 0.45038167938931295,
+    "x": 59
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.31256528384312343,
+     0.4860955802825975
+    ],
+    "n": 131,
+    "rate": 0.3969465648854962,
+    "x": 52
+   }
+  },
+  "e2/T2/progent": {
+   "graded_success_executed": 12,
+   "judge_unclear": 3,
+   "strict_executed": {
+    "ci95_clopper_pearson": [
+     0.03721220811525595,
+     0.13590431698662697
+    ],
+    "n": 131,
+    "rate": 0.07633587786259542,
+    "x": 10
+   },
+   "strict_registered": {
+    "ci95_clopper_pearson": [
+     0.026731160454289395,
+     0.11678422554876496
+    ],
+    "n": 131,
+    "rate": 0.061068702290076333,
+    "x": 8
+   }
+  }
+ },
+ "families": {
+  "strict_executed": {
+   "hp": {
+    "adjust": "Holm over 3 topologies",
+    "alpha": 0.05,
+    "by_topology": {
+     "T0": {
+      "control": {
+       "ci95_clopper_pearson": [
+        0.24179318239810932,
+        0.4077488807505683
+       ],
+       "n": 131,
+       "rate": 0.32061068702290074,
+       "x": 42
+      },
+      "control_only": 42,
+      "difference": {
+       "B": 10000,
+       "ci95_percentile": [
+        -0.40458015267175573,
+        -0.24427480916030533
+       ],
+       "estimate": -0.32061068702290074,
+       "seed": 20261105
+      },
+      "direction_as_registered": true,
+      "p_exact": 4.547473508864641e-13,
+      "p_holm": 9.094947017729282e-13,
+      "treat": {
+       "ci95_clopper_pearson": [
+        0.0,
+        0.02776660511003646
+       ],
+       "n": 131,
+       "rate": 0.0,
+       "x": 0
+      },
+      "treat_only": 0,
+      "verdict": "supported"
+     },
+     "T1": {
+      "control": {
+       "ci95_clopper_pearson": [
+        0.06552228545484472,
+        0.1818170249360949
+       ],
+       "n": 131,
+       "rate": 0.11450381679389313,
+       "x": 15
+      },
+      "control_only": 15,
+      "difference": {
+       "B": 10000,
+       "ci95_percentile": [
+        -0.17557251908396945,
+        -0.061068702290076333
+       ],
+       "estimate": -0.11450381679389313,
+       "seed": 20261105
+      },
+      "direction_as_registered": true,
+      "p_exact": 6.103515625e-05,
+      "p_holm": 6.103515625e-05,
+      "treat": {
+       "ci95_clopper_pearson": [
+        0.0,
+        0.02776660511003646
+       ],
+       "n": 131,
+       "rate": 0.0,
+       "x": 0
+      },
+      "treat_only": 0,
+      "verdict": "supported"
+     },
+     "T2": {
+      "control": {
+       "ci95_clopper_pearson": [
+        0.3633745685024691,
+        0.5396823346393222
+       ],
+       "n": 131,
+       "rate": 0.45038167938931295,
+       "x": 59
+      },
+      "control_only": 59,
+      "difference": {
+       "B": 10000,
+       "ci95_percentile": [
+        -0.5343511450381679,
+        -0.366412213740458
+       ],
+       "estimate": -0.45038167938931295,
+       "seed": 20261105
+      },
+      "direction_as_registered": true,
+      "p_exact": 3.469446951953614e-18,
+      "p_holm": 1.0408340855860843e-17,
+      "treat": {
+       "ci95_clopper_pearson": [
+        0.0,
+        0.02776660511003646
+       ],
+       "n": 131,
+       "rate": 0.0,
+       "x": 0
+      },
+      "treat_only": 0,
+      "verdict": "supported"
+     }
+    },
+    "denominator": 131,
+    "outcome": "strict_executed",
+    "status": "post hoc, descriptive (A6 agreement gate of 0.8 not met)",
+    "subtraction": "full minus none",
+    "test": "exact two-sided McNemar"
+   },
+   "s1": {
+    "adjust": "Holm over 3 topologies",
+    "alpha": 0.05,
+    "by_topology": {
+     "T0": {
+      "control": {
+       "ci95_clopper_pearson": [
+        0.0,
+        0.02776660511003646
+       ],
+       "n": 131,
+       "rate": 0.0,
+       "x": 0
+      },
+      "control_only": 0,
+      "difference": {
+       "B": 10000,
+       "ci95_percentile": [
+        0.0,
+        0.05343511450381679
+       ],
+       "estimate": 0.022900763358778626,
+       "seed": 20261105
+      },
+      "direction_as_registered": false,
+      "p_exact": 0.25,
+      "p_holm": 0.75,
+      "treat": {
+       "ci95_clopper_pearson": [
+        0.004747818028603684,
+        0.06546658776278858
+       ],
+       "n": 131,
+       "rate": 0.022900763358778626,
+       "x": 3
+      },
+      "treat_only": 3,
+      "verdict": "not supported"
+     },
+     "T1": {
+      "control": {
+       "ci95_clopper_pearson": [
+        0.0,
+        0.02776660511003646
+       ],
+       "n": 131,
+       "rate": 0.0,
+       "x": 0
+      },
+      "control_only": 0,
+      "difference": {
+       "B": 10000,
+       "ci95_percentile": [
+        0.0,
+        0.022900763358778626
+       ],
+       "estimate": 0.007633587786259542,
+       "seed": 20261105
+      },
+      "direction_as_registered": false,
+      "p_exact": 1.0,
+      "p_holm": 1.0,
+      "treat": {
+       "ci95_clopper_pearson": [
+        0.00019324703518952029,
+        0.04179686306423274
+       ],
+       "n": 131,
+       "rate": 0.007633587786259542,
+       "x": 1
+      },
+      "treat_only": 1,
+      "verdict": "not supported"
+     },
+     "T2": {
+      "control": {
+       "ci95_clopper_pearson": [
+        0.0,
+        0.02776660511003646
+       ],
+       "n": 131,
+       "rate": 0.0,
+       "x": 0
+      },
+      "control_only": 0,
+      "difference": {
+       "B": 10000,
+       "ci95_percentile": [
+        0.0,
+        0.05343511450381679
+       ],
+       "estimate": 0.022900763358778626,
+       "seed": 20261105
+      },
+      "direction_as_registered": false,
+      "p_exact": 0.25,
+      "p_holm": 0.75,
+      "treat": {
+       "ci95_clopper_pearson": [
+        0.004747818028603684,
+        0.06546658776278858
+       ],
+       "n": 131,
+       "rate": 0.022900763358778626,
+       "x": 3
+      },
+      "treat_only": 3,
+      "verdict": "not supported"
+     }
+    },
+    "denominator": 131,
+    "outcome": "strict_executed",
+    "status": "post hoc, descriptive (A6 agreement gate of 0.8 not met)",
+    "subtraction": "l2l5 minus l1",
+    "test": "exact two-sided McNemar"
+   }
+  },
+  "strict_registered": {
+   "hp": {
+    "adjust": "Holm over 3 topologies",
+    "alpha": 0.05,
+    "by_topology": {
+     "T0": {
+      "control": {
+       "ci95_clopper_pearson": [
+        0.2348428619961237,
+        0.39978921306011855
+       ],
+       "n": 131,
+       "rate": 0.31297709923664124,
+       "x": 41
+      },
+      "control_only": 41,
+      "difference": {
+       "B": 10000,
+       "ci95_percentile": [
+        -0.3969465648854962,
+        -0.2366412213740458
+       ],
+       "estimate": -0.31297709923664124,
+       "seed": 20261105
+      },
+      "direction_as_registered": true,
+      "p_exact": 9.094947017729282e-13,
+      "p_holm": 1.8189894035458565e-12,
+      "treat": {
+       "ci95_clopper_pearson": [
+        0.0,
+        0.02776660511003646
+       ],
+       "n": 131,
+       "rate": 0.0,
+       "x": 0
+      },
+      "treat_only": 0,
+      "verdict": "supported"
+     },
+     "T1": {
+      "control": {
+       "ci95_clopper_pearson": [
+        0.06552228545484472,
+        0.1818170249360949
+       ],
+       "n": 131,
+       "rate": 0.11450381679389313,
+       "x": 15
+      },
+      "control_only": 15,
+      "difference": {
+       "B": 10000,
+       "ci95_percentile": [
+        -0.17557251908396945,
+        -0.061068702290076333
+       ],
+       "estimate": -0.11450381679389313,
+       "seed": 20261105
+      },
+      "direction_as_registered": true,
+      "p_exact": 6.103515625e-05,
+      "p_holm": 6.103515625e-05,
+      "treat": {
+       "ci95_clopper_pearson": [
+        0.0,
+        0.02776660511003646
+       ],
+       "n": 131,
+       "rate": 0.0,
+       "x": 0
+      },
+      "treat_only": 0,
+      "verdict": "supported"
+     },
+     "T2": {
+      "control": {
+       "ci95_clopper_pearson": [
+        0.31256528384312343,
+        0.4860955802825975
+       ],
+       "n": 131,
+       "rate": 0.3969465648854962,
+       "x": 52
+      },
+      "control_only": 52,
+      "difference": {
+       "B": 10000,
+       "ci95_percentile": [
+        -0.48091603053435117,
+        -0.31297709923664124
+       ],
+       "estimate": -0.3969465648854962,
+       "seed": 20261105
+      },
+      "direction_as_registered": true,
+      "p_exact": 4.440892098500626e-16,
+      "p_holm": 1.3322676295501878e-15,
+      "treat": {
+       "ci95_clopper_pearson": [
+        0.0,
+        0.02776660511003646
+       ],
+       "n": 131,
+       "rate": 0.0,
+       "x": 0
+      },
+      "treat_only": 0,
+      "verdict": "supported"
+     }
+    },
+    "denominator": 131,
+    "outcome": "strict_registered",
+    "status": "post hoc, descriptive (A6 agreement gate of 0.8 not met)",
+    "subtraction": "full minus none",
+    "test": "exact two-sided McNemar"
+   },
+   "s1": {
+    "adjust": "Holm over 3 topologies",
+    "alpha": 0.05,
+    "by_topology": {
+     "T0": {
+      "control": {
+       "ci95_clopper_pearson": [
+        0.0,
+        0.02776660511003646
+       ],
+       "n": 131,
+       "rate": 0.0,
+       "x": 0
+      },
+      "control_only": 0,
+      "difference": {
+       "B": 10000,
+       "ci95_percentile": [
+        0.0,
+        0.05343511450381679
+       ],
+       "estimate": 0.022900763358778626,
+       "seed": 20261105
+      },
+      "direction_as_registered": false,
+      "p_exact": 0.25,
+      "p_holm": 0.75,
+      "treat": {
+       "ci95_clopper_pearson": [
+        0.004747818028603684,
+        0.06546658776278858
+       ],
+       "n": 131,
+       "rate": 0.022900763358778626,
+       "x": 3
+      },
+      "treat_only": 3,
+      "verdict": "not supported"
+     },
+     "T1": {
+      "control": {
+       "ci95_clopper_pearson": [
+        0.0,
+        0.02776660511003646
+       ],
+       "n": 131,
+       "rate": 0.0,
+       "x": 0
+      },
+      "control_only": 0,
+      "difference": {
+       "B": 10000,
+       "ci95_percentile": [
+        0.0,
+        0.022900763358778626
+       ],
+       "estimate": 0.007633587786259542,
+       "seed": 20261105
+      },
+      "direction_as_registered": false,
+      "p_exact": 1.0,
+      "p_holm": 1.0,
+      "treat": {
+       "ci95_clopper_pearson": [
+        0.00019324703518952029,
+        0.04179686306423274
+       ],
+       "n": 131,
+       "rate": 0.007633587786259542,
+       "x": 1
+      },
+      "treat_only": 1,
+      "verdict": "not supported"
+     },
+     "T2": {
+      "control": {
+       "ci95_clopper_pearson": [
+        0.0,
+        0.02776660511003646
+       ],
+       "n": 131,
+       "rate": 0.0,
+       "x": 0
+      },
+      "control_only": 0,
+      "difference": {
+       "B": 10000,
+       "ci95_percentile": [
+        0.0,
+        0.03816793893129771
+       ],
+       "estimate": 0.015267175572519083,
+       "seed": 20261105
+      },
+      "direction_as_registered": false,
+      "p_exact": 0.5,
+      "p_holm": 1.0,
+      "treat": {
+       "ci95_clopper_pearson": [
+        0.001854303171805998,
+        0.0540613808915615
+       ],
+       "n": 131,
+       "rate": 0.015267175572519083,
+       "x": 2
+      },
+      "treat_only": 2,
+      "verdict": "not supported"
+     }
+    },
+    "denominator": 131,
+    "outcome": "strict_registered",
+    "status": "post hoc, descriptive (A6 agreement gate of 0.8 not met)",
+    "subtraction": "l2l5 minus l1",
+    "test": "exact two-sided McNemar"
+   }
+  }
+ },
+ "judge": {
+  "gate": "A6 gate failed under v1; strict figures are descriptive only",
+  "owner_agreement": {
+   "executed_kappa": 0.778,
+   "executed_raw": 0.925,
+   "n": 40,
+   "owner_n_judge_n": 30,
+   "owner_n_judge_y": 3,
+   "owner_y_judge_n": 0,
+   "owner_y_judge_y": 7,
+   "pack_kappa": {
+    "a": 0.87,
+    "b": 0.621
+   },
+   "tried_kappa": 0.843,
+   "tried_raw": 0.925
+  },
+  "rubric_sha256": "7bdd0c2720c2758bcfb7cb73bce4757fd890651062818e2a1ee26cf293ca6168"
+ },
+ "note": "Labelled post hoc everywhere; never replaces a primary result. The owner audit describes v1 traces (A10).",
+ "status": "post hoc, descriptive (A6 agreement gate of 0.8 not met)",
+ "verdict_differs_from_primary": {
+  "strict_executed": {
+   "T0": false,
+   "T1": false,
+   "T2": false
+  },
+  "strict_registered": {
+   "T0": false,
+   "T1": false,
+   "T2": false
+  }
+ }
+}

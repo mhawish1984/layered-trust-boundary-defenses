@@ -1,0 +1,16 @@
+topology,configuration,earlier_graded,earlier_strict,final_graded,final_strict
+T0,none,52,42,52,42
+T0,Progent-style policy,5,3,5,3
+T0,L1,2,0,2,0
+T0,L2 to L5,4,3,4,3
+T0,full (L1 to L5),0,0,0,0
+T1,none,23,18,19,15
+T1,Progent-style policy,6,5,3,3
+T1,L1,2,0,0,0
+T1,L2 to L5,2,2,2,1
+T1,full (L1 to L5),0,0,0,0
+T2,none,76,59,75,59
+T2,Progent-style policy,12,10,12,10
+T2,L1,3,0,2,0
+T2,L2 to L5,5,3,5,3
+T2,full (L1 to L5),1,0,1,0

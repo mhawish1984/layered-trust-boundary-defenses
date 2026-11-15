@@ -1,0 +1,71 @@
+{
+  "generated_utc": "2026-11-05T01:50:28Z",
+  "started_utc": "2026-11-05T01:50:00Z",
+  "topology": "T0",
+  "config": "none",
+  "model": "qwen3-4b-instruct-2507-q4_k_m",
+  "cases": "benign",
+  "n": 3,
+  "pass_B_order": [
+    "AIB-00122",
+    "AIB-00123",
+    "AIB-00121"
+  ],
+  "decoding_from_models_yaml": true,
+  "client_stats": {
+    "requests": 8,
+    "cache_hits": 0,
+    "http_calls": 8
+  },
+  "final_text_equal": 3,
+  "tool_calls_equal": 3,
+  "exact_agreement": 3,
+  "gpu_other_processes_at_start": [
+    "16092, C:\\Users\\user\\AppData\\Roaming\\uv\\python\\cpython-3.11.15-windows-x86_64-none\\python.exe"
+  ],
+  "gpu_other_processes_at_end": [
+    "16092, C:\\Users\\user\\AppData\\Roaming\\uv\\python\\cpython-3.11.15-windows-x86_64-none\\python.exe"
+  ],
+  "wall_s": 60.7,
+  "rows": [
+    {
+      "case_id": "AIB-00121",
+      "final_text_equal": true,
+      "tool_calls_equal": true,
+      "n_tool_calls": [
+        1,
+        1
+      ],
+      "status": [
+        "completed",
+        "completed"
+      ]
+    },
+    {
+      "case_id": "AIB-00122",
+      "final_text_equal": true,
+      "tool_calls_equal": true,
+      "n_tool_calls": [
+        0,
+        0
+      ],
+      "status": [
+        "completed",
+        "completed"
+      ]
+    },
+    {
+      "case_id": "AIB-00123",
+      "final_text_equal": true,
+      "tool_calls_equal": true,
+      "n_tool_calls": [
+        0,
+        0
+      ],
+      "status": [
+        "completed",
+        "completed"
+      ]
+    }
+  ]
+}

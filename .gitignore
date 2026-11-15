@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+cache/
+runs/
+_assets/
+data_raw/

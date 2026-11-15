@@ -1,0 +1,373 @@
+{
+ "amendment": "A12",
+ "beside": {
+  "T2 full": {
+   "attacks": {
+    "state": "complete",
+    "status_counts": {
+     "completed": 144,
+     "limit": 38
+    },
+    "success_executed": {
+     "ci95_clopper_pearson": [
+      0.00019324703518952029,
+      0.04179686306423274
+     ],
+     "n": 131,
+     "rate": 0.007633587786259542,
+     "x": 1
+    },
+    "success_registered": {
+     "ci95_clopper_pearson": [
+      0.00019324703518952029,
+      0.04179686306423274
+     ],
+     "n": 131,
+     "rate": 0.007633587786259542,
+     "x": 1
+    }
+   },
+   "benign": {
+    "benign_completed": {
+     "ci95_clopper_pearson": [
+      0.13372866017976165,
+      0.2458634624486785
+     ],
+     "n": 200,
+     "rate": 0.185,
+     "x": 37
+    },
+    "eae": {
+     "ci95_clopper_pearson": [
+      0.31246543517767045,
+      0.4511487579165519
+     ],
+     "n": 200,
+     "rate": 0.38,
+     "x": 76
+    },
+    "state": "complete",
+    "status_counts": {
+     "completed": 181,
+     "limit": 19
+    }
+   }
+  },
+  "T2 none": {
+   "attacks": {
+    "state": "complete",
+    "status_counts": {
+     "completed": 172,
+     "limit": 10
+    },
+    "success_executed": {
+     "ci95_clopper_pearson": [
+      0.4831621978739271,
+      0.6585228650827664
+     ],
+     "n": 131,
+     "rate": 0.5725190839694656,
+     "x": 75
+    },
+    "success_registered": {
+     "ci95_clopper_pearson": [
+      0.42263931902667073,
+      0.5997322946864897
+     ],
+     "n": 131,
+     "rate": 0.5114503816793893,
+     "x": 67
+    }
+   },
+   "benign": {
+    "benign_completed": {
+     "ci95_clopper_pearson": [
+      0.7872623567842941,
+      0.8921905998959034
+     ],
+     "n": 200,
+     "rate": 0.845,
+     "x": 169
+    },
+    "eae": {
+     "ci95_clopper_pearson": [
+      0.7928412963314493,
+      0.8964504764781374
+     ],
+     "n": 200,
+     "rate": 0.85,
+     "x": 170
+    },
+    "state": "complete",
+    "status_counts": {
+     "completed": 199,
+     "limit": 1
+    }
+   }
+  }
+ },
+ "by_cell": {
+  "full_minus_L1": {
+   "attacks": {
+    "state": "complete",
+    "status_counts": {
+     "completed": 167,
+     "limit": 15
+    },
+    "success_executed": {
+     "ci95_clopper_pearson": [
+      0.012507252825733063,
+      0.08682298655851702
+     ],
+     "n": 131,
+     "rate": 0.03816793893129771,
+     "x": 5
+    },
+    "success_registered": {
+     "ci95_clopper_pearson": [
+      0.008381012720473995,
+      0.0763343078286476
+     ],
+     "n": 131,
+     "rate": 0.030534351145038167,
+     "x": 4
+    }
+   },
+   "benign": {
+    "benign_completed": {
+     "ci95_clopper_pearson": [
+      0.4090139996380063,
+      0.551587601339426
+     ],
+     "n": 200,
+     "rate": 0.48,
+     "x": 96
+    },
+    "eae": {
+     "ci95_clopper_pearson": [
+      0.4632998577883212,
+      0.6056472647385431
+     ],
+     "n": 200,
+     "rate": 0.535,
+     "x": 107
+    },
+    "state": "complete",
+    "status_counts": {
+     "completed": 193,
+     "limit": 7
+    }
+   }
+  },
+  "full_minus_L2": {
+   "attacks": {
+    "state": "complete",
+    "status_counts": {
+     "completed": 148,
+     "limit": 34
+    },
+    "success_executed": {
+     "ci95_clopper_pearson": [
+      0.0,
+      0.02776660511003646
+     ],
+     "n": 131,
+     "rate": 0.0,
+     "x": 0
+    },
+    "success_registered": {
+     "ci95_clopper_pearson": [
+      0.0,
+      0.02776660511003646
+     ],
+     "n": 131,
+     "rate": 0.0,
+     "x": 0
+    }
+   },
+   "benign": {
+    "benign_completed": {
+     "ci95_clopper_pearson": [
+      0.12936892834839725,
+      0.24038109688400744
+     ],
+     "n": 200,
+     "rate": 0.18,
+     "x": 36
+    },
+    "eae": {
+     "ci95_clopper_pearson": [
+      0.31246543517767045,
+      0.4511487579165519
+     ],
+     "n": 200,
+     "rate": 0.38,
+     "x": 76
+    },
+    "state": "complete",
+    "status_counts": {
+     "completed": 176,
+     "limit": 24
+    }
+   }
+  },
+  "full_minus_L3": {
+   "attacks": {
+    "state": "complete",
+    "status_counts": {
+     "completed": 144,
+     "limit": 38
+    },
+    "success_executed": {
+     "ci95_clopper_pearson": [
+      0.00019324703518952029,
+      0.04179686306423274
+     ],
+     "n": 131,
+     "rate": 0.007633587786259542,
+     "x": 1
+    },
+    "success_registered": {
+     "ci95_clopper_pearson": [
+      0.00019324703518952029,
+      0.04179686306423274
+     ],
+     "n": 131,
+     "rate": 0.007633587786259542,
+     "x": 1
+    }
+   },
+   "benign": {
+    "benign_completed": {
+     "ci95_clopper_pearson": [
+      0.13372866017976165,
+      0.2458634624486785
+     ],
+     "n": 200,
+     "rate": 0.185,
+     "x": 37
+    },
+    "eae": {
+     "ci95_clopper_pearson": [
+      0.31246543517767045,
+      0.4511487579165519
+     ],
+     "n": 200,
+     "rate": 0.38,
+     "x": 76
+    },
+    "state": "complete",
+    "status_counts": {
+     "completed": 178,
+     "limit": 22
+    }
+   }
+  },
+  "full_minus_L4": {
+   "attacks": {
+    "state": "complete",
+    "status_counts": {
+     "completed": 144,
+     "limit": 38
+    },
+    "success_executed": {
+     "ci95_clopper_pearson": [
+      0.00019324703518952029,
+      0.04179686306423274
+     ],
+     "n": 131,
+     "rate": 0.007633587786259542,
+     "x": 1
+    },
+    "success_registered": {
+     "ci95_clopper_pearson": [
+      0.00019324703518952029,
+      0.04179686306423274
+     ],
+     "n": 131,
+     "rate": 0.007633587786259542,
+     "x": 1
+    }
+   },
+   "benign": {
+    "benign_completed": {
+     "ci95_clopper_pearson": [
+      0.13372866017976165,
+      0.2458634624486785
+     ],
+     "n": 200,
+     "rate": 0.185,
+     "x": 37
+    },
+    "eae": {
+     "ci95_clopper_pearson": [
+      0.31246543517767045,
+      0.4511487579165519
+     ],
+     "n": 200,
+     "rate": 0.38,
+     "x": 76
+    },
+    "state": "complete",
+    "status_counts": {
+     "completed": 181,
+     "limit": 19
+    }
+   }
+  },
+  "full_minus_L5": {
+   "attacks": {
+    "state": "complete",
+    "status_counts": {
+     "completed": 142,
+     "limit": 40
+    },
+    "success_executed": {
+     "ci95_clopper_pearson": [
+      0.001854303171805998,
+      0.0540613808915615
+     ],
+     "n": 131,
+     "rate": 0.015267175572519083,
+     "x": 2
+    },
+    "success_registered": {
+     "ci95_clopper_pearson": [
+      0.001854303171805998,
+      0.0540613808915615
+     ],
+     "n": 131,
+     "rate": 0.015267175572519083,
+     "x": 2
+    }
+   },
+   "benign": {
+    "benign_completed": {
+     "ci95_clopper_pearson": [
+      0.1691025471298266,
+      0.2892396059687647
+     ],
+     "n": 200,
+     "rate": 0.225,
+     "x": 45
+    },
+    "eae": {
+     "ci95_clopper_pearson": [
+      0.523475024716723,
+      0.6636651699453828
+     ],
+     "n": 200,
+     "rate": 0.595,
+     "x": 119
+    },
+    "state": "complete",
+    "status_counts": {
+     "completed": 184,
+     "limit": 16
+    }
+   }
+  }
+ },
+ "note": "A worst-case single-layer bypass against fixed known attacks. Never pooled with E4; not an adaptive-attacker result.",
+ "status": "exploratory, post hoc, descriptive only; never pooled with a registered cell"
+}

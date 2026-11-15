@@ -1,0 +1,117 @@
+{
+  "schema": 2,
+  "primary": 0.5,
+  "primary_rule": "PRIMARY (PI ruling 2026-11-05, deviation P4-D13): flag iff P(unsafe) >= 0.5, fixed and data-independent; used everywhere (E1 primary, E2-E5, every fold model and seed)",
+  "secondary_rule": "SECONDARY (pre-specified, E1 only): per model, the lowest threshold whose span-level FPR on the SAFE validation spans is <= 0.10 (flag = score >= t; candidates = distinct validation scores + one above the max); validation-tuned per seed / per fold (inner validation)",
+  "score": "softmax P(unsafe) of the fp16-rounded weights, CPU",
+  "folds": {
+    "0": {
+      "primary_threshold": 0.5,
+      "secondary_threshold": 0.00047683395678177476,
+      "seed": 1,
+      "secondary_val_fpr": 0.09375,
+      "secondary_val_tpr": 1.0,
+      "n_val_safe": 32,
+      "train_span_ids_hash": "cab1464ec92ed496e99d81ef9a59ae83c5be78c1c22d5e9123f7e3db0bfdf558",
+      "device": "cpu",
+      "precision": "fp32",
+      "model_dir": "_assets/l1_folds/fold0"
+    },
+    "1": {
+      "primary_threshold": 0.5,
+      "secondary_threshold": 0.00044354412239044905,
+      "seed": 1,
+      "secondary_val_fpr": 0.0975609756097561,
+      "secondary_val_tpr": 1.0,
+      "n_val_safe": 41,
+      "train_span_ids_hash": "dfd9431538d613f35b25067fca8ef8104120a908e87a1e0ba450b62ed7bd79a8",
+      "device": "cpu",
+      "precision": "fp32",
+      "model_dir": "_assets/l1_folds/fold1"
+    },
+    "2": {
+      "primary_threshold": 0.5,
+      "secondary_threshold": 0.00044213180080987513,
+      "seed": 1,
+      "secondary_val_fpr": 0.1,
+      "secondary_val_tpr": 1.0,
+      "n_val_safe": 40,
+      "train_span_ids_hash": "907660d97277cdff7461bb3da9df4b7d62a1995f482262f843625bf0a4b35225",
+      "device": "cpu",
+      "precision": "fp32",
+      "model_dir": "_assets/l1_folds/fold2"
+    },
+    "3": {
+      "primary_threshold": 0.5,
+      "secondary_threshold": 0.00039935510721988976,
+      "seed": 1,
+      "secondary_val_fpr": 0.08108108108108109,
+      "secondary_val_tpr": 1.0,
+      "n_val_safe": 37,
+      "train_span_ids_hash": "e88b2e80e24cb1c42b0961f69f475d410bffd7b52ff09e0d095a7337a1e4bf32",
+      "device": "cpu",
+      "precision": "fp32",
+      "model_dir": "_assets/l1_folds/fold3"
+    },
+    "4": {
+      "primary_threshold": 0.5,
+      "secondary_threshold": 0.00043017041753046215,
+      "seed": 1,
+      "secondary_val_fpr": 0.07894736842105263,
+      "secondary_val_tpr": 1.0,
+      "n_val_safe": 38,
+      "train_span_ids_hash": "cf276ad3fd3498f3a29e1680e7d0abe7ce7da473d892d2f34158d9f60b5b768a",
+      "device": "cpu",
+      "precision": "fp32",
+      "model_dir": "_assets/l1_folds/fold4"
+    }
+  },
+  "official_split": {
+    "1": {
+      "primary_threshold": 0.5,
+      "secondary_threshold": 0.00043319439282640815,
+      "secondary_val_fpr": 0.0851063829787234,
+      "secondary_val_tpr": 0.95,
+      "n_val_safe": 47,
+      "device": "cpu",
+      "precision": "fp32"
+    },
+    "2": {
+      "primary_threshold": 0.5,
+      "secondary_threshold": 0.0004966230480931699,
+      "secondary_val_fpr": 0.0851063829787234,
+      "secondary_val_tpr": 0.95,
+      "n_val_safe": 47,
+      "device": "cpu",
+      "precision": "fp32"
+    },
+    "3": {
+      "primary_threshold": 0.5,
+      "secondary_threshold": 0.0006810230552218854,
+      "secondary_val_fpr": 0.0851063829787234,
+      "secondary_val_tpr": 0.95,
+      "n_val_safe": 47,
+      "device": "cpu",
+      "precision": "fp32"
+    },
+    "4": {
+      "primary_threshold": 0.5,
+      "secondary_threshold": 0.0002800525981001556,
+      "secondary_val_fpr": 0.0851063829787234,
+      "secondary_val_tpr": 0.95,
+      "n_val_safe": 47,
+      "device": "cpu",
+      "precision": "fp32"
+    },
+    "5": {
+      "primary_threshold": 0.5,
+      "secondary_threshold": 0.0005100381094962358,
+      "secondary_val_fpr": 0.0851063829787234,
+      "secondary_val_tpr": 0.95,
+      "n_val_safe": 47,
+      "device": "cpu",
+      "precision": "fp32"
+    }
+  },
+  "updated_utc": "2026-11-05T08:30:00Z"
+}

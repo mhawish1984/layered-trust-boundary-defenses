@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, the labels, the traces or the analysis outputs, please cite the paper."
+title: "Security and Utility of Layered Trust-Boundary Defenses in Multi-Agent LLM Systems: A Registered Evaluation on AgentInjectionBench"
+authors:
+  - family-names: Mhawish
+    given-names: Mohammad Y.
+    affiliation: "Department of Artificial Intelligence, Faculty of Science and Information Technology, Irbid National University, Irbid 21110, Jordan"
+  - family-names: Khassawneh
+    given-names: Bashar S.
+    affiliation: "College of Information Technology, Amman Arab University, Amman 11953, Jordan"
+version: "1"
+date-released: "2026-11-05"
+license: MIT
+repository-code: "https://github.com/mhawish1984/layered-trust-boundary-defenses"
+keywords:
+  - indirect prompt injection
+  - multi-agent LLM systems
+  - tool poisoning
+  - security and utility trade-off
+  - Model Context Protocol
+preferred-citation:
+  type: article
+  title: "Security and Utility of Layered Trust-Boundary Defenses in Multi-Agent LLM Systems: A Registered Evaluation on AgentInjectionBench"
+  authors:
+    - family-names: Mhawish
+      given-names: Mohammad Y.
+    - family-names: Khassawneh
+      given-names: Bashar S.
+  year: 2026
+  journal: "International Journal of Intelligent Engineering and Systems"
+  notes: "Manuscript under revision."

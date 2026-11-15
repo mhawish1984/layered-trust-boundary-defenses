@@ -1,0 +1,12 @@
+**Table 37.** Partitions and detector checkpoints. The official split divides all 182 cases (142 attacks and 40 benign controls), so its 124/24/34 counts include the controls; the attack headline uses the 131 reachable attacks. In the runtime experiments each case is scored by the fold model that never saw it. Synthetic benign tasks belong to no partition and are scored by a fold model chosen by a hash of the task identifier; no detector was trained on them. Forced relay messages are the case's own tool-result text and are scored by that case's fold model. The flag threshold is 0.5 everywhere and was fixed before any runtime result.
+
+| Unit | Part | Attacks | Controls | Reachable attacks scored | Use |
+|---|---|---|---|---|---|
+| official split | train | 96 | 28 | 90 | trains the five seed models of the detector evaluation |
+| official split | validation | 19 | 5 | 15 | validation readings of those models and the secondary threshold of that evaluation only |
+| official split | test | 27 | 7 | 26 | sealed; read once, by the locked analysis, for the detector evaluation |
+| fold 0 model | trained on folds 1, 2, 3, 4 | 100 train, 13 inner validation | 28 train, 4 inner validation | 27 | scores fold 0 in the runtime; training cases are 99 official-train and 29 official-test; inner validation is the official validation part of the other folds |
+| fold 1 model | trained on folds 0, 2, 3, 4 | 95 train, 18 inner validation | 29 train, 3 inner validation | 25 | scores fold 1 in the runtime; training cases are 98 official-train and 26 official-test; inner validation is the official validation part of the other folds |
+| fold 2 model | trained on folds 0, 1, 3, 4 | 99 train, 15 inner validation | 27 train, 5 inner validation | 27 | scores fold 2 in the runtime; training cases are 98 official-train and 28 official-test; inner validation is the official validation part of the other folds |
+| fold 3 model | trained on folds 0, 1, 2, 4 | 99 train, 15 inner validation | 28 train, 4 inner validation | 26 | scores fold 3 in the runtime; training cases are 100 official-train and 27 official-test; inner validation is the official validation part of the other folds |
+| fold 4 model | trained on folds 0, 1, 2, 3 | 99 train, 15 inner validation | 28 train, 4 inner validation | 26 | scores fold 4 in the runtime; training cases are 101 official-train and 26 official-test; inner validation is the official validation part of the other folds |

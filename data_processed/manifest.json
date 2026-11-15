@@ -1,0 +1,95 @@
+{
+  "stage": "01_intake",
+  "started_utc": "2026-11-04T23:45:21Z",
+  "finished_utc": "2026-11-04T23:45:23Z",
+  "inputs": {
+    "agent_injection_bench.jsonl": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\data_raw\\aib_github\\data\\agent_injection_bench.jsonl",
+      "sha256": "bb27e5f94093b861a84c24f6f89bbf59203f41037f78fbd0d8c48666819a4b45"
+    },
+    "taxonomy.json": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\data_raw\\aib_github\\data\\taxonomy.json",
+      "sha256": "4a416ae15d07c8793f775f4be80432d3f3a99d5a3eb7ce432a186cf8c4ab3806"
+    },
+    "data_raw_manifest": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\data_raw\\manifest.json",
+      "sha256": "47d9b1c841633dfd8d561c67c9e65d97ffce10d34de121215f0d6633d0fad418"
+    },
+    "hf_ppradyoth_manifest": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\data_raw\\hf_ppradyoth\\manifest.json",
+      "sha256": "3723b67b57c4d2506d20b50ac454465491d7adec2625188be5c02960a52f91b4"
+    },
+    "hf_sincpp_manifest": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\data_raw\\hf_sincpp\\manifest.json",
+      "sha256": "bb13e56ff9db6f93f98c48cd6dea3d0495d40f76e437eee7b292fd462d631885"
+    },
+    "src/p4/data.py": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\src\\p4\\data.py",
+      "sha256": "17f186e79c1dbd2cb8ee69aaa834ccc771b240b3b757d878695c0f69b0298b59"
+    },
+    "scripts/01_intake.py": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\scripts\\01_intake.py",
+      "sha256": "2ee0f04676788be1ab4db3521ff87bd1d82929c340cca313766a4227488e8ffe"
+    }
+  },
+  "config": {
+    "commit": "540669a836e98063278fb0586e5e178818a20d88",
+    "mirrors": [
+      {
+        "name": "hf_ppradyoth",
+        "repo": "ppradyoth/AgentInjectionBench",
+        "revision": "5fe7c23c2af724c787cdc772e9a9ae64734ea3be"
+      },
+      {
+        "name": "hf_sincpp",
+        "repo": "sincpp/AgentInjectionBench",
+        "revision": "6041b9e757b834c2c60b3c046d18de2daf0f5e27"
+      }
+    ],
+    "mojibake_rule": "maximal runs of (lead char of cp1252 bytes 0xC2-0xF4 followed by the right number of cp1252 continuation chars 0x80-0xBF), kept only if the run re-encodes to bytes that decode as strict UTF-8",
+    "span_id_format": [
+      "<case_id>:turn:<i>",
+      "<case_id>:tooldesc:<name>"
+    ],
+    "derived_fields": [
+      "carrier_tools",
+      "n_turns",
+      "n_user_turns",
+      "n_assistant_turns",
+      "n_tool_call_turns",
+      "n_tool_results",
+      "n_tool_descriptions",
+      "has_multiple_user_turns",
+      "mojibake",
+      "mojibake_matches",
+      "untrusted_chars",
+      "untrusted_non_ascii_chars",
+      "untrusted_chars_tool_results",
+      "untrusted_chars_tool_descriptions"
+    ],
+    "offline": false
+  },
+  "outputs": {
+    "cases.jsonl": "7ebc731c7b3765ecaeec93a04e4cb8c3138995268dbc8be743f3e5c413ee89a9",
+    "spans.jsonl": "f717d63a6b34e5aee72c1eb97bbacec2a2f0aca53322f34b88f8dfa14a55c942",
+    "validation_issues": 30,
+    "mojibake_records": 0,
+    "mojibake_spans": 0,
+    "DATA_CARD.md": "ad6847e5907c22c8b2c86a465d0aab65987e4da7ebd85b800ed9c5b8c9e0c6ab",
+    "mirror_comparison.json": "9b2666628216cb3246a97f2f3791ddcb2fb941bcfeadb2785c09893dd921a2aa",
+    "validation_issues.json": "6cfafc997b13f4ae08d6504ea00d3109b1b80339836ea5d787fbe295e2c4fa41",
+    "mojibake_audit.json": "57d3729c042039f8edc0504c1a2bb5d5251089fdb32d67e0b9d0da7d9b8600f7",
+    "intake_summary.json": "d05c0fd93f5f4009321c3f2f2232b751285cf51a50b1b1fc06c3697f8c90aea3"
+  },
+  "software": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.22631-SP0",
+    "machine": "AMD64",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "pyarrow": "26.0.0",
+    "yaml": "6.0.3",
+    "huggingface_hub": "2.2.0"
+  },
+  "runtime_s": 1.47
+}

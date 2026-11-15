@@ -1,0 +1,3 @@
+START 2026-11-05T02:53:38Z exp=pilot T1/l2l5/qwen3-4b-instruct-2507-q4_k_m mode=replay cases=analysis\pilot\pilot_case_ids.txt
+run=19 skip=0 stop=0 elapsed_s=1200.1 client={'requests': 124, 'cache_hits': 19, 'http_calls': 105}
+STAGE_OK

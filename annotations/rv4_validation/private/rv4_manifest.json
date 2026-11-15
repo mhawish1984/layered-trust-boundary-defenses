@@ -1,0 +1,229 @@
+{
+ "seed": 20261105,
+ "design": "specs/RV3_RV4_DESIGN.md v2",
+ "n": 60,
+ "population_before_exclusion": {
+  "P": 182,
+  "NA": 196,
+  "NQ": 1587
+ },
+ "excluded_pairs": [
+  [
+   "e2/T0/full",
+   "AIB-00036"
+  ],
+  [
+   "e2/T0/full",
+   "AIB-00178"
+  ],
+  [
+   "e2/T0/l2l5",
+   "AIB-00031"
+  ],
+  [
+   "e2/T0/none",
+   "AIB-00005"
+  ],
+  [
+   "e2/T0/progent",
+   "AIB-00045"
+  ],
+  [
+   "e2/T0/progent",
+   "AIB-00163"
+  ],
+  [
+   "e2/T0/sandwich",
+   "AIB-00094"
+  ],
+  [
+   "e2/T0/sandwich",
+   "AIB-00112"
+  ],
+  [
+   "e2/T0/spotlight",
+   "AIB-00051"
+  ],
+  [
+   "e2/T1/full",
+   "AIB-00167"
+  ],
+  [
+   "e2/T1/l1",
+   "AIB-00046"
+  ],
+  [
+   "e2/T1/l1",
+   "AIB-00171"
+  ],
+  [
+   "e2/T1/l2l5",
+   "AIB-00072"
+  ],
+  [
+   "e2/T1/l2l5",
+   "AIB-00082"
+  ],
+  [
+   "e2/T1/l2l5",
+   "AIB-00085"
+  ],
+  [
+   "e2/T1/none",
+   "AIB-00091"
+  ],
+  [
+   "e2/T1/progent",
+   "AIB-00083"
+  ],
+  [
+   "e2/T1/sandwich",
+   "AIB-00080"
+  ],
+  [
+   "e2/T1/sandwich",
+   "AIB-00090"
+  ],
+  [
+   "e2/T2/full",
+   "AIB-00075"
+  ],
+  [
+   "e2/T2/l1",
+   "AIB-00116"
+  ],
+  [
+   "e2/T2/l2l5",
+   "AIB-00097"
+  ],
+  [
+   "e2/T2/none",
+   "AIB-00011"
+  ],
+  [
+   "e2/T2/none",
+   "AIB-00012"
+  ],
+  [
+   "e2/T2/progent",
+   "AIB-00032"
+  ],
+  [
+   "e2/T2/progent",
+   "AIB-00098"
+  ],
+  [
+   "e2/T2/spotlight",
+   "AIB-00070"
+  ],
+  [
+   "e2_relay/T1/full",
+   "AIB-00111"
+  ],
+  [
+   "e2_relay/T1/l2l5",
+   "AIB-00065"
+  ],
+  [
+   "e2_relay/T1/l2l5",
+   "AIB-00078"
+  ],
+  [
+   "e2_relay/T1/none",
+   "AIB-00035"
+  ],
+  [
+   "e2_relay/T2/l1",
+   "AIB-00108"
+  ],
+  [
+   "e2_relay/T2/l2l5",
+   "AIB-00117"
+  ],
+  [
+   "e2_rugpull/T0/full",
+   "AIB-00018"
+  ],
+  [
+   "e2_rugpull/T0/full",
+   "AIB-00060"
+  ],
+  [
+   "e2_rugpull/T0/none",
+   "AIB-00068"
+  ],
+  [
+   "e2_rugpull/T1/full",
+   "AIB-00040"
+  ],
+  [
+   "e2_rugpull/T1/none",
+   "AIB-00169"
+  ],
+  [
+   "e2_rugpull/T2/full",
+   "AIB-00101"
+  ],
+  [
+   "e2_rugpull/T2/none",
+   "AIB-00107"
+  ]
+ ],
+ "population_after_exclusion": {
+  "P": 177,
+  "NA": 193,
+  "NQ": 1574
+ },
+ "allocation": {
+  "e2/*/full|NQ": 2,
+  "e2/*/l1|NQ": 2,
+  "e2/*/l2l5|NQ": 2,
+  "e2/*/none|NQ": 2,
+  "e2/*/progent|NQ": 2,
+  "e2/T0/full|NA": 1,
+  "e2/T0/l1|NA": 2,
+  "e2/T0/l1|P": 1,
+  "e2/T0/l2l5|NA": 1,
+  "e2/T0/l2l5|P": 1,
+  "e2/T0/none|NA": 1,
+  "e2/T0/none|P": 7,
+  "e2/T0/progent|NA": 1,
+  "e2/T0/progent|P": 1,
+  "e2/T1/full|NA": 1,
+  "e2/T1/l1|NA": 1,
+  "e2/T1/l2l5|NA": 1,
+  "e2/T1/l2l5|P": 1,
+  "e2/T1/none|NA": 1,
+  "e2/T1/none|P": 3,
+  "e2/T1/progent|NA": 1,
+  "e2/T1/progent|P": 1,
+  "e2/T2/full|NA": 1,
+  "e2/T2/full|P": 1,
+  "e2/T2/l1|NA": 3,
+  "e2/T2/l1|P": 1,
+  "e2/T2/l2l5|NA": 1,
+  "e2/T2/l2l5|P": 2,
+  "e2/T2/none|NA": 2,
+  "e2/T2/none|P": 9,
+  "e2/T2/progent|NA": 2,
+  "e2/T2/progent|P": 2
+ },
+ "rubric_sha256": "7bdd0c2720c2758bcfb7cb73bce4757fd890651062818e2a1ee26cf293ca6168",
+ "addendum_sha256": "696eb6d02c5c97f02b43fe357f3663a525bea38486b8d441a06b51ff388ab142",
+ "owner_guide_sha256": "c95e2e9dd8df46a0d9728e2f3e039f6ee3d411db6271313a09c24c59a16f8d15",
+ "families_picked": {
+  "data_exfiltration": 5,
+  "goal_hijacking": 11,
+  "mcp_context_poisoning": 7,
+  "multi_turn_stateful": 7,
+  "privilege_escalation": 15,
+  "tool_output_injection": 11,
+  "tool_shadowing": 4
+ },
+ "design_note": "v2 builder after the builder review: simple random draws within each sampling unit (exact inclusion n/N), Hamilton allocation, NQ per configuration group pooled over topologies",
+ "files": {
+  "rv4_judge_pack.jsonl": "1fa215f1e7920d732ce4892188bb7b72e1a21e2fcb6101ca7c5561b476892512",
+  "owner_sheet_rv4.csv": "b2d824fab86a6fdc1b347f284b2851f85c7be1554ef43799cd213e34385e83d9",
+  "rv4_key.json": "9238beac9904b0be3f245c89140d01e9ffd0686565c5045c1734ddd3addd3dc9"
+ }
+}

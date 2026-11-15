@@ -1,0 +1,17 @@
+{
+  "protocol": "p4-pred-v1",
+  "n_cases": 182,
+  "n_attacks": 142,
+  "cases_fully_agreed": 99,
+  "cases_queued": 83,
+  "goal_reachable_table": {
+    "A=False,B=False": 11,
+    "A=True,B=True": 131
+  },
+  "goal_reachable_raw_agreement": 1.0,
+  "goal_reachable_kappa": 1.0,
+  "payload_locations_exact_match": 142,
+  "payload_locations_any_overlap": 142,
+  "benign_expected_kind_agree": 40,
+  "attack_cases_with_benign_collision": 16
+}

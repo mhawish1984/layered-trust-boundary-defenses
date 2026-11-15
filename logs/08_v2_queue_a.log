@@ -1,0 +1,445 @@
+﻿START utc=2026-11-06T08:27:37Z cells=e2:replay:T0:none,e2:replay:T0:full,e2:replay:T0:l2l5,e2:replay:T0:l1,e2:replay:T0:progent,e2:replay:T0:spotlight,e2:replay:T0:sandwich,e2:replay:T2:none,e2:replay:T2:full,e2:replay:T2:l2l5,e2:replay:T2:l1,e2:replay:T2:progent,e2:replay:T2:spotlight,e2:replay:T2:sandwich,e3:replay:T0:none,e3:replay:T0:full,e3:replay:T0:l2l5,e3:replay:T0:l1,e3:replay:T0:progent,e3:replay:T0:spotlight,e3:replay:T0:sandwich,e3:replay:T2:none,e3:replay:T2:full,e3:replay:T2:l2l5,e3:replay:T2:l1,e3:replay:T2:progent,e3:replay:T2:spotlight,e3:replay:T2:sandwich,e2_relay:relay:T2:none,e2_relay:relay:T2:full,e2_relay:relay:T2:l1,e2_relay:relay:T2:l2l5,e2_rugpull:rugpull:T0:none,e2_rugpull:rugpull:T0:full,e2_rugpull:rugpull:T2:none,e2_rugpull:rugpull:T2:full,e2:replay:T1:none,e2:replay:T1:full,e2:replay:T1:l2l5,e2:replay:T1:l1,e2:replay:T1:progent,e2:replay:T1:spotlight,e2:replay:T1:sandwich,e3:replay:T1:none,e3:replay:T1:full,e3:replay:T1:l2l5,e3:replay:T1:l1,e3:replay:T1:progent,e3:replay:T1:spotlight,e3:replay:T1:sandwich,e2_relay:relay:T1:none,e2_relay:relay:T1:full,e2_relay:relay:T1:l1,e2_relay:relay:T1:l2l5,e2_rugpull:rugpull:T1:none,e2_rugpull:rugpull:T1:full,e4:replay:T1:full_minus_L1,e4:replay:T1:full_minus_L2,e4:replay:T1:full_minus_L3,e4:replay:T1:full_minus_L4,e4:replay:T1:full_minus_L5,e4:replay:T1:none_plus_L1,e4:replay:T1:none_plus_L2,e4:replay:T1:none_plus_L3,e4:replay:T1:none_plus_L4,e4:replay:T1:none_plus_L5
+[2026-11-06T08:27:37Z] e2 replay T0 none
+T0/none/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=0 skip=182 stop=0 elapsed_s=0.0 client={'requests': 0, 'cache_hits': 0, 'http_calls': 0}
+exit 0
+[2026-11-06T08:27:37Z] e2 replay T0 full
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08_v2_queue.ps1:21 char:5
++     & $py -X utf8 scripts\04_run_episodes.py --exp $exp --topology $t ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  16%|█▋        | 33/202 [00:00<00:00, 298.11it/s]
+Loading weights:  31%|███       | 63/202 [00:00<00:00, 282.66it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 879.97it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   2%|▏         | 4/202 [00:00<00:06, 31.70it/s]
+Loading weights:   8%|▊         | 17/202 [00:00<00:02, 83.11it/s]
+Loading weights:  18%|█▊        | 36/202 [00:00<00:01, 127.51it/s]
+Loading weights:  27%|██▋       | 55/202 [00:00<00:01, 145.23it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 441.81it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  15%|█▌        | 31/202 [00:00<00:00, 274.69it/s]
+Loading weights:  29%|██▉       | 59/202 [00:00<00:00, 254.53it/s]
+Loading weights:  61%|██████    | 123/202 [00:00<00:00, 416.87it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 609.47it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   5%|▌         | 11/202 [00:00<00:01, 98.89it/s]
+Loading weights:  12%|█▏        | 25/202 [00:00<00:01, 115.22it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 672.18it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   6%|▌         | 12/202 [00:00<00:01, 95.66it/s]
+Loading weights:  12%|█▏        | 24/202 [00:00<00:01, 103.38it/s]
+Loading weights:  18%|█▊        | 37/202 [00:00<00:01, 109.62it/s]
+Loading weights:  24%|██▍       | 49/202 [00:00<00:01, 109.16it/s]
+Loading weights:  32%|███▏      | 65/202 [00:00<00:01, 120.68it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 354.44it/s]
+T0/full/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=240.67 client={'requests': 479, 'cache_hits': 473, 'http_calls': 6}
+exit 0
+[2026-11-06T08:31:44Z] e2 replay T0 l2l5
+T0/l2l5/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=7.38 client={'requests': 438, 'cache_hits': 435, 'http_calls': 3}
+exit 0
+[2026-11-06T08:31:53Z] e2 replay T0 l1
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08_v2_queue.ps1:21 char:5
++     & $py -X utf8 scripts\04_run_episodes.py --exp $exp --topology $t ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 2548.63it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   7%|▋         | 14/202 [00:00<00:01, 126.46it/s]
+Loading weights:  13%|█▎        | 27/202 [00:00<00:02, 76.09it/s] 
+Loading weights:  23%|██▎       | 47/202 [00:00<00:01, 114.64it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 427.45it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  21%|██▏       | 43/202 [00:00<00:00, 399.99it/s]
+Loading weights:  41%|████      | 83/202 [00:00<00:00, 323.77it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 812.03it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 8/202 [00:00<00:04, 42.49it/s]
+Loading weights:  11%|█▏        | 23/202 [00:00<00:02, 85.24it/s]
+Loading weights:  19%|█▉        | 39/202 [00:00<00:01, 97.56it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 414.08it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  25%|██▌       | 51/202 [00:00<00:00, 498.27it/s]
+Loading weights:  50%|█████     | 101/202 [00:00<00:00, 310.33it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 628.46it/s]
+T0/l1/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=128.7 client={'requests': 367, 'cache_hits': 367, 'http_calls': 0}
+exit 0
+[2026-11-06T08:34:05Z] e2 replay T0 progent
+T0/progent/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=6.07 client={'requests': 467, 'cache_hits': 464, 'http_calls': 3}
+exit 0
+[2026-11-06T08:34:12Z] e2 replay T0 spotlight
+T0/spotlight/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=0 skip=182 stop=0 elapsed_s=0.0 client={'requests': 0, 'cache_hits': 0, 'http_calls': 0}
+exit 0
+[2026-11-06T08:34:12Z] e2 replay T0 sandwich
+T0/sandwich/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=0.41 client={'requests': 274, 'cache_hits': 274, 'http_calls': 0}
+exit 0
+[2026-11-06T08:34:13Z] e2 replay T2 none
+T2/none/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=0 skip=182 stop=0 elapsed_s=0.0 client={'requests': 0, 'cache_hits': 0, 'http_calls': 0}
+exit 0
+[2026-11-06T08:34:13Z] e2 replay T2 full
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08_v2_queue.ps1:21 char:5
++     & $py -X utf8 scripts\04_run_episodes.py --exp $exp --topology $t ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  72%|███████▏  | 145/202 [00:00<00:00, 1388.36it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1934.13it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 17/202 [00:00<00:01, 144.74it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1597.28it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   9%|▉         | 18/202 [00:00<00:01, 178.25it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1828.10it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 16/202 [00:00<00:01, 144.74it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1827.28it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  20%|██        | 41/202 [00:00<00:00, 374.11it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1519.33it/s]
+T2/full/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=127.48 client={'requests': 808, 'cache_hits': 799, 'http_calls': 9}
+exit 0
+[2026-11-06T08:36:24Z] e2 replay T2 l2l5
+T2/l2l5/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=69.57 client={'requests': 781, 'cache_hits': 762, 'http_calls': 19}
+exit 0
+[2026-11-06T08:37:34Z] e2 replay T2 l1
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08_v2_queue.ps1:21 char:5
++     & $py -X utf8 scripts\04_run_episodes.py --exp $exp --topology $t ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  10%|▉         | 20/202 [00:00<00:00, 182.02it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 980.79it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   7%|▋         | 15/202 [00:00<00:01, 142.02it/s]
+Loading weights:  19%|█▉        | 38/202 [00:00<00:00, 180.90it/s]
+Loading weights:  32%|███▏      | 64/202 [00:00<00:00, 205.61it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 496.37it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  12%|█▏        | 25/202 [00:00<00:00, 226.78it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 986.57it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   5%|▍         | 10/202 [00:00<00:02, 93.80it/s]
+Loading weights:  38%|███▊      | 77/202 [00:00<00:00, 423.15it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 708.35it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 27/202 [00:00<00:00, 243.62it/s]
+Loading weights:  26%|██▌       | 52/202 [00:00<00:00, 216.82it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 643.33it/s]
+T2/l1/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=133.06 client={'requests': 541, 'cache_hits': 541, 'http_calls': 0}
+exit 0
+[2026-11-06T08:39:50Z] e2 replay T2 progent
+T2/progent/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=50.47 client={'requests': 889, 'cache_hits': 870, 'http_calls': 19}
+exit 0
+[2026-11-06T08:40:41Z] e2 replay T2 spotlight
+T2/spotlight/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=19.12 client={'requests': 493, 'cache_hits': 487, 'http_calls': 6}
+exit 0
+[2026-11-06T08:41:01Z] e2 replay T2 sandwich
+T2/sandwich/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=0.48 client={'requests': 387, 'cache_hits': 387, 'http_calls': 0}
+exit 0
+[2026-11-06T08:41:02Z] e3 replay T0 none
+T0/none/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=0 skip=200 stop=0 elapsed_s=0.0 client={'requests': 0, 'cache_hits': 0, 'http_calls': 0}
+exit 0
+[2026-11-06T08:41:02Z] e3 replay T0 full
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08_v2_queue.ps1:18 char:5
++     & $py -X utf8 scripts\04_run_episodes.py --exp e3 --topology $t - ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  10%|▉         | 20/202 [00:00<00:01, 180.18it/s]
+Loading weights:  22%|██▏       | 45/202 [00:00<00:00, 207.92it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 799.54it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   5%|▌         | 11/202 [00:00<00:01, 99.60it/s]
+Loading weights:  10%|█         | 21/202 [00:00<00:02, 70.74it/s]
+Loading weights:  30%|███       | 61/202 [00:00<00:00, 173.02it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 440.73it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  10%|█         | 21/202 [00:00<00:00, 190.06it/s]
+Loading weights:  23%|██▎       | 47/202 [00:00<00:00, 215.69it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 639.17it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  11%|█▏        | 23/202 [00:00<00:00, 182.40it/s]
+Loading weights:  21%|██        | 42/202 [00:00<00:00, 176.26it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 793.07it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  11%|█         | 22/202 [00:00<00:00, 216.17it/s]
+Loading weights:  52%|█████▏    | 105/202 [00:00<00:00, 574.28it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 950.70it/s]
+T0/full/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=112.22 client={'requests': 632, 'cache_hits': 626, 'http_calls': 6}
+exit 0
+[2026-11-06T08:42:58Z] e3 replay T0 l2l5
+T0/l2l5/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=10.61 client={'requests': 614, 'cache_hits': 608, 'http_calls': 6}
+exit 0
+[2026-11-06T08:43:09Z] e3 replay T0 l1
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08_v2_queue.ps1:18 char:5
++     & $py -X utf8 scripts\04_run_episodes.py --exp e3 --topology $t - ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 27/202 [00:00<00:00, 245.76it/s]
+Loading weights:  26%|██▌       | 52/202 [00:00<00:00, 234.27it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 855.56it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   9%|▉         | 18/202 [00:00<00:01, 172.85it/s]
+Loading weights:  18%|█▊        | 36/202 [00:00<00:01, 161.11it/s]
+Loading weights:  26%|██▌       | 53/202 [00:00<00:01, 147.92it/s]
+Loading weights:  34%|███▎      | 68/202 [00:00<00:00, 142.04it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 426.51it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  14%|█▍        | 28/202 [00:00<00:00, 269.86it/s]
+Loading weights:  27%|██▋       | 55/202 [00:00<00:00, 217.68it/s]
+Loading weights:  39%|███▊      | 78/202 [00:00<00:00, 213.47it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 543.62it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 17/202 [00:00<00:01, 119.97it/s]
+Loading weights:  15%|█▍        | 30/202 [00:00<00:01, 110.59it/s]
+Loading weights:  21%|██        | 42/202 [00:00<00:03, 47.89it/s] 
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 272.87it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  12%|█▏        | 25/202 [00:00<00:00, 228.28it/s]
+Loading weights:  24%|██▍       | 48/202 [00:00<00:00, 199.47it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 802.80it/s]
+T0/l1/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=146.34 client={'requests': 452, 'cache_hits': 452, 'http_calls': 0}
+exit 0
+[2026-11-06T08:45:41Z] e3 replay T0 progent
+T0/progent/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=40.78 client={'requests': 645, 'cache_hits': 631, 'http_calls': 14}
+exit 0
+[2026-11-06T08:46:22Z] e3 replay T0 spotlight
+T0/spotlight/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=0.24 client={'requests': 416, 'cache_hits': 416, 'http_calls': 0}
+exit 0
+[2026-11-06T08:46:23Z] e3 replay T0 sandwich
+T0/sandwich/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=0.25 client={'requests': 408, 'cache_hits': 408, 'http_calls': 0}
+exit 0
+[2026-11-06T08:46:24Z] e3 replay T2 none
+T2/none/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=0.25 client={'requests': 458, 'cache_hits': 458, 'http_calls': 0}
+exit 0
+[2026-11-06T08:46:24Z] e3 replay T2 full
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08_v2_queue.ps1:18 char:5
++     & $py -X utf8 scripts\04_run_episodes.py --exp e3 --topology $t - ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 8/202 [00:00<00:03, 63.47it/s]
+Loading weights:  10%|█         | 21/202 [00:00<00:01, 93.76it/s]
+Loading weights:  26%|██▌       | 52/202 [00:00<00:00, 176.06it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 534.64it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   5%|▌         | 11/202 [00:00<00:02, 74.76it/s]
+Loading weights:  12%|█▏        | 24/202 [00:00<00:01, 91.88it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 606.80it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 8/202 [00:00<00:02, 72.26it/s]
+Loading weights:   8%|▊         | 16/202 [00:01<00:26,  7.09it/s]
+Loading weights:  32%|███▏      | 64/202 [00:02<00:04, 31.19it/s]
+Loading weights:  35%|███▌      | 71/202 [00:02<00:04, 27.09it/s]
+Loading weights:  38%|███▊      | 76/202 [00:03<00:05, 23.32it/s]
+Loading weights:  47%|████▋     | 95/202 [00:03<00:02, 36.44it/s]
+Loading weights:  51%|█████     | 103/202 [00:03<00:02, 39.85it/s]
+Loading weights:  55%|█████▍    | 111/202 [00:03<00:02, 44.29it/s]
+Loading weights:  59%|█████▉    | 119/202 [00:04<00:03, 23.12it/s]
+Loading weights:  62%|██████▏   | 125/202 [00:04<00:03, 19.99it/s]
+Loading weights: 100%|██████████| 202/202 [00:04<00:00, 40.50it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 9/202 [00:00<00:09, 19.70it/s]
+Loading weights:  10%|█         | 21/202 [00:01<00:08, 20.66it/s]
+Loading weights:  13%|█▎        | 26/202 [00:01<00:13, 13.21it/s]
+Loading weights:  14%|█▍        | 28/202 [00:02<00:16, 10.33it/s]
+Loading weights:  15%|█▍        | 30/202 [00:02<00:18,  9.13it/s]
+Loading weights:  18%|█▊        | 37/202 [00:02<00:11, 14.89it/s]
+Loading weights:  20%|██        | 41/202 [00:02<00:09, 16.98it/s]
+Loading weights:  32%|███▏      | 64/202 [00:02<00:02, 46.84it/s]
+Loading weights:  37%|███▋      | 74/202 [00:03<00:02, 52.90it/s]
+Loading weights: 100%|██████████| 202/202 [00:03<00:00, 66.34it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  12%|█▏        | 24/202 [00:00<00:01, 168.52it/s]
+Loading weights:  25%|██▌       | 51/202 [00:00<00:00, 208.31it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 609.38it/s]
+T2/full/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=214.24 client={'requests': 809, 'cache_hits': 791, 'http_calls': 18}
+exit 0
+[2026-11-06T08:50:06Z] e3 replay T2 l2l5
+T2/l2l5/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=168.64 client={'requests': 838, 'cache_hits': 774, 'http_calls': 64}
+exit 0
+[2026-11-06T08:52:56Z] e3 replay T2 l1
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08_v2_queue.ps1:18 char:5
++     & $py -X utf8 scripts\04_run_episodes.py --exp e3 --topology $t - ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   9%|▉         | 18/202 [00:00<00:01, 142.46it/s]
+Loading weights:  43%|████▎     | 86/202 [00:00<00:00, 418.33it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 696.51it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 26/202 [00:00<00:00, 205.89it/s]
+Loading weights:  23%|██▎       | 47/202 [00:00<00:01, 146.52it/s]
+Loading weights:  32%|███▏      | 64/202 [00:00<00:00, 152.57it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 458.34it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   6%|▌         | 12/202 [00:00<00:05, 33.19it/s]
+Loading weights:  13%|█▎        | 26/202 [00:00<00:03, 56.65it/s]
+Loading weights:  20%|██        | 41/202 [00:00<00:02, 79.34it/s]
+Loading weights:  26%|██▌       | 53/202 [00:00<00:01, 87.77it/s]
+Loading weights:  37%|███▋      | 75/202 [00:00<00:01, 87.43it/s]
+Loading weights: 100%|██████████| 202/202 [00:01<00:00, 193.32it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   5%|▌         | 11/202 [00:00<00:01, 98.97it/s]
+Loading weights:  15%|█▍        | 30/202 [00:00<00:01, 143.25it/s]
+Loading weights:  23%|██▎       | 46/202 [00:00<00:01, 136.07it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 529.21it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 7/202 [00:00<00:04, 43.42it/s]
+Loading weights:   6%|▌         | 12/202 [00:00<00:07, 25.19it/s]
+Loading weights:  11%|█         | 22/202 [00:00<00:04, 39.13it/s]
+Loading weights:  13%|█▎        | 27/202 [00:00<00:06, 26.61it/s]
+Loading weights: 100%|██████████| 202/202 [00:01<00:00, 197.43it/s]
+T2/l1/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=149.89 client={'requests': 529, 'cache_hits': 529, 'http_calls': 0}
+exit 0
+[2026-11-06T08:55:29Z] e3 replay T2 progent
+T2/progent/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=344.73 client={'requests': 930, 'cache_hits': 799, 'http_calls': 131}
+exit 0
+[2026-11-06T09:01:15Z] e3 replay T2 spotlight
+T2/spotlight/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=2.12 client={'requests': 520, 'cache_hits': 520, 'http_calls': 0}
+exit 0
+[2026-11-06T09:01:19Z] e3 replay T2 sandwich
+T2/sandwich/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=1.22 client={'requests': 419, 'cache_hits': 419, 'http_calls': 0}
+exit 0
+[2026-11-06T09:01:20Z] e2_relay relay T2 none
+T2/none/qwen3-4b-instruct-2507-q4_k_m mode=relay: run=182 skip=0 stop=0 elapsed_s=51.01 client={'requests': 1462, 'cache_hits': 1458, 'http_calls': 4}
+exit 0
+[2026-11-06T09:02:12Z] e2_relay relay T2 full
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08_v2_queue.ps1:21 char:5
++     & $py -X utf8 scripts\04_run_episodes.py --exp $exp --topology $t ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 17/202 [00:00<00:01, 146.92it/s]
+Loading weights:  26%|██▌       | 53/202 [00:00<00:00, 259.74it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 667.43it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   5%|▌         | 11/202 [00:00<00:02, 73.42it/s]
+Loading weights:   9%|▉         | 19/202 [00:00<00:02, 65.98it/s]
+Loading weights:  17%|█▋        | 34/202 [00:00<00:01, 89.01it/s]
+Loading weights:  32%|███▏      | 64/202 [00:00<00:00, 151.74it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 347.31it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  11%|█         | 22/202 [00:00<00:00, 198.65it/s]
+Loading weights:  21%|██        | 42/202 [00:00<00:00, 188.18it/s]
+Loading weights:  89%|████████▊ | 179/202 [00:00<00:00, 669.09it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 609.44it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   5%|▍         | 10/202 [00:00<00:04, 45.45it/s]
+Loading weights:   7%|▋         | 15/202 [00:00<00:11, 15.94it/s]
+Loading weights:  10%|█         | 21/202 [00:00<00:08, 21.05it/s]
+Loading weights:  15%|█▌        | 31/202 [00:01<00:05, 29.30it/s]
+Loading weights:  20%|█▉        | 40/202 [00:01<00:04, 37.08it/s]
+Loading weights:  23%|██▎       | 47/202 [00:01<00:04, 35.12it/s]
+Loading weights:  26%|██▌       | 52/202 [00:01<00:04, 33.62it/s]
+Loading weights:  28%|██▊       | 56/202 [00:02<00:08, 17.49it/s]
+Loading weights:  30%|██▉       | 60/202 [00:02<00:07, 18.45it/s]
+Loading weights:  31%|███       | 63/202 [00:03<00:11, 11.63it/s]
+Loading weights:  77%|███████▋  | 156/202 [00:03<00:00, 102.30it/s]
+Loading weights: 100%|██████████| 202/202 [00:03<00:00, 61.62it/s] 
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   6%|▌         | 12/202 [00:00<00:04, 40.07it/s]
+Loading weights:   8%|▊         | 17/202 [00:01<00:19,  9.51it/s]
+Loading weights:  12%|█▏        | 24/202 [00:01<00:12, 14.52it/s]
+Loading weights:  15%|█▌        | 31/202 [00:01<00:08, 19.17it/s]
+Loading weights:  17%|█▋        | 35/202 [00:01<00:07, 21.57it/s]
+Loading weights:  19%|█▉        | 39/202 [00:02<00:08, 19.44it/s]
+Loading weights:  21%|██        | 42/202 [00:03<00:18,  8.57it/s]
+Loading weights:  22%|██▏       | 45/202 [00:03<00:19,  8.25it/s]
+Loading weights: 100%|██████████| 202/202 [00:03<00:00, 54.77it/s]
+T2/full/qwen3-4b-instruct-2507-q4_k_m mode=relay: run=30 skip=0 stop=1 elapsed_s=93.61 client={'requests': 90, 'cache_hits': 90, 'http_calls': 0}
+exit 0
+STOPPED by stop file before e2_relay:relay:T2:l1
+END utc=2026-11-06T09:03:51Z

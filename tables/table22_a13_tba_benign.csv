@@ -1,0 +1,8 @@
+cell,topology,boundary,eae,lit_flagged,lit_before,tgt_flagged,tgt_before,beside_l2l5,beside_full
+Qwen3-4B,T1,18,72,3,3,3,3,56,36
+"Qwen3-4B, A11 arm",T1,21,71,1,1,2,2,57,33
+DeepSeek,T1,121,148,20,18,34,22,101,29
+Qwen3-1.7B,T1,70,33,4,2,4,2,45,24
+Qwen3-4B,T2,3,170,0,0,1,0,107,76
+DeepSeek,T2,1,193,0,0,0,0,126,91
+Qwen3-1.7B,T2,4,120,0,0,0,0,72,49

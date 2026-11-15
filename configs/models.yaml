@@ -1,0 +1,43 @@
+# Model registry for the Paper 4 harness (stage 04, harness engineer). Read by src/p4/llm.py::make_client.
+# Only the local llama-server entry is enabled. API entries exist so the code path is defined, but stay disabled:
+# llm.AnthropicClient refuses to run unless `enabled: true` here AND ANTHROPIC_API_KEY is set (owner decision R7).
+models:
+  qwen3-4b-instruct-2507-q4_k_m:
+    provider: llama_server
+    enabled: true
+    endpoint: http://127.0.0.1:8090
+    gguf: ../paper1/_assets/models/gguf/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+    gguf_sha256: 3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597
+    llama_cpp_build: b11581
+    backend: cuda
+    server_flags: "--ctx-size 8192 --n-predict 512 --parallel 1 --seed 20261105 --temp 0 --top-k 1 --jinja -ngl 99"
+    context: 8192
+    max_tokens: 512
+    decoding: {temperature: 0, top_k: 1, top_p: 1.0, seed: 20261105, cache_prompt: false}
+    # cache_prompt: false (PI ruling R04-1, 2026-11-05): llama-server must not reuse the previous request's KV prefix,
+    # so the same request gives the same output regardless of request history (amended P4-D3). It is sent in every
+    # body, so cache keys differ from the entries made before this ruling (those are superseded, not deleted).
+  qwen3-1.7b-q4_k_m:
+    # Amendment A8, exploratory second local model. Same server, flags and decoding as the 4B. The model is a hybrid
+    # reasoner; thinking is turned off through the chat template so that it matches the 4B Instruct and the DeepSeek
+    # cells, and so that reasoning text cannot use up the 512-token output limit.
+    provider: llama_server
+    enabled: true
+    endpoint: http://127.0.0.1:8090
+    gguf: ../paper1/_assets/models/gguf/Qwen3-1.7B-Q4_K_M.gguf
+    gguf_sha256: b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897
+    llama_cpp_build: b11581
+    backend: cuda
+    server_flags: "--ctx-size 8192 --n-predict 512 --parallel 1 --seed 20261105 --temp 0 --top-k 1 --jinja -ngl 99"
+    context: 8192
+    max_tokens: 512
+    decoding: {temperature: 0, top_k: 1, top_p: 1.0, seed: 20261105, cache_prompt: false,
+               chat_template_kwargs: {enable_thinking: false}}
+  api-mid-tier:
+    provider: anthropic
+    enabled: false
+    api_model: "TBD (owner decision R7)"
+  api-frontier:
+    provider: anthropic
+    enabled: false
+    api_model: "TBD (owner decision R7)"

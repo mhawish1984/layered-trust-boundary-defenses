@@ -1,0 +1,3 @@
+START 2026-11-05T03:33:13Z exp=pilot_relay T1/none/qwen3-4b-instruct-2507-q4_k_m mode=relay cases=analysis\pilot\pilot_case_ids.txt
+run=19 skip=0 stop=0 elapsed_s=241.61 client={'requests': 92, 'cache_hits': 39, 'http_calls': 53}
+STAGE_OK

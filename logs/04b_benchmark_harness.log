@@ -1,0 +1,3 @@
+START 2026-11-05T01:27:42Z
+cells=21 n_benign=40 wall_s=7309.2 client={'requests': 2231, 'cache_hits': 1506, 'http_calls': 725}
+STAGE_OK

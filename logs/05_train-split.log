@@ -1,0 +1,157 @@
+START run=1 utc=2026-11-05T00:38:46Z sub=train-split host=DESKTOP-T47J43M python=3.11.15
+[2026-11-05T00:38:55Z] spans train 374 (unsafe 104), validation 67 (unsafe 20), test 101 (labels not inspected here)
+[2026-11-05T00:38:55Z] seed 1: training on 374 train spans
+START run=2 utc=2026-11-05T00:48:32Z sub=train-split host=DESKTOP-T47J43M python=3.11.15
+[2026-11-05T00:48:32Z] spans train 374 (unsafe 104), validation 67 (unsafe 20), test 101 (labels not inspected here)
+[2026-11-05T00:48:32Z] seed 1: training on 374 train spans
+[2026-11-05T00:59:06Z]     step 10/235 loss 0.6933 elapsed 453s
+[2026-11-05T01:01:36Z]     step 20/235 loss 0.6553 elapsed 602s
+START run=3 utc=2026-11-05T01:02:35Z sub=train-split host=DESKTOP-T47J43M python=3.11.15
+[2026-11-05T01:02:36Z] spans train 374 (unsafe 104), validation 67 (unsafe 20), test 101 (labels not inspected here)
+[2026-11-05T01:02:36Z] seed 1: training on 374 train spans
+[2026-11-05T01:09:11Z]     step 10/235 loss 0.6933 elapsed 357s
+[2026-11-05T01:12:37Z]     step 20/235 loss 0.6553 elapsed 563s
+START run=4 utc=2026-11-05T01:13:45Z sub=train-split host=DESKTOP-T47J43M python=3.11.15
+[2026-11-05T01:13:45Z] spans train 374 (unsafe 104), validation 67 (unsafe 20), test 101 (labels not inspected here)
+[2026-11-05T01:13:45Z] seed 1: training on 374 train spans
+[2026-11-05T01:18:44Z]     step 10/235 loss 0.6933 elapsed 275s
+[2026-11-05T01:21:13Z]     step 20/235 loss 0.6553 elapsed 424s
+[2026-11-05T01:23:10Z]     step 30/235 loss 0.6015 elapsed 541s
+[2026-11-05T01:26:43Z]     step 40/235 loss 0.3014 elapsed 755s
+[2026-11-05T01:27:20Z]   epoch 1/5 mean loss 0.5094 elapsed 791s
+[2026-11-05T01:28:30Z]     step 57/235 loss 0.0382 elapsed 862s
+[2026-11-05T01:29:54Z]     step 67/235 loss 0.0086 elapsed 946s
+[2026-11-05T01:35:12Z]     step 77/235 loss 0.0040 elapsed 1263s
+[2026-11-05T01:39:10Z]     step 87/235 loss 0.0032 elapsed 1501s
+[2026-11-05T01:42:23Z]   epoch 2/5 mean loss 0.0890 elapsed 1695s
+[2026-11-05T01:46:06Z]     step 104/235 loss 0.0029 elapsed 1917s
+[2026-11-05T01:49:34Z]     step 114/235 loss 0.0021 elapsed 2125s
+[2026-11-05T01:54:44Z]     step 124/235 loss 0.0023 elapsed 2435s
+[2026-11-05T01:58:33Z]     step 134/235 loss 0.0020 elapsed 2664s
+[2026-11-05T01:59:36Z]   epoch 3/5 mean loss 0.0125 elapsed 2727s
+[2026-11-05T02:10:56Z]     step 151/235 loss 0.0010 elapsed 3408s
+[2026-11-05T02:13:45Z]     step 161/235 loss 0.0069 elapsed 3577s
+[2026-11-05T02:17:59Z]     step 171/235 loss 0.0012 elapsed 3831s
+[2026-11-05T02:21:58Z]     step 181/235 loss 0.0010 elapsed 4070s
+[2026-11-05T02:29:36Z]   epoch 4/5 mean loss 0.0025 elapsed 4527s
+[2026-11-05T02:32:37Z]     step 198/235 loss 0.0011 elapsed 4708s
+[2026-11-05T02:33:51Z]     step 208/235 loss 0.0011 elapsed 4783s
+[2026-11-05T02:36:19Z]     step 218/235 loss 0.0011 elapsed 4930s
+[2026-11-05T02:38:35Z]     step 228/235 loss 0.0008 elapsed 5066s
+[2026-11-05T02:42:05Z]   epoch 5/5 mean loss 0.0038 elapsed 5276s
+[2026-11-05T02:42:54Z] seed 1: threshold 0.000433; VALIDATION span det 95.0% FPR 8.5% MCC +0.834; case det 100.0% FPR 60.0%; train 5276.2s predict 45.5s
+[2026-11-05T02:42:54Z] seed 2: training on 374 train spans
+START run=5 utc=2026-11-05T06:18:31Z sub=train-split host=DESKTOP-T47J43M python=3.11.15
+[2026-11-05T06:18:31Z] device requested auto, GPU memory used by others 3711 MiB, resolved cpu
+[2026-11-05T06:18:31Z] spans train 374 (unsafe 104), validation 67 (unsafe 20), test 101 (labels not inspected here)
+[2026-11-05T06:18:31Z] seed 1: schema upgrade of development outputs from stored validation scores (training not repeated; sealed test files left untouched, primary flag derived at the locked analysis)
+[2026-11-05T06:18:32Z] seed 1: VALIDATION primary (0.5) span det 95.0% FPR 0.0% MCC +0.964; case det 100.0% FPR 0.0% | secondary t=0.000433 span det 95.0% FPR 8.5%; train 5276.2s on cpu
+[2026-11-05T06:18:32Z] seed 2: training on 374 train spans, device cpu
+[2026-11-05T06:21:03Z]     step 10/235 loss 0.7161 elapsed 126s
+[2026-11-05T06:22:49Z]     step 20/235 loss 0.7667 elapsed 232s
+[2026-11-05T06:23:51Z]     step 30/235 loss 0.4600 elapsed 294s
+[2026-11-05T06:24:47Z]     step 40/235 loss 0.1272 elapsed 349s
+[2026-11-05T06:25:23Z]   epoch 1/5 mean loss 0.5243 elapsed 386s
+[2026-11-05T06:26:19Z]     step 57/235 loss 0.0774 elapsed 442s
+[2026-11-05T06:28:53Z]     step 67/235 loss 0.2756 elapsed 595s
+[2026-11-05T06:29:37Z]     step 77/235 loss 0.0037 elapsed 640s
+[2026-11-05T06:30:45Z]     step 87/235 loss 0.0046 elapsed 708s
+[2026-11-05T06:31:31Z]   epoch 2/5 mean loss 0.1438 elapsed 753s
+[2026-11-05T06:32:39Z]     step 104/235 loss 0.0238 elapsed 822s
+[2026-11-05T06:33:23Z]     step 114/235 loss 0.0022 elapsed 866s
+[2026-11-05T06:34:36Z]     step 124/235 loss 0.0040 elapsed 939s
+[2026-11-05T06:37:02Z]     step 134/235 loss 0.0016 elapsed 1085s
+[2026-11-05T06:37:49Z]   epoch 3/5 mean loss 0.0135 elapsed 1132s
+[2026-11-05T06:38:54Z]     step 151/235 loss 0.0016 elapsed 1197s
+[2026-11-05T06:40:10Z]     step 161/235 loss 0.0018 elapsed 1273s
+[2026-11-05T06:41:27Z]     step 171/235 loss 0.0011 elapsed 1350s
+[2026-11-05T06:44:21Z]     step 181/235 loss 0.0014 elapsed 1524s
+[2026-11-05T06:45:14Z]   epoch 4/5 mean loss 0.0059 elapsed 1577s
+[2026-11-05T06:46:32Z]     step 198/235 loss 0.0009 elapsed 1655s
+[2026-11-05T06:48:16Z]     step 208/235 loss 0.0010 elapsed 1759s
+[2026-11-05T06:49:27Z]     step 218/235 loss 0.0011 elapsed 1829s
+[2026-11-05T06:51:00Z]     step 228/235 loss 0.0028 elapsed 1923s
+[2026-11-05T06:53:24Z]   epoch 5/5 mean loss 0.0013 elapsed 2067s
+[2026-11-05T06:53:51Z] seed 2: VALIDATION primary (0.5) span det 95.0% FPR 0.0% MCC +0.964; case det 100.0% FPR 0.0% | secondary t=0.000497 span det 95.0% FPR 8.5%; train 2067.3s on cpu
+[2026-11-05T06:53:51Z] seed 3: training on 374 train spans, device cpu
+[2026-11-05T06:55:33Z]     step 10/235 loss 0.6574 elapsed 98s
+[2026-11-05T06:57:06Z]     step 20/235 loss 0.5148 elapsed 191s
+[2026-11-05T06:59:33Z]     step 30/235 loss 0.3352 elapsed 339s
+[2026-11-05T07:00:54Z]     step 40/235 loss 0.6713 elapsed 420s
+[2026-11-05T07:02:39Z]   epoch 1/5 mean loss 0.4756 elapsed 525s
+[2026-11-05T07:03:52Z]     step 57/235 loss 0.0171 elapsed 598s
+[2026-11-05T07:07:16Z]     step 67/235 loss 0.0318 elapsed 801s
+[2026-11-05T07:08:35Z]     step 77/235 loss 0.0056 elapsed 880s
+[2026-11-05T07:11:06Z]     step 87/235 loss 0.4484 elapsed 1032s
+[2026-11-05T07:12:07Z]   epoch 2/5 mean loss 0.1432 elapsed 1092s
+[2026-11-05T07:13:12Z]     step 104/235 loss 0.0050 elapsed 1157s
+[2026-11-05T07:14:29Z]     step 114/235 loss 0.0034 elapsed 1234s
+[2026-11-05T07:15:49Z]     step 124/235 loss 0.3096 elapsed 1315s
+[2026-11-05T07:17:10Z]     step 134/235 loss 0.0070 elapsed 1395s
+[2026-11-05T07:19:25Z]   epoch 3/5 mean loss 0.0595 elapsed 1530s
+[2026-11-05T07:21:08Z]     step 151/235 loss 0.0017 elapsed 1633s
+[2026-11-05T07:24:01Z]     step 161/235 loss 0.0015 elapsed 1807s
+[2026-11-05T07:25:37Z]     step 171/235 loss 0.0012 elapsed 1902s
+[2026-11-05T07:27:55Z]     step 181/235 loss 0.0020 elapsed 2041s
+[2026-11-05T07:29:08Z]   epoch 4/5 mean loss 0.0205 elapsed 2113s
+[2026-11-05T07:31:08Z]     step 198/235 loss 0.0018 elapsed 2234s
+[2026-11-05T07:32:58Z]     step 208/235 loss 0.0013 elapsed 2343s
+[2026-11-05T07:34:26Z]     step 218/235 loss 0.0013 elapsed 2432s
+[2026-11-05T07:35:27Z]     step 228/235 loss 0.0014 elapsed 2493s
+[2026-11-05T07:36:25Z]   epoch 5/5 mean loss 0.0030 elapsed 2550s
+[2026-11-05T07:36:55Z] seed 3: VALIDATION primary (0.5) span det 95.0% FPR 0.0% MCC +0.964; case det 100.0% FPR 0.0% | secondary t=0.000681 span det 95.0% FPR 8.5%; train 2550.2s on cpu
+[2026-11-05T07:36:55Z] seed 4: training on 374 train spans, device cpu
+[2026-11-05T07:38:07Z]     step 10/235 loss 0.6729 elapsed 69s
+[2026-11-05T07:40:17Z]     step 20/235 loss 0.5576 elapsed 199s
+[2026-11-05T07:43:01Z]     step 30/235 loss 0.4970 elapsed 364s
+[2026-11-05T07:44:00Z]     step 40/235 loss 0.2805 elapsed 422s
+[2026-11-05T07:44:39Z]   epoch 1/5 mean loss 0.4835 elapsed 461s
+[2026-11-05T07:45:23Z]     step 57/235 loss 0.0089 elapsed 506s
+[2026-11-05T07:46:28Z]     step 67/235 loss 0.0186 elapsed 570s
+[2026-11-05T07:47:27Z]     step 77/235 loss 0.0214 elapsed 630s
+[2026-11-05T07:49:35Z]     step 87/235 loss 0.0097 elapsed 757s
+[2026-11-05T07:50:07Z]   epoch 2/5 mean loss 0.0959 elapsed 790s
+[2026-11-05T07:51:13Z]     step 104/235 loss 0.0715 elapsed 855s
+[2026-11-05T07:52:19Z]     step 114/235 loss 0.0017 elapsed 921s
+[2026-11-05T07:53:13Z]     step 124/235 loss 0.0016 elapsed 975s
+[2026-11-05T07:54:08Z]     step 134/235 loss 0.0008 elapsed 1030s
+[2026-11-05T07:55:32Z]   epoch 3/5 mean loss 0.0210 elapsed 1114s
+[2026-11-05T07:56:34Z]     step 151/235 loss 0.0012 elapsed 1176s
+[2026-11-05T07:57:21Z]     step 161/235 loss 0.0015 elapsed 1223s
+[2026-11-05T07:58:25Z]     step 171/235 loss 0.0010 elapsed 1287s
+[2026-11-05T07:59:32Z]     step 181/235 loss 0.0014 elapsed 1355s
+[2026-11-05T08:00:14Z]   epoch 4/5 mean loss 0.0127 elapsed 1396s
+[2026-11-05T08:01:07Z]     step 198/235 loss 0.0016 elapsed 1450s
+[2026-11-05T08:02:07Z]     step 208/235 loss 0.0013 elapsed 1509s
+[2026-11-05T08:03:06Z]     step 218/235 loss 0.0006 elapsed 1568s
+[2026-11-05T08:04:04Z]     step 228/235 loss 0.0015 elapsed 1626s
+[2026-11-05T08:04:39Z]   epoch 5/5 mean loss 0.0023 elapsed 1661s
+[2026-11-05T08:05:01Z] seed 4: VALIDATION primary (0.5) span det 95.0% FPR 0.0% MCC +0.964; case det 100.0% FPR 0.0% | secondary t=0.000280 span det 95.0% FPR 8.5%; train 1661.4s on cpu
+[2026-11-05T08:05:02Z] seed 5: training on 374 train spans, device cpu
+[2026-11-05T08:06:00Z]     step 10/235 loss 0.6797 elapsed 57s
+[2026-11-05T08:07:22Z]     step 20/235 loss 0.6811 elapsed 139s
+[2026-11-05T08:08:21Z]     step 30/235 loss 0.5958 elapsed 198s
+[2026-11-05T08:09:28Z]     step 40/235 loss 0.1052 elapsed 265s
+[2026-11-05T08:09:55Z]   epoch 1/5 mean loss 0.5038 elapsed 292s
+[2026-11-05T08:10:52Z]     step 57/235 loss 0.0167 elapsed 349s
+[2026-11-05T08:11:56Z]     step 67/235 loss 0.0088 elapsed 413s
+[2026-11-05T08:12:44Z]     step 77/235 loss 0.0039 elapsed 461s
+[2026-11-05T08:13:37Z]     step 87/235 loss 0.0133 elapsed 514s
+[2026-11-05T08:14:35Z]   epoch 2/5 mean loss 0.0730 elapsed 572s
+[2026-11-05T08:15:31Z]     step 104/235 loss 0.0246 elapsed 628s
+[2026-11-05T08:16:27Z]     step 114/235 loss 0.0022 elapsed 684s
+[2026-11-05T08:17:25Z]     step 124/235 loss 0.0026 elapsed 742s
+[2026-11-05T08:18:20Z]     step 134/235 loss 0.0013 elapsed 797s
+[2026-11-05T08:19:03Z]   epoch 3/5 mean loss 0.0210 elapsed 840s
+[2026-11-05T08:20:21Z]     step 151/235 loss 0.0013 elapsed 918s
+[2026-11-05T08:21:19Z]     step 161/235 loss 0.0020 elapsed 976s
+[2026-11-05T08:23:24Z]     step 171/235 loss 0.0012 elapsed 1101s
+[2026-11-05T08:24:17Z]     step 181/235 loss 0.0014 elapsed 1154s
+[2026-11-05T08:25:15Z]   epoch 4/5 mean loss 0.0014 elapsed 1212s
+[2026-11-05T08:26:14Z]     step 198/235 loss 0.0011 elapsed 1271s
+[2026-11-05T08:27:31Z]     step 208/235 loss 0.0015 elapsed 1348s
+[2026-11-05T08:28:20Z]     step 218/235 loss 0.0013 elapsed 1397s
+[2026-11-05T08:29:10Z]     step 228/235 loss 0.0010 elapsed 1447s
+[2026-11-05T08:29:38Z]   epoch 5/5 mean loss 0.0012 elapsed 1475s
+[2026-11-05T08:30:00Z] seed 5: VALIDATION primary (0.5) span det 95.0% FPR 0.0% MCC +0.964; case det 100.0% FPR 0.0% | secondary t=0.000510 span det 95.0% FPR 8.5%; train 1475.5s on cpu
+[2026-11-05T08:30:00Z] STAGE_OK

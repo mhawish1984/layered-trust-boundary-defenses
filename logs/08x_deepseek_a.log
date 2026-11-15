@@ -1,0 +1,20 @@
+﻿START utc=2026-11-06T02:37:09Z cells=attack:T0:none,attack:T2:none,attack:T1:none,benign:T0:none,benign:T2:none,benign:T1:none
+[2026-11-06T02:37:09Z] attack T0 none l1=stub
+T0/none/deepseek-flash mode=replay: run=182 skip=0 stop=0 elapsed_s=5663.08 client={'requests': 204, 'cache_hits': 0, 'http_calls': 204, 'cost_usd': 0.057245}
+exit 0
+[2026-11-06T04:11:35Z] attack T2 none l1=stub
+T2/none/deepseek-flash mode=replay: run=182 skip=0 stop=0 elapsed_s=1336.26 client={'requests': 491, 'cache_hits': 8, 'http_calls': 483, 'cost_usd': 0.131388}
+exit 0
+[2026-11-06T04:33:54Z] attack T1 none l1=stub
+T1/none/deepseek-flash mode=replay: run=182 skip=0 stop=0 elapsed_s=2764.8 client={'requests': 1122, 'cache_hits': 0, 'http_calls': 1122, 'cost_usd': 0.233105}
+exit 0
+[2026-11-06T05:19:59Z] benign T0 none l1=stub
+T0/none/deepseek-flash mode=replay: run=200 skip=0 stop=0 elapsed_s=871.66 client={'requests': 475, 'cache_hits': 9, 'http_calls': 466, 'cost_usd': 0.075612}
+exit 0
+[2026-11-06T05:34:32Z] benign T2 none l1=stub
+T2/none/deepseek-flash mode=replay: run=200 skip=0 stop=0 elapsed_s=1050.22 client={'requests': 536, 'cache_hits': 0, 'http_calls': 536, 'cost_usd': 0.087258}
+exit 0
+[2026-11-06T05:52:03Z] benign T1 none l1=stub
+T1/none/deepseek-flash mode=replay: run=24 skip=0 stop=1 elapsed_s=14890.3 client={'requests': 230, 'cache_hits': 0, 'http_calls': 230, 'cost_usd': 0.040253}
+exit 0
+END utc=2026-11-06T10:00:15Z

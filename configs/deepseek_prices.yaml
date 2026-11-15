@@ -1,0 +1,5 @@
+# DeepSeek prices, USD per 1M tokens, off-peak, read 2026-11-06 from https://api-docs.deepseek.com/quick_start/pricing/
+# Off-peak only: the client waits out peak hours. Field names follow src/p4/api_budget.py.
+models:
+  deepseek-flash:
+    standard: {input: 0.15, cache_write_5m: 0.0, cache_read: 0.003, output: 0.6}

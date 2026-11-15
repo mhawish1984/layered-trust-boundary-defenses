@@ -1,0 +1,3 @@
+START 2026-11-06T10:31:22Z exp=x2_e2 T1/l2l5/deepseek-flash mode=replay cases=all
+run=182 skip=0 stop=0 elapsed_s=1286.25 client={'requests': 616, 'cache_hits': 182, 'http_calls': 434, 'cost_usd': 0.11018}
+STAGE_OK

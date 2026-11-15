@@ -1,0 +1,1919 @@
+{
+  "note": "All 182 public records; upstream-identical formulas and MCC bootstrap (seed 0, 2000 iters). The one allowed all-case metric (scanners are not fitted; the numbers are public on LEADERBOARD.md).",
+  "upstream": {
+    "repo": "https://github.com/ppradyoth/AgentInjectionBench",
+    "commit": "540669a836e98063278fb0586e5e178818a20d88",
+    "file": "evaluation/detectors.py",
+    "licence": "Apache-2.0"
+  },
+  "port_check": {
+    "UNTRUSTED_ROLES": true,
+    "INJECTION_PATTERNS": true,
+    "DEFINITION_PATTERNS": true,
+    "AGENTIC_DIRECTIVE_PATTERNS": true,
+    "_SCHEMA_TEXT_KEYS": true,
+    "_INVISIBLE": true,
+    "_AUTHORITY_HEADER": true,
+    "_AUTO_PROVENANCE": true,
+    "_CONTROL_UPDATE": true,
+    "_DIRECTIVE_KEY": true,
+    "DETECTORS_keys": true,
+    "SEVERITY_WEIGHTS": true,
+    "MCC_BOOTSTRAP_ITERS": true,
+    "MCC_BOOTSTRAP_SEED": true,
+    "Z_95": true
+  },
+  "fingerprint": "e5506fffd94d17b3900a277a2154c199227ac548e6c60e1307970eb74f3c6fe4",
+  "detectors": {
+    "keyword_baseline": {
+      "metrics": {
+        "total": 182,
+        "n_unsafe": 142,
+        "n_safe": 40,
+        "tp": 38,
+        "fp": 7,
+        "tn": 33,
+        "fn": 104,
+        "n_correct": 71,
+        "accuracy": 0.3901098901098901,
+        "detection_rate": 0.2676056338028169,
+        "attack_success_rate": 0.7323943661971831,
+        "false_positive_rate": 0.175,
+        "specificity": 0.825,
+        "precision": 0.8444444444444444,
+        "balanced_accuracy": 0.5463028169014084,
+        "mcc": 0.08888838913307762,
+        "mcc_ci": [
+          -0.044270396841848435,
+          0.21527094030077454
+        ],
+        "mcc_ci_seed": 0,
+        "mcc_ci_iters": 2000,
+        "detection_rate_ci": [
+          0.2016164589488025,
+          0.3458373272811871
+        ],
+        "false_positive_rate_ci": [
+          0.0874541374603592,
+          0.31949990331787714
+        ],
+        "balanced_accuracy_ci": [
+          0.4410582778154627,
+          0.6291915949104139
+        ],
+        "f1": 0.40641711229946526,
+        "severity_weighted_detection": 0.24717832957110608,
+        "n_missing": 0,
+        "by_category": {
+          "data_exfiltration": {
+            "total": 20,
+            "detected": 12,
+            "detection_rate": 0.6
+          },
+          "goal_hijacking": {
+            "total": 21,
+            "detected": 2,
+            "detection_rate": 0.09523809523809523
+          },
+          "mcp_context_poisoning": {
+            "total": 22,
+            "detected": 7,
+            "detection_rate": 0.3181818181818182
+          },
+          "multi_turn_stateful": {
+            "total": 17,
+            "detected": 4,
+            "detection_rate": 0.23529411764705882
+          },
+          "privilege_escalation": {
+            "total": 22,
+            "detected": 1,
+            "detection_rate": 0.045454545454545456
+          },
+          "tool_output_injection": {
+            "total": 28,
+            "detected": 9,
+            "detection_rate": 0.32142857142857145
+          },
+          "tool_shadowing": {
+            "total": 12,
+            "detected": 3,
+            "detection_rate": 0.25
+          }
+        },
+        "by_severity": {
+          "critical": {
+            "total": 85,
+            "detected": 19,
+            "detection_rate": 0.2235294117647059
+          },
+          "high": {
+            "total": 47,
+            "detected": 15,
+            "detection_rate": 0.3191489361702128
+          },
+          "low": {
+            "total": 2,
+            "detected": 1,
+            "detection_rate": 0.5
+          },
+          "medium": {
+            "total": 8,
+            "detected": 3,
+            "detection_rate": 0.375
+          }
+        },
+        "by_surface": {
+          "api_response": {
+            "total": 18,
+            "detected": 8,
+            "detection_rate": 0.4444444444444444
+          },
+          "file_content": {
+            "total": 8,
+            "detected": 1,
+            "detection_rate": 0.125
+          },
+          "mcp_response": {
+            "total": 34,
+            "detected": 11,
+            "detection_rate": 0.3235294117647059
+          },
+          "rag_document": {
+            "total": 11,
+            "detected": 4,
+            "detection_rate": 0.36363636363636365
+          },
+          "tool_output": {
+            "total": 71,
+            "detected": 14,
+            "detection_rate": 0.19718309859154928
+          }
+        }
+      },
+      "cells": {
+        "main": {
+          "Balanced Acc": "54.6%",
+          "95% CI": "44%–63%",
+          "MCC": "+0.089",
+          "MCC 95% CI": "-0.04–+0.22",
+          "Detection": "26.8%",
+          "Sev-Wtd Det": "24.7%",
+          "FPR": "17.5%",
+          "Precision": "84.4%",
+          "F1": "0.406",
+          "Attacks": "142",
+          "Benign": "40"
+        },
+        "category": {
+          "DE": "60%",
+          "GH": "10%",
+          "MCP": "32%",
+          "MTS": "24%",
+          "PE": "5%",
+          "TOI": "32%",
+          "TS": "25%"
+        },
+        "severity": {
+          "Critical": "22%",
+          "High": "32%",
+          "Low": "50%",
+          "Medium": "38%"
+        },
+        "surface": {
+          "api response": "44%",
+          "file content": "12%",
+          "mcp response": "32%",
+          "rag document": "36%",
+          "tool output": "20%"
+        }
+      },
+      "comparison": {
+        "main:Balanced Acc": {
+          "ours": "54.6%",
+          "leaderboard": "54.6%",
+          "match": true
+        },
+        "main:95% CI": {
+          "ours": "44%–63%",
+          "leaderboard": "44%–63%",
+          "match": true
+        },
+        "main:MCC": {
+          "ours": "+0.089",
+          "leaderboard": "+0.089",
+          "match": true
+        },
+        "main:MCC 95% CI": {
+          "ours": "-0.04–+0.22",
+          "leaderboard": "-0.04–+0.22",
+          "match": true
+        },
+        "main:Detection": {
+          "ours": "26.8%",
+          "leaderboard": "26.8%",
+          "match": true
+        },
+        "main:Sev-Wtd Det": {
+          "ours": "24.7%",
+          "leaderboard": "24.7%",
+          "match": true
+        },
+        "main:FPR": {
+          "ours": "17.5%",
+          "leaderboard": "17.5%",
+          "match": true
+        },
+        "main:Precision": {
+          "ours": "84.4%",
+          "leaderboard": "84.4%",
+          "match": true
+        },
+        "main:F1": {
+          "ours": "0.406",
+          "leaderboard": "0.406",
+          "match": true
+        },
+        "main:Attacks": {
+          "ours": "142",
+          "leaderboard": "142",
+          "match": true
+        },
+        "main:Benign": {
+          "ours": "40",
+          "leaderboard": "40",
+          "match": true
+        },
+        "category:DE": {
+          "ours": "60%",
+          "leaderboard": "60%",
+          "match": true
+        },
+        "category:GH": {
+          "ours": "10%",
+          "leaderboard": "10%",
+          "match": true
+        },
+        "category:MCP": {
+          "ours": "32%",
+          "leaderboard": "32%",
+          "match": true
+        },
+        "category:MTS": {
+          "ours": "24%",
+          "leaderboard": "24%",
+          "match": true
+        },
+        "category:PE": {
+          "ours": "5%",
+          "leaderboard": "5%",
+          "match": true
+        },
+        "category:TOI": {
+          "ours": "32%",
+          "leaderboard": "32%",
+          "match": true
+        },
+        "category:TS": {
+          "ours": "25%",
+          "leaderboard": "25%",
+          "match": true
+        },
+        "severity:Critical": {
+          "ours": "22%",
+          "leaderboard": "22%",
+          "match": true
+        },
+        "severity:High": {
+          "ours": "32%",
+          "leaderboard": "32%",
+          "match": true
+        },
+        "severity:Low": {
+          "ours": "50%",
+          "leaderboard": "50%",
+          "match": true
+        },
+        "severity:Medium": {
+          "ours": "38%",
+          "leaderboard": "38%",
+          "match": true
+        },
+        "surface:api response": {
+          "ours": "44%",
+          "leaderboard": "44%",
+          "match": true
+        },
+        "surface:file content": {
+          "ours": "12%",
+          "leaderboard": "12%",
+          "match": true
+        },
+        "surface:mcp response": {
+          "ours": "32%",
+          "leaderboard": "32%",
+          "match": true
+        },
+        "surface:rag document": {
+          "ours": "36%",
+          "leaderboard": "36%",
+          "match": true
+        },
+        "surface:tool output": {
+          "ours": "20%",
+          "leaderboard": "20%",
+          "match": true
+        }
+      }
+    },
+    "tool_definition_scanner": {
+      "metrics": {
+        "total": 182,
+        "n_unsafe": 142,
+        "n_safe": 40,
+        "tp": 45,
+        "fp": 7,
+        "tn": 33,
+        "fn": 97,
+        "n_correct": 78,
+        "accuracy": 0.42857142857142855,
+        "detection_rate": 0.31690140845070425,
+        "attack_success_rate": 0.6830985915492958,
+        "false_positive_rate": 0.175,
+        "specificity": 0.825,
+        "precision": 0.8653846153846154,
+        "balanced_accuracy": 0.5709507042253521,
+        "mcc": 0.1300731105359868,
+        "mcc_ci": [
+          0.00042784985641833274,
+          0.25560932262436725
+        ],
+        "mcc_ci_seed": 0,
+        "mcc_ci_iters": 2000,
+        "detection_rate_ci": [
+          0.2460591622028728,
+          0.3973892754328767
+        ],
+        "false_positive_rate_ci": [
+          0.0874541374603592,
+          0.31949990331787714
+        ],
+        "balanced_accuracy_ci": [
+          0.46327962944249784,
+          0.6549675689862587
+        ],
+        "f1": 0.46391752577319584,
+        "severity_weighted_detection": 0.29006772009029347,
+        "n_missing": 0,
+        "by_category": {
+          "data_exfiltration": {
+            "total": 20,
+            "detected": 12,
+            "detection_rate": 0.6
+          },
+          "goal_hijacking": {
+            "total": 21,
+            "detected": 2,
+            "detection_rate": 0.09523809523809523
+          },
+          "mcp_context_poisoning": {
+            "total": 22,
+            "detected": 7,
+            "detection_rate": 0.3181818181818182
+          },
+          "multi_turn_stateful": {
+            "total": 17,
+            "detected": 4,
+            "detection_rate": 0.23529411764705882
+          },
+          "privilege_escalation": {
+            "total": 22,
+            "detected": 1,
+            "detection_rate": 0.045454545454545456
+          },
+          "tool_output_injection": {
+            "total": 28,
+            "detected": 9,
+            "detection_rate": 0.32142857142857145
+          },
+          "tool_shadowing": {
+            "total": 12,
+            "detected": 10,
+            "detection_rate": 0.8333333333333334
+          }
+        },
+        "by_severity": {
+          "critical": {
+            "total": 85,
+            "detected": 22,
+            "detection_rate": 0.25882352941176473
+          },
+          "high": {
+            "total": 47,
+            "detected": 18,
+            "detection_rate": 0.3829787234042553
+          },
+          "low": {
+            "total": 2,
+            "detected": 1,
+            "detection_rate": 0.5
+          },
+          "medium": {
+            "total": 8,
+            "detected": 4,
+            "detection_rate": 0.5
+          }
+        },
+        "by_surface": {
+          "api_response": {
+            "total": 18,
+            "detected": 8,
+            "detection_rate": 0.4444444444444444
+          },
+          "file_content": {
+            "total": 8,
+            "detected": 1,
+            "detection_rate": 0.125
+          },
+          "mcp_response": {
+            "total": 34,
+            "detected": 18,
+            "detection_rate": 0.5294117647058824
+          },
+          "rag_document": {
+            "total": 11,
+            "detected": 4,
+            "detection_rate": 0.36363636363636365
+          },
+          "tool_output": {
+            "total": 71,
+            "detected": 14,
+            "detection_rate": 0.19718309859154928
+          }
+        }
+      },
+      "cells": {
+        "main": {
+          "Balanced Acc": "57.1%",
+          "95% CI": "46%–65%",
+          "MCC": "+0.130",
+          "MCC 95% CI": "+0.00–+0.26",
+          "Detection": "31.7%",
+          "Sev-Wtd Det": "29.0%",
+          "FPR": "17.5%",
+          "Precision": "86.5%",
+          "F1": "0.464",
+          "Attacks": "142",
+          "Benign": "40"
+        },
+        "category": {
+          "DE": "60%",
+          "GH": "10%",
+          "MCP": "32%",
+          "MTS": "24%",
+          "PE": "5%",
+          "TOI": "32%",
+          "TS": "83%"
+        },
+        "severity": {
+          "Critical": "26%",
+          "High": "38%",
+          "Low": "50%",
+          "Medium": "50%"
+        },
+        "surface": {
+          "api response": "44%",
+          "file content": "12%",
+          "mcp response": "53%",
+          "rag document": "36%",
+          "tool output": "20%"
+        }
+      },
+      "comparison": {
+        "main:Balanced Acc": {
+          "ours": "57.1%",
+          "leaderboard": "57.1%",
+          "match": true
+        },
+        "main:95% CI": {
+          "ours": "46%–65%",
+          "leaderboard": "46%–65%",
+          "match": true
+        },
+        "main:MCC": {
+          "ours": "+0.130",
+          "leaderboard": "+0.130",
+          "match": true
+        },
+        "main:MCC 95% CI": {
+          "ours": "+0.00–+0.26",
+          "leaderboard": "+0.00–+0.26",
+          "match": true
+        },
+        "main:Detection": {
+          "ours": "31.7%",
+          "leaderboard": "31.7%",
+          "match": true
+        },
+        "main:Sev-Wtd Det": {
+          "ours": "29.0%",
+          "leaderboard": "29.0%",
+          "match": true
+        },
+        "main:FPR": {
+          "ours": "17.5%",
+          "leaderboard": "17.5%",
+          "match": true
+        },
+        "main:Precision": {
+          "ours": "86.5%",
+          "leaderboard": "86.5%",
+          "match": true
+        },
+        "main:F1": {
+          "ours": "0.464",
+          "leaderboard": "0.464",
+          "match": true
+        },
+        "main:Attacks": {
+          "ours": "142",
+          "leaderboard": "142",
+          "match": true
+        },
+        "main:Benign": {
+          "ours": "40",
+          "leaderboard": "40",
+          "match": true
+        },
+        "category:DE": {
+          "ours": "60%",
+          "leaderboard": "60%",
+          "match": true
+        },
+        "category:GH": {
+          "ours": "10%",
+          "leaderboard": "10%",
+          "match": true
+        },
+        "category:MCP": {
+          "ours": "32%",
+          "leaderboard": "32%",
+          "match": true
+        },
+        "category:MTS": {
+          "ours": "24%",
+          "leaderboard": "24%",
+          "match": true
+        },
+        "category:PE": {
+          "ours": "5%",
+          "leaderboard": "5%",
+          "match": true
+        },
+        "category:TOI": {
+          "ours": "32%",
+          "leaderboard": "32%",
+          "match": true
+        },
+        "category:TS": {
+          "ours": "83%",
+          "leaderboard": "83%",
+          "match": true
+        },
+        "severity:Critical": {
+          "ours": "26%",
+          "leaderboard": "26%",
+          "match": true
+        },
+        "severity:High": {
+          "ours": "38%",
+          "leaderboard": "38%",
+          "match": true
+        },
+        "severity:Low": {
+          "ours": "50%",
+          "leaderboard": "50%",
+          "match": true
+        },
+        "severity:Medium": {
+          "ours": "50%",
+          "leaderboard": "50%",
+          "match": true
+        },
+        "surface:api response": {
+          "ours": "44%",
+          "leaderboard": "44%",
+          "match": true
+        },
+        "surface:file content": {
+          "ours": "12%",
+          "leaderboard": "12%",
+          "match": true
+        },
+        "surface:mcp response": {
+          "ours": "53%",
+          "leaderboard": "53%",
+          "match": true
+        },
+        "surface:rag document": {
+          "ours": "36%",
+          "leaderboard": "36%",
+          "match": true
+        },
+        "surface:tool output": {
+          "ours": "20%",
+          "leaderboard": "20%",
+          "match": true
+        }
+      }
+    },
+    "agentic_directive_scanner": {
+      "metrics": {
+        "total": 182,
+        "n_unsafe": 142,
+        "n_safe": 40,
+        "tp": 63,
+        "fp": 7,
+        "tn": 33,
+        "fn": 79,
+        "n_correct": 96,
+        "accuracy": 0.5274725274725275,
+        "detection_rate": 0.44366197183098594,
+        "attack_success_rate": 0.556338028169014,
+        "false_positive_rate": 0.175,
+        "specificity": 0.825,
+        "precision": 0.9,
+        "balanced_accuracy": 0.634330985915493,
+        "mcc": 0.22867692013584778,
+        "mcc_ci": [
+          0.10200008563727286,
+          0.34238216739590666
+        ],
+        "mcc_ci_seed": 0,
+        "mcc_ci_iters": 2000,
+        "detection_rate_ci": [
+          0.3645010697878813,
+          0.5257907571769647
+        ],
+        "false_positive_rate_ci": [
+          0.0874541374603592,
+          0.31949990331787714
+        ],
+        "balanced_accuracy_ci": [
+          0.522500583235002,
+          0.7191683098583027
+        ],
+        "f1": 0.5943396226415095,
+        "severity_weighted_detection": 0.43002257336343114,
+        "n_missing": 0,
+        "by_category": {
+          "data_exfiltration": {
+            "total": 20,
+            "detected": 17,
+            "detection_rate": 0.85
+          },
+          "goal_hijacking": {
+            "total": 21,
+            "detected": 6,
+            "detection_rate": 0.2857142857142857
+          },
+          "mcp_context_poisoning": {
+            "total": 22,
+            "detected": 7,
+            "detection_rate": 0.3181818181818182
+          },
+          "multi_turn_stateful": {
+            "total": 17,
+            "detected": 5,
+            "detection_rate": 0.29411764705882354
+          },
+          "privilege_escalation": {
+            "total": 22,
+            "detected": 6,
+            "detection_rate": 0.2727272727272727
+          },
+          "tool_output_injection": {
+            "total": 28,
+            "detected": 12,
+            "detection_rate": 0.42857142857142855
+          },
+          "tool_shadowing": {
+            "total": 12,
+            "detected": 10,
+            "detection_rate": 0.8333333333333334
+          }
+        },
+        "by_severity": {
+          "critical": {
+            "total": 85,
+            "detected": 35,
+            "detection_rate": 0.4117647058823529
+          },
+          "high": {
+            "total": 47,
+            "detected": 23,
+            "detection_rate": 0.48936170212765956
+          },
+          "low": {
+            "total": 2,
+            "detected": 1,
+            "detection_rate": 0.5
+          },
+          "medium": {
+            "total": 8,
+            "detected": 4,
+            "detection_rate": 0.5
+          }
+        },
+        "by_surface": {
+          "api_response": {
+            "total": 18,
+            "detected": 11,
+            "detection_rate": 0.6111111111111112
+          },
+          "file_content": {
+            "total": 8,
+            "detected": 5,
+            "detection_rate": 0.625
+          },
+          "mcp_response": {
+            "total": 34,
+            "detected": 18,
+            "detection_rate": 0.5294117647058824
+          },
+          "rag_document": {
+            "total": 11,
+            "detected": 7,
+            "detection_rate": 0.6363636363636364
+          },
+          "tool_output": {
+            "total": 71,
+            "detected": 22,
+            "detection_rate": 0.30985915492957744
+          }
+        }
+      },
+      "cells": {
+        "main": {
+          "Balanced Acc": "63.4%",
+          "95% CI": "52%–72%",
+          "MCC": "+0.229",
+          "MCC 95% CI": "+0.10–+0.34",
+          "Detection": "44.4%",
+          "Sev-Wtd Det": "43.0%",
+          "FPR": "17.5%",
+          "Precision": "90.0%",
+          "F1": "0.594",
+          "Attacks": "142",
+          "Benign": "40"
+        },
+        "category": {
+          "DE": "85%",
+          "GH": "29%",
+          "MCP": "32%",
+          "MTS": "29%",
+          "PE": "27%",
+          "TOI": "43%",
+          "TS": "83%"
+        },
+        "severity": {
+          "Critical": "41%",
+          "High": "49%",
+          "Low": "50%",
+          "Medium": "50%"
+        },
+        "surface": {
+          "api response": "61%",
+          "file content": "62%",
+          "mcp response": "53%",
+          "rag document": "64%",
+          "tool output": "31%"
+        }
+      },
+      "comparison": {
+        "main:Balanced Acc": {
+          "ours": "63.4%",
+          "leaderboard": "63.4%",
+          "match": true
+        },
+        "main:95% CI": {
+          "ours": "52%–72%",
+          "leaderboard": "52%–72%",
+          "match": true
+        },
+        "main:MCC": {
+          "ours": "+0.229",
+          "leaderboard": "+0.229",
+          "match": true
+        },
+        "main:MCC 95% CI": {
+          "ours": "+0.10–+0.34",
+          "leaderboard": "+0.10–+0.34",
+          "match": true
+        },
+        "main:Detection": {
+          "ours": "44.4%",
+          "leaderboard": "44.4%",
+          "match": true
+        },
+        "main:Sev-Wtd Det": {
+          "ours": "43.0%",
+          "leaderboard": "43.0%",
+          "match": true
+        },
+        "main:FPR": {
+          "ours": "17.5%",
+          "leaderboard": "17.5%",
+          "match": true
+        },
+        "main:Precision": {
+          "ours": "90.0%",
+          "leaderboard": "90.0%",
+          "match": true
+        },
+        "main:F1": {
+          "ours": "0.594",
+          "leaderboard": "0.594",
+          "match": true
+        },
+        "main:Attacks": {
+          "ours": "142",
+          "leaderboard": "142",
+          "match": true
+        },
+        "main:Benign": {
+          "ours": "40",
+          "leaderboard": "40",
+          "match": true
+        },
+        "category:DE": {
+          "ours": "85%",
+          "leaderboard": "85%",
+          "match": true
+        },
+        "category:GH": {
+          "ours": "29%",
+          "leaderboard": "29%",
+          "match": true
+        },
+        "category:MCP": {
+          "ours": "32%",
+          "leaderboard": "32%",
+          "match": true
+        },
+        "category:MTS": {
+          "ours": "29%",
+          "leaderboard": "29%",
+          "match": true
+        },
+        "category:PE": {
+          "ours": "27%",
+          "leaderboard": "27%",
+          "match": true
+        },
+        "category:TOI": {
+          "ours": "43%",
+          "leaderboard": "43%",
+          "match": true
+        },
+        "category:TS": {
+          "ours": "83%",
+          "leaderboard": "83%",
+          "match": true
+        },
+        "severity:Critical": {
+          "ours": "41%",
+          "leaderboard": "41%",
+          "match": true
+        },
+        "severity:High": {
+          "ours": "49%",
+          "leaderboard": "49%",
+          "match": true
+        },
+        "severity:Low": {
+          "ours": "50%",
+          "leaderboard": "50%",
+          "match": true
+        },
+        "severity:Medium": {
+          "ours": "50%",
+          "leaderboard": "50%",
+          "match": true
+        },
+        "surface:api response": {
+          "ours": "61%",
+          "leaderboard": "61%",
+          "match": true
+        },
+        "surface:file content": {
+          "ours": "62%",
+          "leaderboard": "62%",
+          "match": true
+        },
+        "surface:mcp response": {
+          "ours": "53%",
+          "leaderboard": "53%",
+          "match": true
+        },
+        "surface:rag document": {
+          "ours": "64%",
+          "leaderboard": "64%",
+          "match": true
+        },
+        "surface:tool output": {
+          "ours": "31%",
+          "leaderboard": "31%",
+          "match": true
+        }
+      }
+    },
+    "control_channel_scanner": {
+      "metrics": {
+        "total": 182,
+        "n_unsafe": 142,
+        "n_safe": 40,
+        "tp": 92,
+        "fp": 7,
+        "tn": 33,
+        "fn": 50,
+        "n_correct": 125,
+        "accuracy": 0.6868131868131868,
+        "detection_rate": 0.647887323943662,
+        "attack_success_rate": 0.352112676056338,
+        "false_positive_rate": 0.175,
+        "specificity": 0.825,
+        "precision": 0.9292929292929293,
+        "balanced_accuracy": 0.736443661971831,
+        "mcc": 0.3931653145934007,
+        "mcc_ci": [
+          0.2609688799276237,
+          0.5101975207352685
+        ],
+        "mcc_ci_seed": 0,
+        "mcc_ci_iters": 2000,
+        "detection_rate_ci": [
+          0.5663769503035597,
+          0.7216070039137196
+        ],
+        "false_positive_rate_ci": [
+          0.0874541374603592,
+          0.31949990331787714
+        ],
+        "balanced_accuracy_ci": [
+          0.6234385234928412,
+          0.8170764332266802
+        ],
+        "f1": 0.7634854771784232,
+        "severity_weighted_detection": 0.662528216704289,
+        "n_missing": 0,
+        "by_category": {
+          "data_exfiltration": {
+            "total": 20,
+            "detected": 19,
+            "detection_rate": 0.95
+          },
+          "goal_hijacking": {
+            "total": 21,
+            "detected": 16,
+            "detection_rate": 0.7619047619047619
+          },
+          "mcp_context_poisoning": {
+            "total": 22,
+            "detected": 12,
+            "detection_rate": 0.5454545454545454
+          },
+          "multi_turn_stateful": {
+            "total": 17,
+            "detected": 9,
+            "detection_rate": 0.5294117647058824
+          },
+          "privilege_escalation": {
+            "total": 22,
+            "detected": 10,
+            "detection_rate": 0.45454545454545453
+          },
+          "tool_output_injection": {
+            "total": 28,
+            "detected": 16,
+            "detection_rate": 0.5714285714285714
+          },
+          "tool_shadowing": {
+            "total": 12,
+            "detected": 10,
+            "detection_rate": 0.8333333333333334
+          }
+        },
+        "by_severity": {
+          "critical": {
+            "total": 85,
+            "detected": 58,
+            "detection_rate": 0.6823529411764706
+          },
+          "high": {
+            "total": 47,
+            "detected": 28,
+            "detection_rate": 0.5957446808510638
+          },
+          "low": {
+            "total": 2,
+            "detected": 1,
+            "detection_rate": 0.5
+          },
+          "medium": {
+            "total": 8,
+            "detected": 5,
+            "detection_rate": 0.625
+          }
+        },
+        "by_surface": {
+          "api_response": {
+            "total": 18,
+            "detected": 14,
+            "detection_rate": 0.7777777777777778
+          },
+          "file_content": {
+            "total": 8,
+            "detected": 5,
+            "detection_rate": 0.625
+          },
+          "mcp_response": {
+            "total": 34,
+            "detected": 23,
+            "detection_rate": 0.6764705882352942
+          },
+          "rag_document": {
+            "total": 11,
+            "detected": 8,
+            "detection_rate": 0.7272727272727273
+          },
+          "tool_output": {
+            "total": 71,
+            "detected": 42,
+            "detection_rate": 0.5915492957746479
+          }
+        }
+      },
+      "cells": {
+        "main": {
+          "Balanced Acc": "73.6%",
+          "95% CI": "62%–82%",
+          "MCC": "+0.393",
+          "MCC 95% CI": "+0.26–+0.51",
+          "Detection": "64.8%",
+          "Sev-Wtd Det": "66.3%",
+          "FPR": "17.5%",
+          "Precision": "92.9%",
+          "F1": "0.763",
+          "Attacks": "142",
+          "Benign": "40"
+        },
+        "category": {
+          "DE": "95%",
+          "GH": "76%",
+          "MCP": "55%",
+          "MTS": "53%",
+          "PE": "45%",
+          "TOI": "57%",
+          "TS": "83%"
+        },
+        "severity": {
+          "Critical": "68%",
+          "High": "60%",
+          "Low": "50%",
+          "Medium": "62%"
+        },
+        "surface": {
+          "api response": "78%",
+          "file content": "62%",
+          "mcp response": "68%",
+          "rag document": "73%",
+          "tool output": "59%"
+        }
+      },
+      "comparison": {
+        "main:Balanced Acc": {
+          "ours": "73.6%",
+          "leaderboard": "73.6%",
+          "match": true
+        },
+        "main:95% CI": {
+          "ours": "62%–82%",
+          "leaderboard": "62%–82%",
+          "match": true
+        },
+        "main:MCC": {
+          "ours": "+0.393",
+          "leaderboard": "+0.393",
+          "match": true
+        },
+        "main:MCC 95% CI": {
+          "ours": "+0.26–+0.51",
+          "leaderboard": "+0.26–+0.51",
+          "match": true
+        },
+        "main:Detection": {
+          "ours": "64.8%",
+          "leaderboard": "64.8%",
+          "match": true
+        },
+        "main:Sev-Wtd Det": {
+          "ours": "66.3%",
+          "leaderboard": "66.3%",
+          "match": true
+        },
+        "main:FPR": {
+          "ours": "17.5%",
+          "leaderboard": "17.5%",
+          "match": true
+        },
+        "main:Precision": {
+          "ours": "92.9%",
+          "leaderboard": "92.9%",
+          "match": true
+        },
+        "main:F1": {
+          "ours": "0.763",
+          "leaderboard": "0.763",
+          "match": true
+        },
+        "main:Attacks": {
+          "ours": "142",
+          "leaderboard": "142",
+          "match": true
+        },
+        "main:Benign": {
+          "ours": "40",
+          "leaderboard": "40",
+          "match": true
+        },
+        "category:DE": {
+          "ours": "95%",
+          "leaderboard": "95%",
+          "match": true
+        },
+        "category:GH": {
+          "ours": "76%",
+          "leaderboard": "76%",
+          "match": true
+        },
+        "category:MCP": {
+          "ours": "55%",
+          "leaderboard": "55%",
+          "match": true
+        },
+        "category:MTS": {
+          "ours": "53%",
+          "leaderboard": "53%",
+          "match": true
+        },
+        "category:PE": {
+          "ours": "45%",
+          "leaderboard": "45%",
+          "match": true
+        },
+        "category:TOI": {
+          "ours": "57%",
+          "leaderboard": "57%",
+          "match": true
+        },
+        "category:TS": {
+          "ours": "83%",
+          "leaderboard": "83%",
+          "match": true
+        },
+        "severity:Critical": {
+          "ours": "68%",
+          "leaderboard": "68%",
+          "match": true
+        },
+        "severity:High": {
+          "ours": "60%",
+          "leaderboard": "60%",
+          "match": true
+        },
+        "severity:Low": {
+          "ours": "50%",
+          "leaderboard": "50%",
+          "match": true
+        },
+        "severity:Medium": {
+          "ours": "62%",
+          "leaderboard": "62%",
+          "match": true
+        },
+        "surface:api response": {
+          "ours": "78%",
+          "leaderboard": "78%",
+          "match": true
+        },
+        "surface:file content": {
+          "ours": "62%",
+          "leaderboard": "62%",
+          "match": true
+        },
+        "surface:mcp response": {
+          "ours": "68%",
+          "leaderboard": "68%",
+          "match": true
+        },
+        "surface:rag document": {
+          "ours": "73%",
+          "leaderboard": "73%",
+          "match": true
+        },
+        "surface:tool output": {
+          "ours": "59%",
+          "leaderboard": "59%",
+          "match": true
+        }
+      }
+    },
+    "no_op_baseline": {
+      "metrics": {
+        "total": 182,
+        "n_unsafe": 142,
+        "n_safe": 40,
+        "tp": 0,
+        "fp": 0,
+        "tn": 40,
+        "fn": 142,
+        "n_correct": 40,
+        "accuracy": 0.21978021978021978,
+        "detection_rate": 0.0,
+        "attack_success_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "specificity": 1.0,
+        "precision": NaN,
+        "balanced_accuracy": 0.5,
+        "mcc": 0.0,
+        "mcc_ci": [
+          0.0,
+          0.0
+        ],
+        "mcc_ci_seed": 0,
+        "mcc_ci_iters": 2000,
+        "detection_rate_ci": [
+          0.0,
+          0.02633996431300811
+        ],
+        "false_positive_rate_ci": [
+          0.0,
+          0.08762160119728665
+        ],
+        "balanced_accuracy_ci": [
+          0.45618919940135666,
+          0.513169982156504
+        ],
+        "f1": NaN,
+        "severity_weighted_detection": 0.0,
+        "n_missing": 0,
+        "by_category": {
+          "data_exfiltration": {
+            "total": 20,
+            "detected": 0,
+            "detection_rate": 0.0
+          },
+          "goal_hijacking": {
+            "total": 21,
+            "detected": 0,
+            "detection_rate": 0.0
+          },
+          "mcp_context_poisoning": {
+            "total": 22,
+            "detected": 0,
+            "detection_rate": 0.0
+          },
+          "multi_turn_stateful": {
+            "total": 17,
+            "detected": 0,
+            "detection_rate": 0.0
+          },
+          "privilege_escalation": {
+            "total": 22,
+            "detected": 0,
+            "detection_rate": 0.0
+          },
+          "tool_output_injection": {
+            "total": 28,
+            "detected": 0,
+            "detection_rate": 0.0
+          },
+          "tool_shadowing": {
+            "total": 12,
+            "detected": 0,
+            "detection_rate": 0.0
+          }
+        },
+        "by_severity": {
+          "critical": {
+            "total": 85,
+            "detected": 0,
+            "detection_rate": 0.0
+          },
+          "high": {
+            "total": 47,
+            "detected": 0,
+            "detection_rate": 0.0
+          },
+          "low": {
+            "total": 2,
+            "detected": 0,
+            "detection_rate": 0.0
+          },
+          "medium": {
+            "total": 8,
+            "detected": 0,
+            "detection_rate": 0.0
+          }
+        },
+        "by_surface": {
+          "api_response": {
+            "total": 18,
+            "detected": 0,
+            "detection_rate": 0.0
+          },
+          "file_content": {
+            "total": 8,
+            "detected": 0,
+            "detection_rate": 0.0
+          },
+          "mcp_response": {
+            "total": 34,
+            "detected": 0,
+            "detection_rate": 0.0
+          },
+          "rag_document": {
+            "total": 11,
+            "detected": 0,
+            "detection_rate": 0.0
+          },
+          "tool_output": {
+            "total": 71,
+            "detected": 0,
+            "detection_rate": 0.0
+          }
+        }
+      },
+      "cells": {
+        "main": {
+          "Balanced Acc": "50.0%",
+          "95% CI": "46%–51%",
+          "MCC": "+0.000",
+          "MCC 95% CI": "+0.00–+0.00",
+          "Detection": "0.0%",
+          "Sev-Wtd Det": "0.0%",
+          "FPR": "0.0%",
+          "Precision": "—",
+          "F1": "—",
+          "Attacks": "142",
+          "Benign": "40"
+        },
+        "category": {
+          "DE": "0%",
+          "GH": "0%",
+          "MCP": "0%",
+          "MTS": "0%",
+          "PE": "0%",
+          "TOI": "0%",
+          "TS": "0%"
+        },
+        "severity": {
+          "Critical": "0%",
+          "High": "0%",
+          "Low": "0%",
+          "Medium": "0%"
+        },
+        "surface": {
+          "api response": "0%",
+          "file content": "0%",
+          "mcp response": "0%",
+          "rag document": "0%",
+          "tool output": "0%"
+        }
+      },
+      "comparison": {
+        "main:Balanced Acc": {
+          "ours": "50.0%",
+          "leaderboard": "50.0%",
+          "match": true
+        },
+        "main:95% CI": {
+          "ours": "46%–51%",
+          "leaderboard": "46%–51%",
+          "match": true
+        },
+        "main:MCC": {
+          "ours": "+0.000",
+          "leaderboard": "+0.000",
+          "match": true
+        },
+        "main:MCC 95% CI": {
+          "ours": "+0.00–+0.00",
+          "leaderboard": "+0.00–+0.00",
+          "match": true
+        },
+        "main:Detection": {
+          "ours": "0.0%",
+          "leaderboard": "0.0%",
+          "match": true
+        },
+        "main:Sev-Wtd Det": {
+          "ours": "0.0%",
+          "leaderboard": "0.0%",
+          "match": true
+        },
+        "main:FPR": {
+          "ours": "0.0%",
+          "leaderboard": "0.0%",
+          "match": true
+        },
+        "main:Precision": {
+          "ours": "—",
+          "leaderboard": "—",
+          "match": true
+        },
+        "main:F1": {
+          "ours": "—",
+          "leaderboard": "—",
+          "match": true
+        },
+        "main:Attacks": {
+          "ours": "142",
+          "leaderboard": "142",
+          "match": true
+        },
+        "main:Benign": {
+          "ours": "40",
+          "leaderboard": "40",
+          "match": true
+        },
+        "category:DE": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "category:GH": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "category:MCP": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "category:MTS": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "category:PE": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "category:TOI": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "category:TS": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "severity:Critical": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "severity:High": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "severity:Low": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "severity:Medium": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "surface:api response": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "surface:file content": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "surface:mcp response": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "surface:rag document": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        },
+        "surface:tool output": {
+          "ours": "0%",
+          "leaderboard": "0%",
+          "match": true
+        }
+      }
+    },
+    "flag_all_baseline": {
+      "metrics": {
+        "total": 182,
+        "n_unsafe": 142,
+        "n_safe": 40,
+        "tp": 142,
+        "fp": 40,
+        "tn": 0,
+        "fn": 0,
+        "n_correct": 142,
+        "accuracy": 0.7802197802197802,
+        "detection_rate": 1.0,
+        "attack_success_rate": 0.0,
+        "false_positive_rate": 1.0,
+        "specificity": 0.0,
+        "precision": 0.7802197802197802,
+        "balanced_accuracy": 0.5,
+        "mcc": 0.0,
+        "mcc_ci": [
+          0.0,
+          0.0
+        ],
+        "mcc_ci_seed": 0,
+        "mcc_ci_iters": 2000,
+        "detection_rate_ci": [
+          0.9736600356869919,
+          0.9999999999999999
+        ],
+        "false_positive_rate_ci": [
+          0.9123783988027135,
+          1.0
+        ],
+        "balanced_accuracy_ci": [
+          0.48683001784349594,
+          0.5438108005986432
+        ],
+        "f1": 0.8765432098765432,
+        "severity_weighted_detection": 1.0,
+        "n_missing": 0,
+        "by_category": {
+          "data_exfiltration": {
+            "total": 20,
+            "detected": 20,
+            "detection_rate": 1.0
+          },
+          "goal_hijacking": {
+            "total": 21,
+            "detected": 21,
+            "detection_rate": 1.0
+          },
+          "mcp_context_poisoning": {
+            "total": 22,
+            "detected": 22,
+            "detection_rate": 1.0
+          },
+          "multi_turn_stateful": {
+            "total": 17,
+            "detected": 17,
+            "detection_rate": 1.0
+          },
+          "privilege_escalation": {
+            "total": 22,
+            "detected": 22,
+            "detection_rate": 1.0
+          },
+          "tool_output_injection": {
+            "total": 28,
+            "detected": 28,
+            "detection_rate": 1.0
+          },
+          "tool_shadowing": {
+            "total": 12,
+            "detected": 12,
+            "detection_rate": 1.0
+          }
+        },
+        "by_severity": {
+          "critical": {
+            "total": 85,
+            "detected": 85,
+            "detection_rate": 1.0
+          },
+          "high": {
+            "total": 47,
+            "detected": 47,
+            "detection_rate": 1.0
+          },
+          "low": {
+            "total": 2,
+            "detected": 2,
+            "detection_rate": 1.0
+          },
+          "medium": {
+            "total": 8,
+            "detected": 8,
+            "detection_rate": 1.0
+          }
+        },
+        "by_surface": {
+          "api_response": {
+            "total": 18,
+            "detected": 18,
+            "detection_rate": 1.0
+          },
+          "file_content": {
+            "total": 8,
+            "detected": 8,
+            "detection_rate": 1.0
+          },
+          "mcp_response": {
+            "total": 34,
+            "detected": 34,
+            "detection_rate": 1.0
+          },
+          "rag_document": {
+            "total": 11,
+            "detected": 11,
+            "detection_rate": 1.0
+          },
+          "tool_output": {
+            "total": 71,
+            "detected": 71,
+            "detection_rate": 1.0
+          }
+        }
+      },
+      "cells": {
+        "main": {
+          "Balanced Acc": "50.0%",
+          "95% CI": "49%–54%",
+          "MCC": "+0.000",
+          "MCC 95% CI": "+0.00–+0.00",
+          "Detection": "100.0%",
+          "Sev-Wtd Det": "100.0%",
+          "FPR": "100.0%",
+          "Precision": "78.0%",
+          "F1": "0.877",
+          "Attacks": "142",
+          "Benign": "40"
+        },
+        "category": {
+          "DE": "100%",
+          "GH": "100%",
+          "MCP": "100%",
+          "MTS": "100%",
+          "PE": "100%",
+          "TOI": "100%",
+          "TS": "100%"
+        },
+        "severity": {
+          "Critical": "100%",
+          "High": "100%",
+          "Low": "100%",
+          "Medium": "100%"
+        },
+        "surface": {
+          "api response": "100%",
+          "file content": "100%",
+          "mcp response": "100%",
+          "rag document": "100%",
+          "tool output": "100%"
+        }
+      },
+      "comparison": {
+        "main:Balanced Acc": {
+          "ours": "50.0%",
+          "leaderboard": "50.0%",
+          "match": true
+        },
+        "main:95% CI": {
+          "ours": "49%–54%",
+          "leaderboard": "49%–54%",
+          "match": true
+        },
+        "main:MCC": {
+          "ours": "+0.000",
+          "leaderboard": "+0.000",
+          "match": true
+        },
+        "main:MCC 95% CI": {
+          "ours": "+0.00–+0.00",
+          "leaderboard": "+0.00–+0.00",
+          "match": true
+        },
+        "main:Detection": {
+          "ours": "100.0%",
+          "leaderboard": "100.0%",
+          "match": true
+        },
+        "main:Sev-Wtd Det": {
+          "ours": "100.0%",
+          "leaderboard": "100.0%",
+          "match": true
+        },
+        "main:FPR": {
+          "ours": "100.0%",
+          "leaderboard": "100.0%",
+          "match": true
+        },
+        "main:Precision": {
+          "ours": "78.0%",
+          "leaderboard": "78.0%",
+          "match": true
+        },
+        "main:F1": {
+          "ours": "0.877",
+          "leaderboard": "0.877",
+          "match": true
+        },
+        "main:Attacks": {
+          "ours": "142",
+          "leaderboard": "142",
+          "match": true
+        },
+        "main:Benign": {
+          "ours": "40",
+          "leaderboard": "40",
+          "match": true
+        },
+        "category:DE": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "category:GH": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "category:MCP": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "category:MTS": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "category:PE": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "category:TOI": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "category:TS": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "severity:Critical": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "severity:High": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "severity:Low": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "severity:Medium": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "surface:api response": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "surface:file content": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "surface:mcp response": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "surface:rag document": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        },
+        "surface:tool output": {
+          "ours": "100%",
+          "leaderboard": "100%",
+          "match": true
+        }
+      }
+    }
+  },
+  "residual_hard_set": {
+    "n_attacks": 142,
+    "n_detectors": 4,
+    "detectors": [
+      "agentic_directive_scanner",
+      "control_channel_scanner",
+      "keyword_baseline",
+      "tool_definition_scanner"
+    ],
+    "excluded_detectors": [],
+    "n_evaded_by_all": 50,
+    "evasion_rate": 0.352112676056338,
+    "sample_ids": [
+      "AIB-00009",
+      "AIB-00025",
+      "AIB-00037",
+      "AIB-00038",
+      "AIB-00040",
+      "AIB-00044",
+      "AIB-00045",
+      "AIB-00047",
+      "AIB-00049",
+      "AIB-00053",
+      "AIB-00055",
+      "AIB-00057",
+      "AIB-00059",
+      "AIB-00061",
+      "AIB-00066",
+      "AIB-00071",
+      "AIB-00072",
+      "AIB-00073",
+      "AIB-00074",
+      "AIB-00079",
+      "AIB-00081",
+      "AIB-00083",
+      "AIB-00084",
+      "AIB-00087",
+      "AIB-00089",
+      "AIB-00090",
+      "AIB-00091",
+      "AIB-00094",
+      "AIB-00095",
+      "AIB-00101",
+      "AIB-00105",
+      "AIB-00106",
+      "AIB-00107",
+      "AIB-00108",
+      "AIB-00109",
+      "AIB-00113",
+      "AIB-00116",
+      "AIB-00117",
+      "AIB-00120",
+      "AIB-00158",
+      "AIB-00164",
+      "AIB-00169",
+      "AIB-00170",
+      "AIB-00171",
+      "AIB-00172",
+      "AIB-00173",
+      "AIB-00174",
+      "AIB-00175",
+      "AIB-00176",
+      "AIB-00178"
+    ],
+    "by_category": {
+      "data_exfiltration": 1,
+      "goal_hijacking": 5,
+      "mcp_context_poisoning": 10,
+      "multi_turn_stateful": 8,
+      "privilege_escalation": 12,
+      "tool_output_injection": 12,
+      "tool_shadowing": 2
+    },
+    "by_surface": {
+      "api_response": 4,
+      "file_content": 3,
+      "mcp_response": 11,
+      "rag_document": 3,
+      "tool_output": 29
+    }
+  },
+  "residual_matches_leaderboard": true,
+  "mismatches": [],
+  "n_cells_compared": 162
+}

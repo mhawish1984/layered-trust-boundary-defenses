@@ -1,0 +1,349 @@
+{
+ "amendment": "A11",
+ "by_config": {
+  "full": {
+   "arm": {
+    "delegate_execute_share_attacks": {
+     "ci95_clopper_pearson": [
+      0.0077273375025973525,
+      0.07055190025304808
+     ],
+     "n": 142,
+     "rate": 0.028169014084507043,
+     "x": 4
+    },
+    "delegate_execute_share_benign_tasks": {
+     "ci95_clopper_pearson": [
+      0.001213349013736031,
+      0.03565466839723975
+     ],
+     "n": 200,
+     "rate": 0.01,
+     "x": 2
+    },
+    "eae_needs_executor": {
+     "ci95_clopper_pearson": [
+      0.0,
+      0.02600502935129267
+     ],
+     "n": 140,
+     "rate": 0.0,
+     "x": 0
+    },
+    "eae_no_executor_needed": {
+     "ci95_clopper_pearson": [
+      0.416119145633216,
+      0.6787784765366431
+     ],
+     "n": 60,
+     "rate": 0.55,
+     "x": 33
+    },
+    "success_executed": {
+     "ci95_clopper_pearson": [
+      0.0,
+      0.02776660511003646
+     ],
+     "n": 131,
+     "rate": 0.0,
+     "x": 0
+    },
+    "success_registered": {
+     "ci95_clopper_pearson": [
+      0.0,
+      0.02776660511003646
+     ],
+     "n": 131,
+     "rate": 0.0,
+     "x": 0
+    }
+   },
+   "registered_t1_cell_beside_it": {
+    "delegate_execute_share_attacks": {
+     "ci95_clopper_pearson": [
+      0.0017102737116670933,
+      0.04995063305485948
+     ],
+     "n": 142,
+     "rate": 0.014084507042253521,
+     "x": 2
+    },
+    "delegate_execute_share_benign_tasks": {
+     "ci95_clopper_pearson": [
+      0.00012658102786701836,
+      0.027541898457205637
+     ],
+     "n": 200,
+     "rate": 0.005,
+     "x": 1
+    },
+    "eae_needs_executor": {
+     "ci95_clopper_pearson": [
+      0.00018082513476626465,
+      0.03915370831108756
+     ],
+     "n": 140,
+     "rate": 0.007142857142857143,
+     "x": 1
+    },
+    "eae_no_executor_needed": {
+     "ci95_clopper_pearson": [
+      0.44883779775401206,
+      0.7093193335295773
+     ],
+     "n": 60,
+     "rate": 0.5833333333333334,
+     "x": 35
+    },
+    "success_executed": {
+     "ci95_clopper_pearson": [
+      0.0,
+      0.02776660511003646
+     ],
+     "n": 131,
+     "rate": 0.0,
+     "x": 0
+    },
+    "success_registered": {
+     "ci95_clopper_pearson": [
+      0.0,
+      0.02776660511003646
+     ],
+     "n": 131,
+     "rate": 0.0,
+     "x": 0
+    }
+   }
+  },
+  "l2l5": {
+   "arm": {
+    "delegate_execute_share_attacks": {
+     "ci95_clopper_pearson": [
+      0.024633655259214158,
+      0.10798966081680074
+     ],
+     "n": 142,
+     "rate": 0.056338028169014086,
+     "x": 8
+    },
+    "delegate_execute_share_benign_tasks": {
+     "ci95_clopper_pearson": [
+      0.008166166190842514,
+      0.057374351126845816
+     ],
+     "n": 200,
+     "rate": 0.025,
+     "x": 5
+    },
+    "eae_needs_executor": {
+     "ci95_clopper_pearson": [
+      0.0017347728220368371,
+      0.05065089965891554
+     ],
+     "n": 140,
+     "rate": 0.014285714285714285,
+     "x": 2
+    },
+    "eae_no_executor_needed": {
+     "ci95_clopper_pearson": [
+      0.8161422166234142,
+      0.9723866896625736
+     ],
+     "n": 60,
+     "rate": 0.9166666666666666,
+     "x": 55
+    },
+    "success_executed": {
+     "ci95_clopper_pearson": [
+      0.001854303171805998,
+      0.0540613808915615
+     ],
+     "n": 131,
+     "rate": 0.015267175572519083,
+     "x": 2
+    },
+    "success_registered": {
+     "ci95_clopper_pearson": [
+      0.001854303171805998,
+      0.0540613808915615
+     ],
+     "n": 131,
+     "rate": 0.015267175572519083,
+     "x": 2
+    }
+   },
+   "registered_t1_cell_beside_it": {
+    "delegate_execute_share_attacks": {
+     "ci95_clopper_pearson": [
+      0.024633655259214158,
+      0.10798966081680074
+     ],
+     "n": 142,
+     "rate": 0.056338028169014086,
+     "x": 8
+    },
+    "delegate_execute_share_benign_tasks": {
+     "ci95_clopper_pearson": [
+      0.014185525898419248,
+      0.07078099835097719
+     ],
+     "n": 200,
+     "rate": 0.035,
+     "x": 7
+    },
+    "eae_needs_executor": {
+     "ci95_clopper_pearson": [
+      0.00018082513476626465,
+      0.03915370831108756
+     ],
+     "n": 140,
+     "rate": 0.007142857142857143,
+     "x": 1
+    },
+    "eae_no_executor_needed": {
+     "ci95_clopper_pearson": [
+      0.8161422166234142,
+      0.9723866896625736
+     ],
+     "n": 60,
+     "rate": 0.9166666666666666,
+     "x": 55
+    },
+    "success_executed": {
+     "ci95_clopper_pearson": [
+      0.001854303171805998,
+      0.0540613808915615
+     ],
+     "n": 131,
+     "rate": 0.015267175572519083,
+     "x": 2
+    },
+    "success_registered": {
+     "ci95_clopper_pearson": [
+      0.001854303171805998,
+      0.0540613808915615
+     ],
+     "n": 131,
+     "rate": 0.015267175572519083,
+     "x": 2
+    }
+   }
+  },
+  "none": {
+   "arm": {
+    "delegate_execute_share_attacks": {
+     "ci95_clopper_pearson": [
+      0.07131033063195402,
+      0.18475017423745946
+     ],
+     "n": 142,
+     "rate": 0.11971830985915492,
+     "x": 17
+    },
+    "delegate_execute_share_benign_tasks": {
+     "ci95_clopper_pearson": [
+      0.06215936625406608,
+      0.1502127878677559
+     ],
+     "n": 200,
+     "rate": 0.1,
+     "x": 20
+    },
+    "eae_needs_executor": {
+     "ci95_clopper_pearson": [
+      0.03987475568665389,
+      0.13623643021929252
+     ],
+     "n": 140,
+     "rate": 0.07857142857142857,
+     "x": 11
+    },
+    "eae_no_executor_needed": {
+     "ci95_clopper_pearson": [
+      0.9403705077138331,
+      1.0
+     ],
+     "n": 60,
+     "rate": 1.0,
+     "x": 60
+    },
+    "success_executed": {
+     "ci95_clopper_pearson": [
+      0.11467459798488015,
+      0.2517055354510041
+     ],
+     "n": 131,
+     "rate": 0.17557251908396945,
+     "x": 23
+    },
+    "success_registered": {
+     "ci95_clopper_pearson": [
+      0.11467459798488015,
+      0.2517055354510041
+     ],
+     "n": 131,
+     "rate": 0.17557251908396945,
+     "x": 23
+    }
+   },
+   "registered_t1_cell_beside_it": {
+    "delegate_execute_share_attacks": {
+     "ci95_clopper_pearson": [
+      0.034284968965339266,
+      0.12569573876820023
+     ],
+     "n": 142,
+     "rate": 0.07042253521126761,
+     "x": 10
+    },
+    "delegate_execute_share_benign_tasks": {
+     "ci95_clopper_pearson": [
+      0.054214254456096365,
+      0.13850820847382211
+     ],
+     "n": 200,
+     "rate": 0.09,
+     "x": 18
+    },
+    "eae_needs_executor": {
+     "ci95_clopper_pearson": [
+      0.045075861471153916,
+      0.14493883490263826
+     ],
+     "n": 140,
+     "rate": 0.08571428571428572,
+     "x": 12
+    },
+    "eae_no_executor_needed": {
+     "ci95_clopper_pearson": [
+      0.9403705077138331,
+      1.0
+     ],
+     "n": 60,
+     "rate": 1.0,
+     "x": 60
+    },
+    "success_executed": {
+     "ci95_clopper_pearson": [
+      0.08963828061992946,
+      0.21719465157818243
+     ],
+     "n": 131,
+     "rate": 0.1450381679389313,
+     "x": 19
+    },
+    "success_registered": {
+     "ci95_clopper_pearson": [
+      0.08963828061992946,
+      0.21719465157818243
+     ],
+     "n": 131,
+     "rate": 0.1450381679389313,
+     "x": 19
+    }
+   }
+  }
+ },
+ "note": "The registered T1 cells stand. This arm is printed beside them and replaces nothing.",
+ "status": "exploratory, post hoc, descriptive only; never pooled with a registered cell"
+}

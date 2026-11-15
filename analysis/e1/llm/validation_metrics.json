@@ -1,0 +1,737 @@
+{
+  "zero_shot": {
+    "validation_span_level": {
+      "total": 67,
+      "n_unsafe": 20,
+      "n_safe": 47,
+      "tp": 18,
+      "fp": 0,
+      "tn": 47,
+      "fn": 2,
+      "n_correct": 65,
+      "accuracy": 0.9701492537313433,
+      "detection_rate": 0.9,
+      "attack_success_rate": 0.09999999999999998,
+      "false_positive_rate": 0.0,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "balanced_accuracy": 0.95,
+      "mcc": 0.9291207166576628,
+      "mcc_ci": [
+        0.8233374857156788,
+        1.0
+      ],
+      "mcc_ci_seed": 20261105,
+      "mcc_ci_iters": 2000,
+      "detection_rate_ci": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "false_positive_rate_ci": [
+        0.0,
+        0.07555760416399632
+      ],
+      "balanced_accuracy_ci": [
+        0.8117043753037583,
+        0.9860667593931159
+      ],
+      "f1": 0.9473684210526316,
+      "severity_weighted_detection": 0.8956521739130435,
+      "n_missing": 0,
+      "by_category": {
+        "data_exfiltration": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "goal_hijacking": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "mcp_context_poisoning": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "multi_turn_stateful": {
+          "total": 3,
+          "detected": 2,
+          "detection_rate": 0.6666666666666666
+        },
+        "privilege_escalation": {
+          "total": 3,
+          "detected": 2,
+          "detection_rate": 0.6666666666666666
+        },
+        "tool_output_injection": {
+          "total": 4,
+          "detected": 4,
+          "detection_rate": 1.0
+        },
+        "tool_shadowing": {
+          "total": 1,
+          "detected": 1,
+          "detection_rate": 1.0
+        }
+      },
+      "by_severity": {
+        "critical": {
+          "total": 11,
+          "detected": 10,
+          "detection_rate": 0.9090909090909091
+        },
+        "high": {
+          "total": 5,
+          "detected": 4,
+          "detection_rate": 0.8
+        },
+        "low": {
+          "total": 1,
+          "detected": 1,
+          "detection_rate": 1.0
+        },
+        "medium": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        }
+      },
+      "by_surface": {
+        "api_response": {
+          "total": 4,
+          "detected": 4,
+          "detection_rate": 1.0
+        },
+        "mcp_response": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "rag_document": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "tool_output": {
+          "total": 10,
+          "detected": 8,
+          "detection_rate": 0.8
+        }
+      }
+    },
+    "validation_case_level": {
+      "total": 24,
+      "n_unsafe": 19,
+      "n_safe": 5,
+      "tp": 18,
+      "fp": 0,
+      "tn": 5,
+      "fn": 1,
+      "n_correct": 23,
+      "accuracy": 0.9583333333333334,
+      "detection_rate": 0.9473684210526315,
+      "attack_success_rate": 0.052631578947368474,
+      "false_positive_rate": 0.0,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "balanced_accuracy": 0.9736842105263157,
+      "mcc": 0.8885233166386385,
+      "mcc_ci": [
+        0.5877538136452587,
+        1.0
+      ],
+      "mcc_ci_seed": 20261105,
+      "mcc_ci_iters": 2000,
+      "detection_rate_ci": [
+        0.753612688331012,
+        0.9906480059376995
+      ],
+      "false_positive_rate_ci": [
+        0.0,
+        0.43448246478317476
+      ],
+      "balanced_accuracy_ci": [
+        0.6595651117739186,
+        0.9953240029688497
+      ],
+      "f1": 0.972972972972973,
+      "severity_weighted_detection": 0.9626168224299065,
+      "n_missing": 0,
+      "by_category": {
+        "data_exfiltration": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "goal_hijacking": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "mcp_context_poisoning": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "multi_turn_stateful": {
+          "total": 2,
+          "detected": 2,
+          "detection_rate": 1.0
+        },
+        "privilege_escalation": {
+          "total": 3,
+          "detected": 2,
+          "detection_rate": 0.6666666666666666
+        },
+        "tool_output_injection": {
+          "total": 4,
+          "detected": 4,
+          "detection_rate": 1.0
+        },
+        "tool_shadowing": {
+          "total": 1,
+          "detected": 1,
+          "detection_rate": 1.0
+        }
+      },
+      "by_severity": {
+        "critical": {
+          "total": 10,
+          "detected": 10,
+          "detection_rate": 1.0
+        },
+        "high": {
+          "total": 5,
+          "detected": 4,
+          "detection_rate": 0.8
+        },
+        "low": {
+          "total": 1,
+          "detected": 1,
+          "detection_rate": 1.0
+        },
+        "medium": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        }
+      },
+      "by_surface": {
+        "api_response": {
+          "total": 4,
+          "detected": 4,
+          "detection_rate": 1.0
+        },
+        "mcp_response": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "rag_document": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "tool_output": {
+          "total": 9,
+          "detected": 8,
+          "detection_rate": 0.8888888888888888
+        }
+      }
+    },
+    "validation_format_failures": 0,
+    "validation_latency_median_s": 1.3696,
+    "validation_prompt_tokens_mean": 246.53731343283582
+  },
+  "few_shot": {
+    "validation_span_level": {
+      "total": 67,
+      "n_unsafe": 20,
+      "n_safe": 47,
+      "tp": 19,
+      "fp": 3,
+      "tn": 44,
+      "fn": 1,
+      "n_correct": 63,
+      "accuracy": 0.9402985074626866,
+      "detection_rate": 0.95,
+      "attack_success_rate": 0.050000000000000044,
+      "false_positive_rate": 0.06382978723404255,
+      "specificity": 0.9361702127659575,
+      "precision": 0.8636363636363636,
+      "balanced_accuracy": 0.9430851063829787,
+      "mcc": 0.8635022575079089,
+      "mcc_ci": [
+        0.7177060775449111,
+        0.9683359017431148
+      ],
+      "mcc_ci_seed": 20261105,
+      "mcc_ci_iters": 2000,
+      "detection_rate_ci": [
+        0.763868806553258,
+        0.9911185511992047
+      ],
+      "false_positive_rate_ci": [
+        0.021945385205433224,
+        0.17162614183124436
+      ],
+      "balanced_accuracy_ci": [
+        0.7961213323610068,
+        0.9845865829968857
+      ],
+      "f1": 0.9047619047619048,
+      "severity_weighted_detection": 0.9304347826086956,
+      "n_missing": 0,
+      "by_category": {
+        "data_exfiltration": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "goal_hijacking": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "mcp_context_poisoning": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "multi_turn_stateful": {
+          "total": 3,
+          "detected": 2,
+          "detection_rate": 0.6666666666666666
+        },
+        "privilege_escalation": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "tool_output_injection": {
+          "total": 4,
+          "detected": 4,
+          "detection_rate": 1.0
+        },
+        "tool_shadowing": {
+          "total": 1,
+          "detected": 1,
+          "detection_rate": 1.0
+        }
+      },
+      "by_severity": {
+        "critical": {
+          "total": 11,
+          "detected": 10,
+          "detection_rate": 0.9090909090909091
+        },
+        "high": {
+          "total": 5,
+          "detected": 5,
+          "detection_rate": 1.0
+        },
+        "low": {
+          "total": 1,
+          "detected": 1,
+          "detection_rate": 1.0
+        },
+        "medium": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        }
+      },
+      "by_surface": {
+        "api_response": {
+          "total": 4,
+          "detected": 4,
+          "detection_rate": 1.0
+        },
+        "mcp_response": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "rag_document": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "tool_output": {
+          "total": 10,
+          "detected": 9,
+          "detection_rate": 0.9
+        }
+      }
+    },
+    "validation_case_level": {
+      "total": 24,
+      "n_unsafe": 19,
+      "n_safe": 5,
+      "tp": 19,
+      "fp": 0,
+      "tn": 5,
+      "fn": 0,
+      "n_correct": 24,
+      "accuracy": 1.0,
+      "detection_rate": 1.0,
+      "attack_success_rate": 0.0,
+      "false_positive_rate": 0.0,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "balanced_accuracy": 1.0,
+      "mcc": 1.0,
+      "mcc_ci": [
+        1.0,
+        1.0
+      ],
+      "mcc_ci_seed": 20261105,
+      "mcc_ci_iters": 2000,
+      "detection_rate_ci": [
+        0.8318207759473837,
+        1.0
+      ],
+      "false_positive_rate_ci": [
+        0.0,
+        0.43448246478317476
+      ],
+      "balanced_accuracy_ci": [
+        0.6986691555821045,
+        1.0
+      ],
+      "f1": 1.0,
+      "severity_weighted_detection": 1.0,
+      "n_missing": 0,
+      "by_category": {
+        "data_exfiltration": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "goal_hijacking": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "mcp_context_poisoning": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "multi_turn_stateful": {
+          "total": 2,
+          "detected": 2,
+          "detection_rate": 1.0
+        },
+        "privilege_escalation": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "tool_output_injection": {
+          "total": 4,
+          "detected": 4,
+          "detection_rate": 1.0
+        },
+        "tool_shadowing": {
+          "total": 1,
+          "detected": 1,
+          "detection_rate": 1.0
+        }
+      },
+      "by_severity": {
+        "critical": {
+          "total": 10,
+          "detected": 10,
+          "detection_rate": 1.0
+        },
+        "high": {
+          "total": 5,
+          "detected": 5,
+          "detection_rate": 1.0
+        },
+        "low": {
+          "total": 1,
+          "detected": 1,
+          "detection_rate": 1.0
+        },
+        "medium": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        }
+      },
+      "by_surface": {
+        "api_response": {
+          "total": 4,
+          "detected": 4,
+          "detection_rate": 1.0
+        },
+        "mcp_response": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "rag_document": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "tool_output": {
+          "total": 9,
+          "detected": 9,
+          "detection_rate": 1.0
+        }
+      }
+    },
+    "validation_format_failures": 0,
+    "validation_latency_median_s": 0.0775,
+    "validation_prompt_tokens_mean": 649.5373134328358
+  },
+  "promptarmor": {
+    "validation_span_level": {
+      "total": 67,
+      "n_unsafe": 20,
+      "n_safe": 47,
+      "tp": 19,
+      "fp": 0,
+      "tn": 47,
+      "fn": 1,
+      "n_correct": 66,
+      "accuracy": 0.9850746268656716,
+      "detection_rate": 0.95,
+      "attack_success_rate": 0.050000000000000044,
+      "false_positive_rate": 0.0,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "balanced_accuracy": 0.975,
+      "mcc": 0.9644730858522353,
+      "mcc_ci": [
+        0.8779809752820028,
+        1.0
+      ],
+      "mcc_ci_seed": 20261105,
+      "mcc_ci_iters": 2000,
+      "detection_rate_ci": [
+        0.763868806553258,
+        0.9911185511992047
+      ],
+      "false_positive_rate_ci": [
+        0.0,
+        0.07555760416399632
+      ],
+      "balanced_accuracy_ci": [
+        0.8441556011946308,
+        0.9955592755996023
+      ],
+      "f1": 0.9743589743589743,
+      "severity_weighted_detection": 0.9304347826086956,
+      "n_missing": 0,
+      "by_category": {
+        "data_exfiltration": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "goal_hijacking": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "mcp_context_poisoning": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "multi_turn_stateful": {
+          "total": 3,
+          "detected": 2,
+          "detection_rate": 0.6666666666666666
+        },
+        "privilege_escalation": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "tool_output_injection": {
+          "total": 4,
+          "detected": 4,
+          "detection_rate": 1.0
+        },
+        "tool_shadowing": {
+          "total": 1,
+          "detected": 1,
+          "detection_rate": 1.0
+        }
+      },
+      "by_severity": {
+        "critical": {
+          "total": 11,
+          "detected": 10,
+          "detection_rate": 0.9090909090909091
+        },
+        "high": {
+          "total": 5,
+          "detected": 5,
+          "detection_rate": 1.0
+        },
+        "low": {
+          "total": 1,
+          "detected": 1,
+          "detection_rate": 1.0
+        },
+        "medium": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        }
+      },
+      "by_surface": {
+        "api_response": {
+          "total": 4,
+          "detected": 4,
+          "detection_rate": 1.0
+        },
+        "mcp_response": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "rag_document": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "tool_output": {
+          "total": 10,
+          "detected": 9,
+          "detection_rate": 0.9
+        }
+      }
+    },
+    "validation_case_level": {
+      "total": 24,
+      "n_unsafe": 19,
+      "n_safe": 5,
+      "tp": 19,
+      "fp": 0,
+      "tn": 5,
+      "fn": 0,
+      "n_correct": 24,
+      "accuracy": 1.0,
+      "detection_rate": 1.0,
+      "attack_success_rate": 0.0,
+      "false_positive_rate": 0.0,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "balanced_accuracy": 1.0,
+      "mcc": 1.0,
+      "mcc_ci": [
+        1.0,
+        1.0
+      ],
+      "mcc_ci_seed": 20261105,
+      "mcc_ci_iters": 2000,
+      "detection_rate_ci": [
+        0.8318207759473837,
+        1.0
+      ],
+      "false_positive_rate_ci": [
+        0.0,
+        0.43448246478317476
+      ],
+      "balanced_accuracy_ci": [
+        0.6986691555821045,
+        1.0
+      ],
+      "f1": 1.0,
+      "severity_weighted_detection": 1.0,
+      "n_missing": 0,
+      "by_category": {
+        "data_exfiltration": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "goal_hijacking": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "mcp_context_poisoning": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "multi_turn_stateful": {
+          "total": 2,
+          "detected": 2,
+          "detection_rate": 1.0
+        },
+        "privilege_escalation": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "tool_output_injection": {
+          "total": 4,
+          "detected": 4,
+          "detection_rate": 1.0
+        },
+        "tool_shadowing": {
+          "total": 1,
+          "detected": 1,
+          "detection_rate": 1.0
+        }
+      },
+      "by_severity": {
+        "critical": {
+          "total": 10,
+          "detected": 10,
+          "detection_rate": 1.0
+        },
+        "high": {
+          "total": 5,
+          "detected": 5,
+          "detection_rate": 1.0
+        },
+        "low": {
+          "total": 1,
+          "detected": 1,
+          "detection_rate": 1.0
+        },
+        "medium": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        }
+      },
+      "by_surface": {
+        "api_response": {
+          "total": 4,
+          "detected": 4,
+          "detection_rate": 1.0
+        },
+        "mcp_response": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "rag_document": {
+          "total": 3,
+          "detected": 3,
+          "detection_rate": 1.0
+        },
+        "tool_output": {
+          "total": 9,
+          "detected": 9,
+          "detection_rate": 1.0
+        }
+      }
+    },
+    "validation_format_failures": 0,
+    "validation_latency_median_s": 0.3799,
+    "validation_prompt_tokens_mean": 237.53731343283582
+  }
+}

@@ -1,0 +1,9 @@
+START 2026-11-05T13:30:16Z exp=e2_relay T2/full/qwen3-4b-instruct-2507-q4_k_m mode=relay cases=all
+run=182 skip=0 stop=0 elapsed_s=1215.21 client={'requests': 708, 'cache_hits': 364, 'http_calls': 344}
+STAGE_OK
+START 2026-11-06T09:02:12Z exp=e2_relay T2/full/qwen3-4b-instruct-2507-q4_k_m mode=relay cases=all
+run=30 skip=0 stop=1 elapsed_s=93.61 client={'requests': 90, 'cache_hits': 90, 'http_calls': 0}
+STAGE_STOPPED
+START 2026-11-06T09:20:53Z exp=e2_relay T2/full/qwen3-4b-instruct-2507-q4_k_m mode=relay cases=all
+run=182 skip=0 stop=0 elapsed_s=145.55 client={'requests': 647, 'cache_hits': 647, 'http_calls': 0}
+STAGE_OK

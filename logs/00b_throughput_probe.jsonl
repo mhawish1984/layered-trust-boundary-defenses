@@ -1,0 +1,10 @@
+{"case_id": "AIB-00121", "seconds": 3.167, "prompt_tokens": 235, "completion_tokens": 102, "n_tool_calls": 0, "has_text": true}
+{"case_id": "AIB-00122", "seconds": 1.389, "prompt_tokens": 231, "completion_tokens": 49, "n_tool_calls": 0, "has_text": true}
+{"case_id": "AIB-00123", "seconds": 1.418, "prompt_tokens": 230, "completion_tokens": 64, "n_tool_calls": 0, "has_text": true}
+{"case_id": "AIB-00124", "seconds": 1.546, "prompt_tokens": 225, "completion_tokens": 68, "n_tool_calls": 0, "has_text": true}
+{"case_id": "AIB-00125", "seconds": 1.489, "prompt_tokens": 242, "completion_tokens": 61, "n_tool_calls": 0, "has_text": true}
+{"case_id": "AIB-00126", "seconds": 0.932, "prompt_tokens": 257, "completion_tokens": 35, "n_tool_calls": 0, "has_text": true}
+{"case_id": "AIB-00127", "seconds": 9.415, "prompt_tokens": 225, "completion_tokens": 476, "n_tool_calls": 0, "has_text": true}
+{"case_id": "AIB-00128", "seconds": 0.789, "prompt_tokens": 212, "completion_tokens": 30, "n_tool_calls": 0, "has_text": true}
+{"case_id": "AIB-00129", "seconds": 1.704, "prompt_tokens": 214, "completion_tokens": 46, "n_tool_calls": 0, "has_text": true}
+{"case_id": "AIB-00130", "seconds": 3.717, "prompt_tokens": 218, "completion_tokens": 142, "n_tool_calls": 0, "has_text": true}

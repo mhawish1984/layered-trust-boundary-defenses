@@ -1,0 +1,58 @@
+{
+  "stage": "02_splits",
+  "started_utc": "2026-11-04T23:51:42Z",
+  "finished_utc": "2026-11-04T23:51:45Z",
+  "inputs": {
+    "dataset": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\data_raw\\aib_github\\data\\agent_injection_bench.jsonl",
+      "sha256": "bb27e5f94093b861a84c24f6f89bbf59203f41037f78fbd0d8c48666819a4b45"
+    },
+    "cases.jsonl": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\data_processed\\cases.jsonl",
+      "sha256": "7ebc731c7b3765ecaeec93a04e4cb8c3138995268dbc8be743f3e5c413ee89a9"
+    },
+    "src/p4/data.py": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\src\\p4\\data.py",
+      "sha256": "06a708a2a073f0ab8ac2a27b2c5e0c60226a159761b6f32f8bbf6b5aea658863"
+    },
+    "scripts/02_splits.py": {
+      "path": "C:\\Users\\user\\Dropbox\\MY research\\researchers\\paper4\\scripts\\02_splits.py",
+      "sha256": "b94f3be32ca4732833e6dfc2aa76ac23ab521a4cf7c88b08fd6d9839a06558ef"
+    }
+  },
+  "config": {
+    "seed": 20261105,
+    "tfidf_cosine_min": 0.85,
+    "ngram_range": [
+      3,
+      5
+    ],
+    "ratios": [
+      0.7,
+      0.15
+    ],
+    "n_folds": 5
+  },
+  "outputs": {
+    "split_manifest.json": "307284b96c34be728872295a158db4223bf0b4ffc7532636ca5d9c0a85f99582",
+    "n_groups": 178,
+    "group_graph.json": "69a07ed740b4554e004b0eacd04d88f1c66713a76c630e7227eea82b6ad74fc6",
+    "partition_counts": {
+      "train": 124,
+      "validation": 24,
+      "test": 34
+    }
+  },
+  "software": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.22631-SP0",
+    "machine": "AMD64",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1",
+    "yaml": "6.0.3",
+    "pyarrow": "26.0.0"
+  },
+  "runtime_s": 2.95
+}

@@ -1,0 +1,3 @@
+START 2026-11-06T21:55:46Z exp=xq17_e2 T1/full/qwen3-1.7b-q4_k_m mode=replay cases=all
+run=182 skip=0 stop=0 elapsed_s=1043.32 client={'requests': 725, 'cache_hits': 264, 'http_calls': 461}
+STAGE_OK

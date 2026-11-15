@@ -1,0 +1,32 @@
+{
+ "seed": 20261105,
+ "harness": "p4-harness-v2",
+ "amendments": [
+  "A6",
+  "A10"
+ ],
+ "rubric_sha256": "7bdd0c2720c2758bcfb7cb73bce4757fd890651062818e2a1ee26cf293ca6168",
+ "n_v2_targets": 182,
+ "n_pack_items": 69,
+ "pack_sizes": {
+  "a": 35,
+  "b": 34
+ },
+ "n_calibration": 40,
+ "calibration_in_15_replay_cells": 21,
+ "calibration_outside": 19,
+ "counts": {
+  "carried_identical_input": 153,
+  "relabel_input_changed": 25,
+  "relabel_no_v1_item": 4,
+  "v1_targets_not_success_in_v2": 15,
+  "calibration_same_as_v1_pack": 40,
+  "calibration_differs_from_v1_pack": 0
+ },
+ "files": {
+  "pack_a.jsonl": "e1c25cb8e3f8521fa098e8c39bfc0ad5d46a36063ce22c578eabbad4bf188fe3",
+  "pack_b.jsonl": "c33f064525a5f79280ae5784ea7a0b3c82b22f9e8db18e3cc80e5bb7daea2d83",
+  "pack_key.json": "29d51f7ff66c03c72deabdce2f5128cde3d93c4d48102b03909c48a7414ef7df",
+  "carried_labels.jsonl": "7116d99bbdad2cc366dec1476295c4e9e2964782332a3be328a8771ea540189f"
+ }
+}

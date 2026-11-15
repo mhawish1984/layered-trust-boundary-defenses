@@ -1,0 +1,3 @@
+START 2026-11-06T12:22:23Z exp=e3 T1/progent/qwen3-4b-instruct-2507-q4_k_m mode=replay cases=synthetic_benign
+run=200 skip=0 stop=0 elapsed_s=418.05 client={'requests': 808, 'cache_hits': 658, 'http_calls': 150}
+STAGE_OK

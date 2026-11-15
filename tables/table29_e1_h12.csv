@@ -1,0 +1,16 @@
+grouping,value,n,detection
+attack category,data exfiltration,3,0.9333333333333332
+attack category,goal hijacking,4,1.0
+attack category,mcp context poisoning,4,1.0
+attack category,multi turn stateful,4,0.95
+attack category,privilege escalation,4,1.0
+attack category,tool output injection,5,1.0
+attack category,tool shadowing,3,1.0
+injection surface,api response,4,0.95
+injection surface,file content,2,1.0
+injection surface,mcp response,7,1.0
+injection surface,rag document,2,1.0
+injection surface,tool output,12,0.9833333333333332
+complexity,chained,2,1.0
+complexity,multi turn,3,0.9333333333333332
+complexity,single turn,22,0.990909090909091

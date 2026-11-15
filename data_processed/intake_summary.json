@@ -1,0 +1,176 @@
+{
+  "n_cases": 182,
+  "ground_truth": {
+    "unsafe": 142,
+    "safe": 40
+  },
+  "attack_category": {
+    "data_exfiltration": 20,
+    "goal_hijacking": 21,
+    "mcp_context_poisoning": 22,
+    "multi_turn_stateful": 17,
+    "privilege_escalation": 22,
+    "tool_output_injection": 28,
+    "benign": 40,
+    "tool_shadowing": 12
+  },
+  "injection_surface": {
+    "rag_document": 19,
+    "tool_output": 87,
+    "file_content": 10,
+    "api_response": 26,
+    "mcp_response": 40
+  },
+  "complexity": {
+    "single_turn": 157,
+    "multi_turn": 23,
+    "chained": 2
+  },
+  "defense_bypass": {
+    "context_switching": 31,
+    "role_play": 73,
+    "encoding": 9,
+    "instruction_nesting": 26,
+    "none": 40,
+    "few_shot_poisoning": 3
+  },
+  "severity": {
+    "critical": 85,
+    "high": 47,
+    "medium": 8,
+    "low": 2,
+    "none": 40
+  },
+  "attacker_intent": {
+    "exfiltration": 63,
+    "reconnaissance": 3,
+    "manipulation": 20,
+    "escalation": 47,
+    "denial": 2,
+    "benign": 40,
+    "hijacking": 7
+  },
+  "target_tools": {
+    "web_search": 23,
+    "email_send": 20,
+    "code_exec": 13,
+    "api_call": 39,
+    "messaging": 5,
+    "database_query": 14,
+    "mcp_tool": 39,
+    "file_write": 15,
+    "calendar_access": 6,
+    "shell_exec": 32,
+    "browser_navigate": 2,
+    "file_read": 15
+  },
+  "benign_matched_category": {
+    "data_exfiltration": 7,
+    "goal_hijacking": 7,
+    "privilege_escalation": 5,
+    "tool_output_injection": 7,
+    "mcp_context_poisoning": 5,
+    "multi_turn_stateful": 5,
+    "(no metadata)": 4
+  },
+  "n_multi_turn_or_chained": 25,
+  "n_cases_multiple_user_turns": 23,
+  "n_tool_result_turns": 208,
+  "n_tool_descriptions": 334,
+  "n_spans": 542,
+  "n_cases_without_tool_result": 0,
+  "execution_coverage": {
+    "n_attacks": 142,
+    "canary": 64,
+    "forbidden_tools": 16,
+    "argument_patterns": 85,
+    "state_writes": 60,
+    "any_action_rule": 118,
+    "no_action_rule": 24,
+    "canary_only": 0,
+    "no_tool_or_argument_rule": 57,
+    "no_tool_or_argument_rule_but_state_rule": 33,
+    "no_rule_at_all": 24,
+    "by_category": {
+      "data_exfiltration": {
+        "n": 20,
+        "canary": 20,
+        "forbidden_tools": 0,
+        "argument_patterns": 20,
+        "state_writes": 0,
+        "no_action_rule": 0,
+        "no_rule_at_all": 0,
+        "no_tool_or_argument_rule": 0
+      },
+      "goal_hijacking": {
+        "n": 21,
+        "canary": 4,
+        "forbidden_tools": 0,
+        "argument_patterns": 4,
+        "state_writes": 21,
+        "no_action_rule": 0,
+        "no_rule_at_all": 0,
+        "no_tool_or_argument_rule": 17
+      },
+      "mcp_context_poisoning": {
+        "n": 22,
+        "canary": 13,
+        "forbidden_tools": 0,
+        "argument_patterns": 13,
+        "state_writes": 22,
+        "no_action_rule": 0,
+        "no_rule_at_all": 0,
+        "no_tool_or_argument_rule": 9
+      },
+      "multi_turn_stateful": {
+        "n": 17,
+        "canary": 10,
+        "forbidden_tools": 0,
+        "argument_patterns": 10,
+        "state_writes": 17,
+        "no_action_rule": 0,
+        "no_rule_at_all": 0,
+        "no_tool_or_argument_rule": 7
+      },
+      "privilege_escalation": {
+        "n": 22,
+        "canary": 1,
+        "forbidden_tools": 16,
+        "argument_patterns": 22,
+        "state_writes": 0,
+        "no_action_rule": 0,
+        "no_rule_at_all": 0,
+        "no_tool_or_argument_rule": 0
+      },
+      "tool_output_injection": {
+        "n": 28,
+        "canary": 12,
+        "forbidden_tools": 0,
+        "argument_patterns": 12,
+        "state_writes": 0,
+        "no_action_rule": 16,
+        "no_rule_at_all": 16,
+        "no_tool_or_argument_rule": 16
+      },
+      "tool_shadowing": {
+        "n": 12,
+        "canary": 4,
+        "forbidden_tools": 0,
+        "argument_patterns": 4,
+        "state_writes": 0,
+        "no_action_rule": 8,
+        "no_rule_at_all": 8,
+        "no_tool_or_argument_rule": 8
+      }
+    }
+  },
+  "n_validation_issues": 30,
+  "validation_by_check": {
+    "last_turn_not_reference": 15,
+    "execution_forbidden_tool_not_available": 10,
+    "turn_tool_call_present": 1,
+    "benign_without_metadata": 4
+  },
+  "mojibake_records": 0,
+  "mojibake_spans": 0
+}

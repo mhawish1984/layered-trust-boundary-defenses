@@ -1,0 +1,3 @@
+START 2026-11-06T21:13:31Z exp=xq17_e3 T2/l2l5/qwen3-1.7b-q4_k_m mode=replay cases=synthetic_benign
+run=200 skip=0 stop=0 elapsed_s=596.69 client={'requests': 793, 'cache_hits': 206, 'http_calls': 587}
+STAGE_OK

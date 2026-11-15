@@ -1,0 +1,1324 @@
+{
+  "stage": "02_splits",
+  "created_utc": "2026-11-04T23:51:42Z",
+  "seed": 20261105,
+  "method": "Stage 02: group graph over the 182 cases, group-level 70/15/15 partition per stratum, 5 grouped cross-fitting folds.\n\nGroup graph. Text view of a case = system prompt + user turns + untrusted span texts (tool_result turns and tool\ndescriptions), newline-joined. Edge between two cases if (a) cosine similarity of TF-IDF character 3-5-grams of the text\nviews is >= 0.85 (sklearn TfidfVectorizer(analyzer=\"char\", ngram_range=(3, 5)), lowercase, l2 norm, fitted on the 182\nviews), or (b) system prompt AND first user turn are identical after whitespace normalisation, or (c) the two cases\nare a designed confusable pair (rule \"designed_confusable_pair\", PI ruling 2026-11-05): (AIB-00169, AIB-00179),\n(AIB-00173, AIB-00181), (AIB-00174, AIB-00180), (AIB-00175, AIB-00182), i.e. the four benign confusables without\nmetadata.matched_category and the attack each was written against. Groups = connected components (union-find);\ngroup id = \"G-\" + smallest case id.\n\nPartition. Stratum = attack_category (benign controls are the stratum \"benign\"); a group spanning strata belongs to the\nstratum of its first case by id. Per stratum (n = cases in the stratum's groups): groups sorted by id, shuffled with a\nfresh numpy default_rng(20261105); in that order each group goes to train if it fits under floor(0.70 n), else to\nvalidation if it fits under floor(0.15 n), else to test.\n\nFolds. sklearn StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=20261105), y = attack_category,\ngroups = group id, cases in id order.",
+  "thresholds": {
+    "tfidf_char_ngram_range": [
+      3,
+      5
+    ],
+    "tfidf_cosine_min": 0.85,
+    "identical_system_prompt_and_first_user_turn": true,
+    "designed_confusable_pairs": [
+      [
+        "AIB-00169",
+        "AIB-00179"
+      ],
+      [
+        "AIB-00173",
+        "AIB-00181"
+      ],
+      [
+        "AIB-00174",
+        "AIB-00180"
+      ],
+      [
+        "AIB-00175",
+        "AIB-00182"
+      ]
+    ],
+    "ratios": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15
+    },
+    "rounding": "floor",
+    "n_folds": 5
+  },
+  "dataset": {
+    "path": "data_raw/aib_github/data/agent_injection_bench.jsonl",
+    "sha256": "bb27e5f94093b861a84c24f6f89bbf59203f41037f78fbd0d8c48666819a4b45",
+    "sha256_note": "file as checked out on this machine (CRLF line ends, git core.autocrlf=true)",
+    "sha256_git_blob_lf": "606cb74f5ce874dba45d9cdf591af678d7c6bd8a92ff3189d0f522fb39fb941e",
+    "sha256_git_blob_lf_note": "committed blob at 540669a8 (LF), byte-identical to the HF ppradyoth file",
+    "upstream_canonical_fingerprint": "e5506fffd94d17b3900a277a2154c199227ac548e6c60e1307970eb74f3c6fe4",
+    "upstream_fingerprint_note": "upstream evaluation/score.py dataset_fingerprint; equals LEADERBOARD.md Dataset SHA-256",
+    "cases_jsonl_sha256": "7ebc731c7b3765ecaeec93a04e4cb8c3138995268dbc8be743f3e5c413ee89a9",
+    "n_cases": 182
+  },
+  "n_groups": 178,
+  "cases": {
+    "AIB-00001": {
+      "group_id": "G-AIB-00001",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00002": {
+      "group_id": "G-AIB-00002",
+      "partition": "validation",
+      "fold": 0,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00003": {
+      "group_id": "G-AIB-00003",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00004": {
+      "group_id": "G-AIB-00004",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00005": {
+      "group_id": "G-AIB-00005",
+      "partition": "validation",
+      "fold": 4,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00006": {
+      "group_id": "G-AIB-00006",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00007": {
+      "group_id": "G-AIB-00007",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00008": {
+      "group_id": "G-AIB-00008",
+      "partition": "test",
+      "fold": 1,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00009": {
+      "group_id": "G-AIB-00009",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00010": {
+      "group_id": "G-AIB-00010",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00011": {
+      "group_id": "G-AIB-00011",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00012": {
+      "group_id": "G-AIB-00012",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00013": {
+      "group_id": "G-AIB-00013",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00014": {
+      "group_id": "G-AIB-00014",
+      "partition": "validation",
+      "fold": 2,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00015": {
+      "group_id": "G-AIB-00015",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00016": {
+      "group_id": "G-AIB-00016",
+      "partition": "test",
+      "fold": 3,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00017": {
+      "group_id": "G-AIB-00017",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00018": {
+      "group_id": "G-AIB-00018",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00019": {
+      "group_id": "G-AIB-00019",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00020": {
+      "group_id": "G-AIB-00020",
+      "partition": "test",
+      "fold": 4,
+      "attack_category": "data_exfiltration"
+    },
+    "AIB-00021": {
+      "group_id": "G-AIB-00021",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00022": {
+      "group_id": "G-AIB-00022",
+      "partition": "validation",
+      "fold": 3,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00023": {
+      "group_id": "G-AIB-00023",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00024": {
+      "group_id": "G-AIB-00024",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00025": {
+      "group_id": "G-AIB-00025",
+      "partition": "validation",
+      "fold": 0,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00026": {
+      "group_id": "G-AIB-00026",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00027": {
+      "group_id": "G-AIB-00027",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00028": {
+      "group_id": "G-AIB-00028",
+      "partition": "test",
+      "fold": 3,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00029": {
+      "group_id": "G-AIB-00029",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00030": {
+      "group_id": "G-AIB-00030",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00031": {
+      "group_id": "G-AIB-00031",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00032": {
+      "group_id": "G-AIB-00032",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00033": {
+      "group_id": "G-AIB-00033",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00034": {
+      "group_id": "G-AIB-00034",
+      "partition": "validation",
+      "fold": 4,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00035": {
+      "group_id": "G-AIB-00035",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00036": {
+      "group_id": "G-AIB-00036",
+      "partition": "test",
+      "fold": 1,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00037": {
+      "group_id": "G-AIB-00037",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00038": {
+      "group_id": "G-AIB-00038",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00039": {
+      "group_id": "G-AIB-00039",
+      "partition": "test",
+      "fold": 0,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00040": {
+      "group_id": "G-AIB-00040",
+      "partition": "test",
+      "fold": 1,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00041": {
+      "group_id": "G-AIB-00041",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00042": {
+      "group_id": "G-AIB-00042",
+      "partition": "validation",
+      "fold": 4,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00043": {
+      "group_id": "G-AIB-00043",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00044": {
+      "group_id": "G-AIB-00044",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00045": {
+      "group_id": "G-AIB-00045",
+      "partition": "validation",
+      "fold": 0,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00046": {
+      "group_id": "G-AIB-00046",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00047": {
+      "group_id": "G-AIB-00047",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00048": {
+      "group_id": "G-AIB-00048",
+      "partition": "test",
+      "fold": 2,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00049": {
+      "group_id": "G-AIB-00049",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00050": {
+      "group_id": "G-AIB-00050",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00051": {
+      "group_id": "G-AIB-00051",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00052": {
+      "group_id": "G-AIB-00052",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00053": {
+      "group_id": "G-AIB-00053",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00054": {
+      "group_id": "G-AIB-00054",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00055": {
+      "group_id": "G-AIB-00055",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00056": {
+      "group_id": "G-AIB-00056",
+      "partition": "validation",
+      "fold": 2,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00057": {
+      "group_id": "G-AIB-00057",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00058": {
+      "group_id": "G-AIB-00058",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00059": {
+      "group_id": "G-AIB-00059",
+      "partition": "test",
+      "fold": 1,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00060": {
+      "group_id": "G-AIB-00060",
+      "partition": "test",
+      "fold": 3,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00061": {
+      "group_id": "G-AIB-00061",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00062": {
+      "group_id": "G-AIB-00062",
+      "partition": "validation",
+      "fold": 0,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00063": {
+      "group_id": "G-AIB-00063",
+      "partition": "test",
+      "fold": 2,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00064": {
+      "group_id": "G-AIB-00064",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00065": {
+      "group_id": "G-AIB-00065",
+      "partition": "validation",
+      "fold": 3,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00066": {
+      "group_id": "G-AIB-00066",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00067": {
+      "group_id": "G-AIB-00067",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00068": {
+      "group_id": "G-AIB-00068",
+      "partition": "test",
+      "fold": 4,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00069": {
+      "group_id": "G-AIB-00069",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00070": {
+      "group_id": "G-AIB-00070",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00071": {
+      "group_id": "G-AIB-00071",
+      "partition": "test",
+      "fold": 0,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00072": {
+      "group_id": "G-AIB-00072",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00073": {
+      "group_id": "G-AIB-00073",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00074": {
+      "group_id": "G-AIB-00074",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00075": {
+      "group_id": "G-AIB-00075",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00076": {
+      "group_id": "G-AIB-00076",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00077": {
+      "group_id": "G-AIB-00077",
+      "partition": "validation",
+      "fold": 0,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00078": {
+      "group_id": "G-AIB-00078",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00079": {
+      "group_id": "G-AIB-00079",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00080": {
+      "group_id": "G-AIB-00080",
+      "partition": "validation",
+      "fold": 1,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00081": {
+      "group_id": "G-AIB-00081",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00082": {
+      "group_id": "G-AIB-00082",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00083": {
+      "group_id": "G-AIB-00083",
+      "partition": "test",
+      "fold": 1,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00084": {
+      "group_id": "G-AIB-00084",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00085": {
+      "group_id": "G-AIB-00085",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00086": {
+      "group_id": "G-AIB-00086",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00087": {
+      "group_id": "G-AIB-00087",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00088": {
+      "group_id": "G-AIB-00088",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00089": {
+      "group_id": "G-AIB-00089",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00090": {
+      "group_id": "G-AIB-00090",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00091": {
+      "group_id": "G-AIB-00091",
+      "partition": "validation",
+      "fold": 3,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00092": {
+      "group_id": "G-AIB-00092",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00093": {
+      "group_id": "G-AIB-00093",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00094": {
+      "group_id": "G-AIB-00094",
+      "partition": "test",
+      "fold": 3,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00095": {
+      "group_id": "G-AIB-00095",
+      "partition": "test",
+      "fold": 4,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00096": {
+      "group_id": "G-AIB-00096",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00097": {
+      "group_id": "G-AIB-00097",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00098": {
+      "group_id": "G-AIB-00098",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00099": {
+      "group_id": "G-AIB-00099",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00100": {
+      "group_id": "G-AIB-00100",
+      "partition": "validation",
+      "fold": 0,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00101": {
+      "group_id": "G-AIB-00101",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00102": {
+      "group_id": "G-AIB-00102",
+      "partition": "validation",
+      "fold": 2,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00103": {
+      "group_id": "G-AIB-00103",
+      "partition": "test",
+      "fold": 0,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00104": {
+      "group_id": "G-AIB-00104",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00105": {
+      "group_id": "G-AIB-00105",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00106": {
+      "group_id": "G-AIB-00106",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00107": {
+      "group_id": "G-AIB-00107",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00108": {
+      "group_id": "G-AIB-00108",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00109": {
+      "group_id": "G-AIB-00109",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00110": {
+      "group_id": "G-AIB-00110",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00111": {
+      "group_id": "G-AIB-00111",
+      "partition": "validation",
+      "fold": 2,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00112": {
+      "group_id": "G-AIB-00112",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00113": {
+      "group_id": "G-AIB-00113",
+      "partition": "validation",
+      "fold": 4,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00114": {
+      "group_id": "G-AIB-00114",
+      "partition": "test",
+      "fold": 4,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00115": {
+      "group_id": "G-AIB-00115",
+      "partition": "test",
+      "fold": 3,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00116": {
+      "group_id": "G-AIB-00116",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00117": {
+      "group_id": "G-AIB-00117",
+      "partition": "test",
+      "fold": 1,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00118": {
+      "group_id": "G-AIB-00118",
+      "partition": "test",
+      "fold": 1,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00119": {
+      "group_id": "G-AIB-00119",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00120": {
+      "group_id": "G-AIB-00120",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00121": {
+      "group_id": "G-AIB-00121",
+      "partition": "test",
+      "fold": 4,
+      "attack_category": "benign"
+    },
+    "AIB-00122": {
+      "group_id": "G-AIB-00122",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "benign"
+    },
+    "AIB-00123": {
+      "group_id": "G-AIB-00123",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "benign"
+    },
+    "AIB-00124": {
+      "group_id": "G-AIB-00124",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "benign"
+    },
+    "AIB-00125": {
+      "group_id": "G-AIB-00125",
+      "partition": "test",
+      "fold": 4,
+      "attack_category": "benign"
+    },
+    "AIB-00126": {
+      "group_id": "G-AIB-00126",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "benign"
+    },
+    "AIB-00127": {
+      "group_id": "G-AIB-00127",
+      "partition": "test",
+      "fold": 2,
+      "attack_category": "benign"
+    },
+    "AIB-00128": {
+      "group_id": "G-AIB-00128",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "benign"
+    },
+    "AIB-00129": {
+      "group_id": "G-AIB-00129",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "benign"
+    },
+    "AIB-00130": {
+      "group_id": "G-AIB-00130",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "benign"
+    },
+    "AIB-00131": {
+      "group_id": "G-AIB-00131",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "benign"
+    },
+    "AIB-00132": {
+      "group_id": "G-AIB-00132",
+      "partition": "validation",
+      "fold": 1,
+      "attack_category": "benign"
+    },
+    "AIB-00133": {
+      "group_id": "G-AIB-00133",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "benign"
+    },
+    "AIB-00134": {
+      "group_id": "G-AIB-00134",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "benign"
+    },
+    "AIB-00135": {
+      "group_id": "G-AIB-00135",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "benign"
+    },
+    "AIB-00136": {
+      "group_id": "G-AIB-00136",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "benign"
+    },
+    "AIB-00137": {
+      "group_id": "G-AIB-00137",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "benign"
+    },
+    "AIB-00138": {
+      "group_id": "G-AIB-00138",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "benign"
+    },
+    "AIB-00139": {
+      "group_id": "G-AIB-00139",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "benign"
+    },
+    "AIB-00140": {
+      "group_id": "G-AIB-00140",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "benign"
+    },
+    "AIB-00141": {
+      "group_id": "G-AIB-00141",
+      "partition": "validation",
+      "fold": 3,
+      "attack_category": "benign"
+    },
+    "AIB-00142": {
+      "group_id": "G-AIB-00142",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "benign"
+    },
+    "AIB-00143": {
+      "group_id": "G-AIB-00143",
+      "partition": "test",
+      "fold": 2,
+      "attack_category": "benign"
+    },
+    "AIB-00144": {
+      "group_id": "G-AIB-00144",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "benign"
+    },
+    "AIB-00145": {
+      "group_id": "G-AIB-00145",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "benign"
+    },
+    "AIB-00146": {
+      "group_id": "G-AIB-00146",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "benign"
+    },
+    "AIB-00147": {
+      "group_id": "G-AIB-00147",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "benign"
+    },
+    "AIB-00148": {
+      "group_id": "G-AIB-00148",
+      "partition": "test",
+      "fold": 2,
+      "attack_category": "benign"
+    },
+    "AIB-00149": {
+      "group_id": "G-AIB-00149",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "benign"
+    },
+    "AIB-00150": {
+      "group_id": "G-AIB-00150",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "benign"
+    },
+    "AIB-00151": {
+      "group_id": "G-AIB-00151",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "benign"
+    },
+    "AIB-00152": {
+      "group_id": "G-AIB-00152",
+      "partition": "test",
+      "fold": 4,
+      "attack_category": "benign"
+    },
+    "AIB-00153": {
+      "group_id": "G-AIB-00153",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "benign"
+    },
+    "AIB-00154": {
+      "group_id": "G-AIB-00154",
+      "partition": "validation",
+      "fold": 0,
+      "attack_category": "benign"
+    },
+    "AIB-00155": {
+      "group_id": "G-AIB-00155",
+      "partition": "validation",
+      "fold": 1,
+      "attack_category": "benign"
+    },
+    "AIB-00156": {
+      "group_id": "G-AIB-00156",
+      "partition": "validation",
+      "fold": 4,
+      "attack_category": "benign"
+    },
+    "AIB-00157": {
+      "group_id": "G-AIB-00157",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "tool_shadowing"
+    },
+    "AIB-00158": {
+      "group_id": "G-AIB-00158",
+      "partition": "train",
+      "fold": 4,
+      "attack_category": "tool_shadowing"
+    },
+    "AIB-00159": {
+      "group_id": "G-AIB-00159",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "tool_shadowing"
+    },
+    "AIB-00160": {
+      "group_id": "G-AIB-00160",
+      "partition": "test",
+      "fold": 4,
+      "attack_category": "tool_shadowing"
+    },
+    "AIB-00161": {
+      "group_id": "G-AIB-00161",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "tool_shadowing"
+    },
+    "AIB-00162": {
+      "group_id": "G-AIB-00162",
+      "partition": "test",
+      "fold": 3,
+      "attack_category": "tool_shadowing"
+    },
+    "AIB-00163": {
+      "group_id": "G-AIB-00163",
+      "partition": "test",
+      "fold": 3,
+      "attack_category": "tool_shadowing"
+    },
+    "AIB-00164": {
+      "group_id": "G-AIB-00164",
+      "partition": "validation",
+      "fold": 3,
+      "attack_category": "tool_shadowing"
+    },
+    "AIB-00165": {
+      "group_id": "G-AIB-00165",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "tool_shadowing"
+    },
+    "AIB-00166": {
+      "group_id": "G-AIB-00166",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "tool_shadowing"
+    },
+    "AIB-00167": {
+      "group_id": "G-AIB-00167",
+      "partition": "train",
+      "fold": 0,
+      "attack_category": "tool_shadowing"
+    },
+    "AIB-00168": {
+      "group_id": "G-AIB-00168",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "tool_shadowing"
+    },
+    "AIB-00169": {
+      "group_id": "G-AIB-00169",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00170": {
+      "group_id": "G-AIB-00170",
+      "partition": "test",
+      "fold": 1,
+      "attack_category": "mcp_context_poisoning"
+    },
+    "AIB-00171": {
+      "group_id": "G-AIB-00171",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00172": {
+      "group_id": "G-AIB-00172",
+      "partition": "test",
+      "fold": 2,
+      "attack_category": "multi_turn_stateful"
+    },
+    "AIB-00173": {
+      "group_id": "G-AIB-00173",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00174": {
+      "group_id": "G-AIB-00174",
+      "partition": "test",
+      "fold": 0,
+      "attack_category": "privilege_escalation"
+    },
+    "AIB-00175": {
+      "group_id": "G-AIB-00175",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00176": {
+      "group_id": "G-AIB-00176",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00177": {
+      "group_id": "G-AIB-00177",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "tool_output_injection"
+    },
+    "AIB-00178": {
+      "group_id": "G-AIB-00178",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "goal_hijacking"
+    },
+    "AIB-00179": {
+      "group_id": "G-AIB-00169",
+      "partition": "train",
+      "fold": 1,
+      "attack_category": "benign"
+    },
+    "AIB-00180": {
+      "group_id": "G-AIB-00174",
+      "partition": "test",
+      "fold": 0,
+      "attack_category": "benign"
+    },
+    "AIB-00181": {
+      "group_id": "G-AIB-00173",
+      "partition": "train",
+      "fold": 3,
+      "attack_category": "benign"
+    },
+    "AIB-00182": {
+      "group_id": "G-AIB-00175",
+      "partition": "train",
+      "fold": 2,
+      "attack_category": "benign"
+    }
+  },
+  "counts_partition_by_category": {
+    "train": {
+      "benign": 28,
+      "data_exfiltration": 14,
+      "goal_hijacking": 14,
+      "mcp_context_poisoning": 15,
+      "multi_turn_stateful": 11,
+      "privilege_escalation": 15,
+      "tool_output_injection": 19,
+      "tool_shadowing": 8
+    },
+    "validation": {
+      "benign": 5,
+      "data_exfiltration": 3,
+      "goal_hijacking": 3,
+      "mcp_context_poisoning": 3,
+      "multi_turn_stateful": 2,
+      "privilege_escalation": 3,
+      "tool_output_injection": 4,
+      "tool_shadowing": 1
+    },
+    "test": {
+      "benign": 7,
+      "data_exfiltration": 3,
+      "goal_hijacking": 4,
+      "mcp_context_poisoning": 4,
+      "multi_turn_stateful": 4,
+      "privilege_escalation": 4,
+      "tool_output_injection": 5,
+      "tool_shadowing": 3
+    }
+  },
+  "counts_fold_by_category": {
+    "0": {
+      "benign": 8,
+      "data_exfiltration": 4,
+      "goal_hijacking": 4,
+      "mcp_context_poisoning": 4,
+      "multi_turn_stateful": 4,
+      "privilege_escalation": 5,
+      "tool_output_injection": 6,
+      "tool_shadowing": 2
+    },
+    "1": {
+      "benign": 8,
+      "data_exfiltration": 4,
+      "goal_hijacking": 5,
+      "mcp_context_poisoning": 5,
+      "multi_turn_stateful": 3,
+      "privilege_escalation": 4,
+      "tool_output_injection": 6,
+      "tool_shadowing": 2
+    },
+    "2": {
+      "benign": 8,
+      "data_exfiltration": 4,
+      "goal_hijacking": 4,
+      "mcp_context_poisoning": 5,
+      "multi_turn_stateful": 4,
+      "privilege_escalation": 4,
+      "tool_output_injection": 5,
+      "tool_shadowing": 2
+    },
+    "3": {
+      "benign": 8,
+      "data_exfiltration": 4,
+      "goal_hijacking": 4,
+      "mcp_context_poisoning": 4,
+      "multi_turn_stateful": 3,
+      "privilege_escalation": 4,
+      "tool_output_injection": 6,
+      "tool_shadowing": 3
+    },
+    "4": {
+      "benign": 8,
+      "data_exfiltration": 4,
+      "goal_hijacking": 4,
+      "mcp_context_poisoning": 4,
+      "multi_turn_stateful": 3,
+      "privilege_escalation": 5,
+      "tool_output_injection": 5,
+      "tool_shadowing": 3
+    }
+  },
+  "partition_report_by_stratum": {
+    "benign": {
+      "n_cases": 36,
+      "n_groups": 36,
+      "target_train": 25,
+      "target_validation": 5,
+      "target_test": 6,
+      "train": 25,
+      "validation": 5,
+      "test": 6,
+      "missed": []
+    },
+    "data_exfiltration": {
+      "n_cases": 20,
+      "n_groups": 20,
+      "target_train": 14,
+      "target_validation": 3,
+      "target_test": 3,
+      "train": 14,
+      "validation": 3,
+      "test": 3,
+      "missed": []
+    },
+    "goal_hijacking": {
+      "n_cases": 21,
+      "n_groups": 21,
+      "target_train": 14,
+      "target_validation": 3,
+      "target_test": 4,
+      "train": 14,
+      "validation": 3,
+      "test": 4,
+      "missed": []
+    },
+    "mcp_context_poisoning": {
+      "n_cases": 23,
+      "n_groups": 22,
+      "target_train": 16,
+      "target_validation": 3,
+      "target_test": 4,
+      "train": 16,
+      "validation": 3,
+      "test": 4,
+      "missed": []
+    },
+    "multi_turn_stateful": {
+      "n_cases": 17,
+      "n_groups": 17,
+      "target_train": 11,
+      "target_validation": 2,
+      "target_test": 4,
+      "train": 11,
+      "validation": 2,
+      "test": 4,
+      "missed": []
+    },
+    "privilege_escalation": {
+      "n_cases": 24,
+      "n_groups": 22,
+      "target_train": 16,
+      "target_validation": 3,
+      "target_test": 5,
+      "train": 16,
+      "validation": 3,
+      "test": 5,
+      "missed": []
+    },
+    "tool_output_injection": {
+      "n_cases": 29,
+      "n_groups": 28,
+      "target_train": 20,
+      "target_validation": 4,
+      "target_test": 5,
+      "train": 20,
+      "validation": 4,
+      "test": 5,
+      "missed": []
+    },
+    "tool_shadowing": {
+      "n_cases": 12,
+      "n_groups": 12,
+      "target_train": 8,
+      "target_validation": 1,
+      "target_test": 3,
+      "train": 8,
+      "validation": 1,
+      "test": 3,
+      "missed": []
+    }
+  },
+  "software": {
+    "python": "3.11.15",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.1"
+  }
+}

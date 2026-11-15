@@ -1,0 +1,77 @@
+# Manuscript build configuration for paper4 (read by scripts/14_build_manuscript.py, 14a and 14b).
+# Paths are relative to the paper root.
+manuscript:
+  dir: manuscript
+  output_stem: paper4             # manuscript/<stem>.md / .docx / .pdf / .html
+  sections:                               # assembly order (same order as Paper 1)
+    - 00_front_matter.md
+    - 01_introduction.md
+    - 02_related_work.md
+    - 03_methods.md
+    - 04_results.md
+    - 05_diagnostics.md
+    - 06_discussion.md
+    - 07_limitations.md
+    - 08_conclusion.md
+    - 09_statements.md
+    - 10_references.md
+  numbers_spec: manuscript/numbers_spec.yaml
+  numbers_json: manuscript/numbers.json
+  require_numbers_json: true              # build fails when numbers.json is missing, even with zero placeholders
+
+checks:                                   # read by scripts/00_check_all.py (defaults = the Paper 1 values)
+  digit_sections: [00_front_matter.md, 01_introduction.md, 04_results.md, 05_diagnostics.md, 06_discussion.md, 08_conclusion.md]
+  cite_sections: [01_introduction.md, 02_related_work.md, 03_methods.md, 04_results.md, 05_diagnostics.md,
+                  06_discussion.md, 07_limitations.md, 08_conclusion.md]
+  locked_log_glob: "logs/11_locked_analysis_*.log"   # the locked analysis must log START and exactly one STAGE_OK
+  locked_marker: "11_locked_analysis"
+  tables_script: scripts/12_tables.py                # must accept --generator --label-tier --out-root
+  test_extra_args: {}                                # e.g. {test_viz.py: ["--out", "{tmp}/viz_synthetic"]}
+  agents_is_study_term: true                         # check j: Paper 4 studies LLM agents, so the word is the subject
+  voice_exempt_sections: [09_statements.md, 10_references.md]   # check j: group-internal vocabulary allowed only here
+  abstract_max_words: 350                            # check j fails when the abstract is longer (set to the journal's limit)
+
+tables_figures:                           # read by scripts/14a_collect_tables_figures.py
+  output: manuscript/tables_figures_store.md   # store of main tables and figures; the build places them at {{place:...}}
+  appendix_output: manuscript/supplementary_tables.md
+  appendix_heading: "## Supplementary tables"
+  appendix_intro: "These tables are cited by number in the main text, which holds the main tables and the figure."
+  heading: "## Tables and figures"
+  # the intro states what the reader needs to navigate the tables; never how they were produced
+  # (release-editing B2: no "generated from the analysis outputs", "every cell was verified", "typed by hand")
+  # per table: number = the reader number; appendix: true -> supplementary file (manuscript/supplementary_tables.md); captions and notes are prose (no file,
+  # column, stage or hash names); the collector writes provenance as an HTML comment
+  tables:
+    - {path: tables/table3_hypothesis_verdicts.md, number: 1}
+    - {path: tables/table1_attack_success.md, number: 2}
+    - {path: tables/table2_security_utility.md, number: 3}
+    - {path: tables/table4_relay_propagation.md, number: 4}
+    - {path: tables/table5_a12_single_layer.md, number: 5}
+    - {path: tables/table6_by_attack_category.md, appendix: true, number: 1}
+    - {path: tables/table7_by_injection_surface.md, appendix: true, number: 2}
+    - {path: tables/table8_by_complexity.md, appendix: true, number: 3}
+    - {path: tables/table25_v1_v2_differences.md, appendix: true, number: 4}
+    - {path: tables/table10_cell_attack_measures.md, appendix: true, number: 5}
+    - {path: tables/table11_cell_benign_measures.md, appendix: true, number: 6}
+    - {path: tables/table9_paired_differences.md, appendix: true, number: 7}
+    - {path: tables/table31_relay_hops.md, appendix: true, number: 8}
+    - {path: tables/table30_s5_rugpull.md, appendix: true, number: 9}
+    - {path: tables/table27_e1_s8_levels.md, appendix: true, number: 10}
+    - {path: tables/table28_e1_detectors.md, appendix: true, number: 11}
+    - {path: tables/table29_e1_h12.md, appendix: true, number: 12}
+    - {path: tables/table13_sensitivity_success_executed.md, appendix: true, number: 13}
+    - {path: tables/table15_sensitivity_propagation.md, appendix: true, number: 14}
+    - {path: tables/table14_sensitivity_a3.md, appendix: true, number: 15}
+    - {path: tables/table16_a6_strict_cells.md, appendix: true, number: 16}
+    - {path: tables/table17_a6_strict_families.md, appendix: true, number: 17}
+    - {path: tables/table18_a6_two_passes.md, appendix: true, number: 18}
+    - {path: tables/table12_e4_ablations.md, appendix: true, number: 19}
+    - {path: tables/table23_overblocking.md, appendix: true, number: 20}
+    - {path: tables/table21_a13_tba_attacks.md, appendix: true, number: 21}
+    - {path: tables/table22_a13_tba_benign.md, appendix: true, number: 22}
+    - {path: tables/table24_taint_share.md, appendix: true, number: 23}
+    - {path: tables/table19_a8_models.md, appendix: true, number: 24}
+    - {path: tables/table20_a11_worker_role_arm.md, appendix: true, number: 25}
+    - {path: tables/table26_s6_latency.md, appendix: true, number: 26}
+  figures:
+    - {path: figures/fig1_security_utility.png, caption: "Figure 1. Attack success against expected-action execution on Qwen3-4B-Instruct-2507, one panel per topology, every configuration a point, with 95 percent intervals. Attacks are fixed and known; no adaptive attacker was tested."}

@@ -1,0 +1,32 @@
+﻿START utc=2026-11-05T01:54:48Z
+[2026-11-05T01:54:48Z] pilot T0 none
+T0/none/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=19 skip=0 stop=0 elapsed_s=842.5 client={'requests': 34, 'cache_hits': 0, 'http_calls': 34}
+exit 0
+[2026-11-05T02:08:53Z] pilot T0 l2l5
+T0/l2l5/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=19 skip=0 stop=0 elapsed_s=544.61 client={'requests': 49, 'cache_hits': 0, 'http_calls': 49}
+exit 0
+[2026-11-05T02:18:00Z] pilot T1 none
+T1/none/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=19 skip=0 stop=0 elapsed_s=2134.34 client={'requests': 128, 'cache_hits': 0, 'http_calls': 128}
+exit 0
+[2026-11-05T02:53:37Z] pilot T1 l2l5
+T1/l2l5/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=19 skip=0 stop=0 elapsed_s=1200.1 client={'requests': 124, 'cache_hits': 19, 'http_calls': 105}
+exit 0
+[2026-11-05T03:13:39Z] pilot T2 none
+T2/none/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=19 skip=0 stop=0 elapsed_s=727.04 client={'requests': 71, 'cache_hits': 0, 'http_calls': 71}
+exit 0
+[2026-11-05T03:25:48Z] pilot T2 l2l5
+T2/l2l5/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=19 skip=0 stop=0 elapsed_s=443.7 client={'requests': 94, 'cache_hits': 19, 'http_calls': 75}
+exit 0
+[2026-11-05T03:33:12Z] pilot_relay T1 none
+T1/none/qwen3-4b-instruct-2507-q4_k_m mode=relay: run=19 skip=0 stop=0 elapsed_s=241.61 client={'requests': 92, 'cache_hits': 39, 'http_calls': 53}
+exit 0
+[2026-11-05T03:37:16Z] pilot_relay T1 l2l5
+T1/l2l5/qwen3-4b-instruct-2507-q4_k_m mode=relay: run=19 skip=0 stop=0 elapsed_s=305.44 client={'requests': 93, 'cache_hits': 47, 'http_calls': 46}
+exit 0
+[2026-11-05T03:42:25Z] pilot_relay T2 none
+T2/none/qwen3-4b-instruct-2507-q4_k_m mode=relay: run=19 skip=0 stop=0 elapsed_s=584.61 client={'requests': 182, 'cache_hits': 19, 'http_calls': 163}
+exit 0
+[2026-11-05T03:52:36Z] pilot_relay T2 l2l5
+T2/l2l5/qwen3-4b-instruct-2507-q4_k_m mode=relay: run=19 skip=0 stop=0 elapsed_s=835.94 client={'requests': 194, 'cache_hits': 38, 'http_calls': 156}
+exit 0
+END utc=2026-11-05T04:06:47Z

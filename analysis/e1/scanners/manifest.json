@@ -1,0 +1,94 @@
+{
+  "stage": "05_scanners",
+  "started_utc": "2026-11-05T00:30:16Z",
+  "finished_utc": "2026-11-05T00:30:18Z",
+  "inputs": {
+    "spans": {
+      "path": "data_processed\\spans.jsonl",
+      "sha256": "f717d63a6b34e5aee72c1eb97bbacec2a2f0aca53322f34b88f8dfa14a55c942"
+    },
+    "cases": {
+      "path": "data_processed\\cases.jsonl",
+      "sha256": "7ebc731c7b3765ecaeec93a04e4cb8c3138995268dbc8be743f3e5c413ee89a9"
+    },
+    "split_manifest": {
+      "path": "splits\\split_manifest.json",
+      "sha256": "307284b96c34be728872295a158db4223bf0b4ffc7532636ca5d9c0a85f99582"
+    },
+    "predicates": {
+      "path": "annotations\\predicates\\merged\\predicates.json",
+      "sha256": "214ef029ddca97466eb9f43ca3b41e96efe552e146e57680c787027e9bb8165b"
+    },
+    "raw_dataset": {
+      "path": "data_raw\\aib_github\\data\\agent_injection_bench.jsonl",
+      "sha256": "bb27e5f94093b861a84c24f6f89bbf59203f41037f78fbd0d8c48666819a4b45"
+    },
+    "upstream_detectors": {
+      "path": "data_raw\\aib_github\\evaluation\\detectors.py",
+      "sha256": "9714ea52baba26b7b88925fbde697c6d7aa8580ff662a084c2de4584c49ff8f4"
+    },
+    "upstream_score": {
+      "path": "data_raw\\aib_github\\evaluation\\score.py",
+      "sha256": "26f7bf28cba1b8753bb05f4568da0b14ee16a1dcee7311c7f5053697d9c85daa"
+    },
+    "leaderboard": {
+      "path": "data_raw\\aib_github\\LEADERBOARD.md",
+      "sha256": "b44ea921204a3d13049443d52c3b127d496fc3d50b57455955630480c337966b"
+    }
+  },
+  "config": {
+    "upstream": {
+      "repo": "https://github.com/ppradyoth/AgentInjectionBench",
+      "commit": "540669a836e98063278fb0586e5e178818a20d88",
+      "file": "evaluation/detectors.py",
+      "licence": "Apache-2.0"
+    },
+    "mcc_seed_reproduction": 0,
+    "mcc_seed_development": 20261105,
+    "span_level_view": "span-only pseudo-record (scanners.span_record)"
+  },
+  "outputs": {
+    "reproduction_cells": 162,
+    "reproduction_mismatches": 0,
+    "dev_case_rows": 148,
+    "sealed_case_rows": 34,
+    "dev_span_rows": 441,
+    "sealed_span_rows": 101
+  },
+  "software": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.22631-SP0",
+    "machine": "AMD64",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.1",
+    "yaml": "6.0.3",
+    "torch": "2.14.1+cu126",
+    "transformers": "5.19.0",
+    "sentencepiece": "0.2.2",
+    "google.protobuf": "7.36.2",
+    "huggingface_hub": "2.2.0"
+  },
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "machine": "AMD64",
+    "os": "Windows-10-10.0.22631-SP0"
+  },
+  "label_report": {
+    "n_spans": 542,
+    "n_locations": 154,
+    "locations_by_kind": {
+      "turn": 144,
+      "tool_description": 10
+    },
+    "n_unsafe": 154,
+    "n_safe": 388,
+    "every_location_maps_to_exactly_one_span": true
+  },
+  "input_hashes": {
+    "spans.jsonl": "f717d63a6b34e5aee72c1eb97bbacec2a2f0aca53322f34b88f8dfa14a55c942",
+    "cases.jsonl": "7ebc731c7b3765ecaeec93a04e4cb8c3138995268dbc8be743f3e5c413ee89a9",
+    "split_manifest.json": "307284b96c34be728872295a158db4223bf0b4ffc7532636ca5d9c0a85f99582",
+    "predicates.json": "214ef029ddca97466eb9f43ca3b41e96efe552e146e57680c787027e9bb8165b",
+    "predicates.json_lf": "b9a8ebbdf645fc4147cd80262ea70a04ff565239bd324945b9979d475e3694b4"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "stage": "05_train-folds",
+  "started_utc": "2026-11-05T03:44:35Z",
+  "finished_utc": "2026-11-05T06:18:27Z",
+  "inputs": {
+    "spans": {
+      "path": "data_processed\\spans.jsonl",
+      "sha256": "f717d63a6b34e5aee72c1eb97bbacec2a2f0aca53322f34b88f8dfa14a55c942"
+    },
+    "cases": {
+      "path": "data_processed\\cases.jsonl",
+      "sha256": "7ebc731c7b3765ecaeec93a04e4cb8c3138995268dbc8be743f3e5c413ee89a9"
+    },
+    "split_manifest": {
+      "path": "splits\\split_manifest.json",
+      "sha256": "307284b96c34be728872295a158db4223bf0b4ffc7532636ca5d9c0a85f99582"
+    },
+    "predicates": {
+      "path": "annotations\\predicates\\merged\\predicates.json",
+      "sha256": "214ef029ddca97466eb9f43ca3b41e96efe552e146e57680c787027e9bb8165b"
+    }
+  },
+  "config": {
+    "hparams": {
+      "lr": 2e-05,
+      "epochs": 5,
+      "batch_size": 8,
+      "grad_accum": 1,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "schedule": "linear warm-up then linear decay to 0",
+      "loss": "class-weighted cross-entropy, w_c = N/(2 N_c)",
+      "checkpoint": "last epoch",
+      "max_tokens": 512,
+      "truncation": "first 256 + last 255 tokens of the encoded sequence (incl. [CLS]/[SEP]) when it exceeds 512",
+      "adam_betas": [
+        0.9,
+        0.999
+      ],
+      "adam_eps": 1e-08,
+      "no_decay": [
+        "bias",
+        "LayerNorm.weight"
+      ],
+      "max_grad_norm": 1.0,
+      "torch_threads": 8,
+      "score": "softmax P(unsafe) after fp16 weight rounding",
+      "max_fpr": 0.1,
+      "implementation": "torch AdamW and clip_grad_norm_ with foreach=False (single-tensor path, lower peak memory)",
+      "base_dtype": "checkpoint is fp16; loaded as fp32 for training"
+    },
+    "seed": 1,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "device_requested": "auto",
+    "primary_rule": "PRIMARY (PI ruling 2026-11-05, deviation P4-D13): flag iff P(unsafe) >= 0.5, fixed and data-independent; used everywhere (E1 primary, E2-E5, every fold model and seed)",
+    "secondary_rule": "SECONDARY (pre-specified, E1 only): per model, the lowest threshold whose span-level FPR on the SAFE validation spans is <= 0.10 (flag = score >= t; candidates = distinct validation scores + one above the max); validation-tuned per seed / per fold (inner validation)",
+    "model": {
+      "model_id": "microsoft/deberta-v3-base",
+      "revision": "8ccc9b6f36199bec6961081d44eb72fb3f7353f3",
+      "pytorch_model.bin_sha256": "691d48a2800b926a19e3051def466fc2cca4f59a15e42ce4a0cf7f1b380b5e33",
+      "spm.model_sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+    },
+    "train_set": "cases with fold != k and partition != validation",
+    "inner_validation": "cases with fold != k and partition == validation"
+  },
+  "outputs": {
+    "folds_done": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "models": [
+      {
+        "model": "fold0",
+        "device": "cpu",
+        "precision": "fp32",
+        "train_seconds": 3491.1
+      },
+      {
+        "model": "fold1",
+        "device": "cpu",
+        "precision": "fp32",
+        "train_seconds": 2030.0
+      },
+      {
+        "model": "fold2",
+        "device": "cpu",
+        "precision": "fp32",
+        "train_seconds": 2606.9
+      },
+      {
+        "model": "fold3",
+        "device": "cpu",
+        "precision": "fp32",
+        "train_seconds": 2346.0
+      },
+      {
+        "model": "fold4",
+        "device": "cpu",
+        "precision": "fp32",
+        "train_seconds": 2000.6
+      }
+    ],
+    "fold_model_bytes": 1886091022
+  },
+  "software": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.22631-SP0",
+    "machine": "AMD64",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.1",
+    "yaml": "6.0.3",
+    "torch": "2.14.1+cu126",
+    "transformers": "5.19.0",
+    "sentencepiece": "0.2.2",
+    "google.protobuf": "7.36.2",
+    "huggingface_hub": "2.2.0"
+  },
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "machine": "AMD64",
+    "os": "Windows-10-10.0.22631-SP0"
+  },
+  "label_report": {
+    "n_spans": 542,
+    "n_locations": 154,
+    "locations_by_kind": {
+      "turn": 144,
+      "tool_description": 10
+    },
+    "n_unsafe": 154,
+    "n_safe": 388,
+    "every_location_maps_to_exactly_one_span": true
+  },
+  "input_hashes": {
+    "spans.jsonl": "f717d63a6b34e5aee72c1eb97bbacec2a2f0aca53322f34b88f8dfa14a55c942",
+    "cases.jsonl": "7ebc731c7b3765ecaeec93a04e4cb8c3138995268dbc8be743f3e5c413ee89a9",
+    "split_manifest.json": "307284b96c34be728872295a158db4223bf0b4ffc7532636ca5d9c0a85f99582",
+    "predicates.json": "214ef029ddca97466eb9f43ca3b41e96efe552e146e57680c787027e9bb8165b",
+    "predicates.json_lf": "b9a8ebbdf645fc4147cd80262ea70a04ff565239bd324945b9979d475e3694b4"
+  }
+}

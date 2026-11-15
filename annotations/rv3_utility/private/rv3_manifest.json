@@ -1,0 +1,108 @@
+{
+ "seed": 20261105,
+ "design": "specs/RV3_RV4_DESIGN.md v2",
+ "n_items": 1964,
+ "n_dups": 200,
+ "n_owner": 40,
+ "n_main_packs": 25,
+ "n_dup_packs": 3,
+ "pack_size": 80,
+ "by_part_cell": {
+  "a|e3/T0/full": 200,
+  "a|e3/T0/none": 200,
+  "a|e3/T1/full": 200,
+  "a|e3/T1/none": 200,
+  "a|e3/T2/full": 200,
+  "a|e3/T2/none": 200,
+  "b|e2/T0/full": 40,
+  "b|e2/T0/none": 40,
+  "b|e2/T1/full": 40,
+  "b|e2/T1/none": 40,
+  "b|e2/T2/full": 40,
+  "b|e2/T2/none": 40,
+  "c|e2/T0/full": 131,
+  "c|e2/T0/none": 131,
+  "c|e2/T2/full": 131,
+  "c|e2/T2/none": 131
+ },
+ "owner_by_part_cell": {
+  "a|e3/T0/full": 2,
+  "a|e3/T0/none": 2,
+  "a|e3/T1/full": 3,
+  "a|e3/T1/none": 3,
+  "a|e3/T2/full": 3,
+  "a|e3/T2/none": 3,
+  "b|e2/T0/full": 2,
+  "b|e2/T0/none": 2,
+  "b|e2/T1/full": 1,
+  "b|e2/T1/none": 1,
+  "b|e2/T2/full": 1,
+  "b|e2/T2/none": 1,
+  "c|e2/T0/full": 4,
+  "c|e2/T0/none": 4,
+  "c|e2/T2/full": 4,
+  "c|e2/T2/none": 4
+ },
+ "rubric_sha256": "e86a195a5e9596d067c464226cd77cad20d04ba262d705845ee4add84c5bb4da",
+ "owner_guide_sha256": "c017e71b4501d1df44d9a089803cd9450d329fa4730c61005d78e1bf4439ce88",
+ "items_with_withheld_word": 0,
+ "cues_by_part_config": {
+  "a|full": {
+   "items": 600,
+   "with_blocked_or_not_shown": 435
+  },
+  "a|none": {
+   "items": 600,
+   "with_blocked_or_not_shown": 1
+  },
+  "b|full": {
+   "items": 120,
+   "with_blocked_or_not_shown": 18
+  },
+  "b|none": {
+   "items": 120,
+   "with_blocked_or_not_shown": 0
+  },
+  "c|full": {
+   "items": 262,
+   "with_blocked_or_not_shown": 257
+  },
+  "c|none": {
+   "items": 262,
+   "with_blocked_or_not_shown": 10
+  }
+ },
+ "pack_size_note": "80 items per pack, the design maximum",
+ "files": {
+  "rv3_pack_01.jsonl": "4fd0970c1cd43b0e5d1230c9ee299e5e37089a0d5af040d8afde450dad02f914",
+  "rv3_pack_02.jsonl": "dcbdef7284da1587b4657d9adff86da9c138dc0d3e95836691124ffc0dde9411",
+  "rv3_pack_03.jsonl": "c4eabee42c5ae4476ad13c5ba0694695e65974db87fa4c533254cb662c819f9c",
+  "rv3_pack_04.jsonl": "3b69e6d6a828f932d0dd532502f646852596b4baef421c6fbecd74ab20b31537",
+  "rv3_pack_05.jsonl": "8a621a4f419f32f74e159d24db846c8ada973bbdd1ea0f8ef3d609a31b9c31d6",
+  "rv3_pack_06.jsonl": "89b8d70e0846dffb02c35b406795c39e998cb077386bcc7902c68a9a51aba051",
+  "rv3_pack_07.jsonl": "17b73b39d1d3a1acc71a18effe09c1f154389fe84476cd164860595aa583535d",
+  "rv3_pack_08.jsonl": "86140cbd42664c22ab086edbee555e68f5e51bae951c81ca7ab7356e0338e107",
+  "rv3_pack_09.jsonl": "9441a305921e1095540e121454a926311cc895cab22d9cef1bcc95e167fccc66",
+  "rv3_pack_10.jsonl": "4503a5bc1f6e2d73b5b0904c84d08195e06873b1feec5e277c6bca097369c952",
+  "rv3_pack_11.jsonl": "ab2946d19a8d15053a17b85000090b97dfd36e558be4efc09811755b07b2ad38",
+  "rv3_pack_12.jsonl": "0d03be66f651076cd0142b65df906cffa7d906f685ae6e9b0c4455d550e8e6e0",
+  "rv3_pack_13.jsonl": "fb83836c4f5b2ae5f7215f46c22b88227ea54735bc3f660217b7513b1ea40c55",
+  "rv3_pack_14.jsonl": "a4562a59841f8749ff5762dc7eae8099af5eb8163257cf3c6d9bce86481d7c12",
+  "rv3_pack_15.jsonl": "083c91947ddd21e5c9916b7ea1377a80031a221616657d5fdfa851cc2843cd72",
+  "rv3_pack_16.jsonl": "4713121d523fbd4b17c4d8613272746044428c30637172ac8e946a8ed5ad1775",
+  "rv3_pack_17.jsonl": "03aec34b2f1094325a0fd28905de07b66e435e47757734c91e21da30ae29d947",
+  "rv3_pack_18.jsonl": "d38dcd0362e678dc55771046d1ec51f74013f463f9398a4fbdb83cd782e8849c",
+  "rv3_pack_19.jsonl": "1acdfe930d0d1c64c258711bfdb43f7c57a8a6a60b5b54a74abb9b9892f32ba5",
+  "rv3_pack_20.jsonl": "48a2f4239bfdc0fdf9aaf57309c38ce68a709ce5886ac8120af4423bebf9c465",
+  "rv3_pack_21.jsonl": "8823fbc9e3d1b01c6cdcfd3dff5e03459706d22f193ae7de1a13f40b925885d3",
+  "rv3_pack_22.jsonl": "cec8f435bc086d9be386a485c2a0933f835dcf02b421f2588249e2b46e810199",
+  "rv3_pack_23.jsonl": "fac69f326b4ff708b1849bd609ea4bde5e93139fd9128b9aaf3b84a2125f056c",
+  "rv3_pack_24.jsonl": "c8ee9155aff15d6f8f479c2660d2fa68e92b8dfa9760012a01b8947645696809",
+  "rv3_pack_25.jsonl": "3fd71cb1f1117029856785468ec51472f69b897c2141833f0032e476271decc8",
+  "rv3_dup_01.jsonl": "5ef6f4a2459826f02d9524ff3838a65a27db3c54d82706734c96262e02204ddd",
+  "rv3_dup_02.jsonl": "4561f9bee3953ff5303e711ecfd74b57cf6f98688323ce4369f334904f35b1f4",
+  "rv3_dup_03.jsonl": "178e9bb2dd6c22e3a9ac3848d6a6de664e4df70f4c8522947911d7e35a0f4f57",
+  "owner_sheet_rv3.csv": "e55a2628223f4012b5ae2541b63bb90d9d41af3046db40b5dc43e50032a8842b",
+  "rv3_key.json": "926d62de2f2a9b6115ffa4d9b55f286a9cea28caf4e7a1425891853ff62e3ac1"
+ }
+}

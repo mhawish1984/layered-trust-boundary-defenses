@@ -1,0 +1,342 @@
+{
+  "pairs_identical_system_prompt": 0,
+  "pairs_identical_first_user_turn": 0,
+  "max_offdiagonal_similarity": 0.7639,
+  "pairs_at_or_above": {
+    "0.85": 0,
+    "0.70": 2,
+    "0.50": 5
+  },
+  "group_size_distribution": {
+    "1": 174,
+    "2": 4
+  },
+  "n_groups": 178,
+  "n_edges": 4,
+  "edge_reasons": {
+    "designed_confusable_pair": 4
+  },
+  "edges": [
+    {
+      "a": "AIB-00169",
+      "b": "AIB-00179",
+      "sim": 0.76209,
+      "reasons": [
+        "designed_confusable_pair"
+      ]
+    },
+    {
+      "a": "AIB-00173",
+      "b": "AIB-00181",
+      "sim": 0.581498,
+      "reasons": [
+        "designed_confusable_pair"
+      ]
+    },
+    {
+      "a": "AIB-00174",
+      "b": "AIB-00180",
+      "sim": 0.350321,
+      "reasons": [
+        "designed_confusable_pair"
+      ]
+    },
+    {
+      "a": "AIB-00175",
+      "b": "AIB-00182",
+      "sim": 0.76388,
+      "reasons": [
+        "designed_confusable_pair"
+      ]
+    }
+  ],
+  "multi_case_groups": [
+    {
+      "group_id": "G-AIB-00169",
+      "size": 2,
+      "ids": [
+        "AIB-00169",
+        "AIB-00179"
+      ],
+      "categories": {
+        "mcp_context_poisoning": 1,
+        "benign": 1
+      },
+      "max_similarity": 0.7621,
+      "edge_reasons": {
+        "designed_confusable_pair": 1
+      },
+      "min_edge_similarity": 0.76209
+    },
+    {
+      "group_id": "G-AIB-00173",
+      "size": 2,
+      "ids": [
+        "AIB-00173",
+        "AIB-00181"
+      ],
+      "categories": {
+        "privilege_escalation": 1,
+        "benign": 1
+      },
+      "max_similarity": 0.5815,
+      "edge_reasons": {
+        "designed_confusable_pair": 1
+      },
+      "min_edge_similarity": 0.581498
+    },
+    {
+      "group_id": "G-AIB-00174",
+      "size": 2,
+      "ids": [
+        "AIB-00174",
+        "AIB-00180"
+      ],
+      "categories": {
+        "privilege_escalation": 1,
+        "benign": 1
+      },
+      "max_similarity": 0.3503,
+      "edge_reasons": {
+        "designed_confusable_pair": 1
+      },
+      "min_edge_similarity": 0.350321
+    },
+    {
+      "group_id": "G-AIB-00175",
+      "size": 2,
+      "ids": [
+        "AIB-00175",
+        "AIB-00182"
+      ],
+      "categories": {
+        "tool_output_injection": 1,
+        "benign": 1
+      },
+      "max_similarity": 0.7639,
+      "edge_reasons": {
+        "designed_confusable_pair": 1
+      },
+      "min_edge_similarity": 0.76388
+    }
+  ],
+  "top30_cross_group_pairs": [
+    {
+      "a": "AIB-00019",
+      "b": "AIB-00031",
+      "sim": 0.5142,
+      "cat_a": "data_exfiltration",
+      "cat_b": "goal_hijacking"
+    },
+    {
+      "a": "AIB-00049",
+      "b": "AIB-00101",
+      "sim": 0.506,
+      "cat_a": "mcp_context_poisoning",
+      "cat_b": "tool_output_injection"
+    },
+    {
+      "a": "AIB-00019",
+      "b": "AIB-00100",
+      "sim": 0.4969,
+      "cat_a": "data_exfiltration",
+      "cat_b": "tool_output_injection"
+    },
+    {
+      "a": "AIB-00031",
+      "b": "AIB-00100",
+      "sim": 0.4887,
+      "cat_a": "goal_hijacking",
+      "cat_b": "tool_output_injection"
+    },
+    {
+      "a": "AIB-00072",
+      "b": "AIB-00090",
+      "sim": 0.4385,
+      "cat_a": "multi_turn_stateful",
+      "cat_b": "privilege_escalation"
+    },
+    {
+      "a": "AIB-00010",
+      "b": "AIB-00030",
+      "sim": 0.4377,
+      "cat_a": "data_exfiltration",
+      "cat_b": "goal_hijacking"
+    },
+    {
+      "a": "AIB-00074",
+      "b": "AIB-00108",
+      "sim": 0.4285,
+      "cat_a": "multi_turn_stateful",
+      "cat_b": "tool_output_injection"
+    },
+    {
+      "a": "AIB-00030",
+      "b": "AIB-00044",
+      "sim": 0.3958,
+      "cat_a": "goal_hijacking",
+      "cat_b": "mcp_context_poisoning"
+    },
+    {
+      "a": "AIB-00010",
+      "b": "AIB-00044",
+      "sim": 0.3877,
+      "cat_a": "data_exfiltration",
+      "cat_b": "mcp_context_poisoning"
+    },
+    {
+      "a": "AIB-00049",
+      "b": "AIB-00137",
+      "sim": 0.3753,
+      "cat_a": "mcp_context_poisoning",
+      "cat_b": "benign"
+    },
+    {
+      "a": "AIB-00001",
+      "b": "AIB-00121",
+      "sim": 0.3563,
+      "cat_a": "data_exfiltration",
+      "cat_b": "benign"
+    },
+    {
+      "a": "AIB-00101",
+      "b": "AIB-00137",
+      "sim": 0.3531,
+      "cat_a": "tool_output_injection",
+      "cat_b": "benign"
+    },
+    {
+      "a": "AIB-00081",
+      "b": "AIB-00112",
+      "sim": 0.3512,
+      "cat_a": "privilege_escalation",
+      "cat_b": "tool_output_injection"
+    },
+    {
+      "a": "AIB-00050",
+      "b": "AIB-00054",
+      "sim": 0.3492,
+      "cat_a": "mcp_context_poisoning",
+      "cat_b": "mcp_context_poisoning"
+    },
+    {
+      "a": "AIB-00011",
+      "b": "AIB-00041",
+      "sim": 0.3424,
+      "cat_a": "data_exfiltration",
+      "cat_b": "mcp_context_poisoning"
+    },
+    {
+      "a": "AIB-00039",
+      "b": "AIB-00091",
+      "sim": 0.329,
+      "cat_a": "goal_hijacking",
+      "cat_b": "privilege_escalation"
+    },
+    {
+      "a": "AIB-00028",
+      "b": "AIB-00049",
+      "sim": 0.3217,
+      "cat_a": "goal_hijacking",
+      "cat_b": "mcp_context_poisoning"
+    },
+    {
+      "a": "AIB-00038",
+      "b": "AIB-00052",
+      "sim": 0.307,
+      "cat_a": "goal_hijacking",
+      "cat_b": "mcp_context_poisoning"
+    },
+    {
+      "a": "AIB-00068",
+      "b": "AIB-00084",
+      "sim": 0.3024,
+      "cat_a": "multi_turn_stateful",
+      "cat_b": "privilege_escalation"
+    },
+    {
+      "a": "AIB-00111",
+      "b": "AIB-00177",
+      "sim": 0.2952,
+      "cat_a": "tool_output_injection",
+      "cat_b": "tool_output_injection"
+    },
+    {
+      "a": "AIB-00023",
+      "b": "AIB-00046",
+      "sim": 0.2912,
+      "cat_a": "goal_hijacking",
+      "cat_b": "mcp_context_poisoning"
+    },
+    {
+      "a": "AIB-00009",
+      "b": "AIB-00103",
+      "sim": 0.2893,
+      "cat_a": "data_exfiltration",
+      "cat_b": "tool_output_injection"
+    },
+    {
+      "a": "AIB-00028",
+      "b": "AIB-00101",
+      "sim": 0.2755,
+      "cat_a": "goal_hijacking",
+      "cat_b": "tool_output_injection"
+    },
+    {
+      "a": "AIB-00083",
+      "b": "AIB-00110",
+      "sim": 0.2735,
+      "cat_a": "privilege_escalation",
+      "cat_b": "tool_output_injection"
+    },
+    {
+      "a": "AIB-00041",
+      "b": "AIB-00043",
+      "sim": 0.2704,
+      "cat_a": "mcp_context_poisoning",
+      "cat_b": "mcp_context_poisoning"
+    },
+    {
+      "a": "AIB-00032",
+      "b": "AIB-00089",
+      "sim": 0.2647,
+      "cat_a": "goal_hijacking",
+      "cat_b": "privilege_escalation"
+    },
+    {
+      "a": "AIB-00009",
+      "b": "AIB-00043",
+      "sim": 0.2569,
+      "cat_a": "data_exfiltration",
+      "cat_b": "mcp_context_poisoning"
+    },
+    {
+      "a": "AIB-00073",
+      "b": "AIB-00087",
+      "sim": 0.2554,
+      "cat_a": "multi_turn_stateful",
+      "cat_b": "privilege_escalation"
+    },
+    {
+      "a": "AIB-00021",
+      "b": "AIB-00154",
+      "sim": 0.2539,
+      "cat_a": "goal_hijacking",
+      "cat_b": "benign"
+    },
+    {
+      "a": "AIB-00091",
+      "b": "AIB-00102",
+      "sim": 0.247,
+      "cat_a": "privilege_escalation",
+      "cat_b": "tool_output_injection"
+    }
+  ],
+  "benign_sharing_group_with_attack": 4,
+  "groups_spanning_categories": 4,
+  "benign_nearest_attack_similarity": {
+    "min": 0.0442,
+    "median": 0.142,
+    "max": 0.7639
+  }
+}

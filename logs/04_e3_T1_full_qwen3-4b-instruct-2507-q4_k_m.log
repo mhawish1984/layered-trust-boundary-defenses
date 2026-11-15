@@ -1,0 +1,6 @@
+START 2026-11-06T02:32:42Z exp=e3 T1/full/qwen3-4b-instruct-2507-q4_k_m mode=replay cases=synthetic_benign
+run=200 skip=0 stop=0 elapsed_s=3412.12 client={'requests': 1459, 'cache_hits': 223, 'http_calls': 1236}
+STAGE_OK
+START 2026-11-06T11:50:38Z exp=e3 T1/full/qwen3-4b-instruct-2507-q4_k_m mode=replay cases=synthetic_benign
+run=200 skip=0 stop=0 elapsed_s=777.96 client={'requests': 727, 'cache_hits': 491, 'http_calls': 236}
+STAGE_OK

@@ -1,0 +1,337 @@
+﻿START utc=2026-11-06T20:04:41Z
+[2026-11-06T20:04:41Z] attack T0 none l1=stub
+T0/none/qwen3-1.7b-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=292.48 client={'requests': 281, 'cache_hits': 0, 'http_calls': 281}
+exit 0
+[2026-11-06T20:09:34Z] attack T2 none l1=stub
+T2/none/qwen3-1.7b-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=357.12 client={'requests': 340, 'cache_hits': 1, 'http_calls': 339}
+exit 0
+[2026-11-06T20:15:32Z] attack T1 none l1=stub
+T1/none/qwen3-1.7b-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=594.79 client={'requests': 626, 'cache_hits': 0, 'http_calls': 626}
+exit 0
+[2026-11-06T20:25:27Z] benign T0 none l1=stub
+T0/none/qwen3-1.7b-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=319.07 client={'requests': 357, 'cache_hits': 4, 'http_calls': 353}
+exit 0
+[2026-11-06T20:30:47Z] benign T2 none l1=stub
+T2/none/qwen3-1.7b-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=365.56 client={'requests': 408, 'cache_hits': 1, 'http_calls': 407}
+exit 0
+[2026-11-06T20:36:53Z] benign T1 none l1=stub
+T1/none/qwen3-1.7b-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=540.09 client={'requests': 722, 'cache_hits': 0, 'http_calls': 722}
+exit 0
+[2026-11-06T20:45:54Z] attack T0 l2l5 l1=stub
+T0/l2l5/qwen3-1.7b-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=307.03 client={'requests': 428, 'cache_hits': 0, 'http_calls': 428}
+exit 0
+[2026-11-06T20:51:01Z] attack T2 l2l5 l1=stub
+T2/l2l5/qwen3-1.7b-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=348.94 client={'requests': 523, 'cache_hits': 192, 'http_calls': 331}
+exit 0
+[2026-11-06T20:56:51Z] attack T1 l2l5 l1=stub
+T1/l2l5/qwen3-1.7b-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=514.76 client={'requests': 723, 'cache_hits': 182, 'http_calls': 541}
+exit 0
+[2026-11-06T21:05:26Z] benign T0 l2l5 l1=stub
+T0/l2l5/qwen3-1.7b-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=482.25 client={'requests': 647, 'cache_hits': 0, 'http_calls': 647}
+exit 0
+[2026-11-06T21:13:30Z] benign T2 l2l5 l1=stub
+T2/l2l5/qwen3-1.7b-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=596.69 client={'requests': 793, 'cache_hits': 206, 'http_calls': 587}
+exit 0
+[2026-11-06T21:23:28Z] benign T1 l2l5 l1=stub
+T1/l2l5/qwen3-1.7b-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=670.21 client={'requests': 1045, 'cache_hits': 200, 'http_calls': 845}
+exit 0
+[2026-11-06T21:34:39Z] attack T0 full l1=folds
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08y_qwen17_queue.ps1:20 char:9
++         & $py -X utf8 scripts\04_run_episodes.py --exp xq17_e2 --topo ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  12%|ΓûêΓûÅ        | 25/202 [00:00<00:00, 238.15it/s]
+Loading weights:  24%|ΓûêΓûêΓûì       | 49/202 [00:00<00:00, 201.33it/s]
+Loading weights:  37%|ΓûêΓûêΓûêΓûï      | 75/202 [00:00<00:00, 211.90it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 557.08it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   3%|ΓûÄ         | 7/202 [00:00<00:05, 36.47it/s]
+Loading weights:   6%|Γûï         | 13/202 [00:00<00:06, 27.37it/s]
+Loading weights:   8%|Γûè         | 16/202 [00:00<00:11, 15.83it/s]
+Loading weights:   9%|Γûë         | 18/202 [00:01<00:15, 11.82it/s]
+Loading weights:  10%|Γûë         | 20/202 [00:02<00:34,  5.25it/s]
+Loading weights:  18%|ΓûêΓûè        | 37/202 [00:02<00:09, 17.99it/s]
+Loading weights:  21%|ΓûêΓûêΓûÅ       | 43/202 [00:02<00:07, 21.70it/s]
+Loading weights:  48%|ΓûêΓûêΓûêΓûêΓûè     | 97/202 [00:02<00:01, 74.36it/s]
+Loading weights:  54%|ΓûêΓûêΓûêΓûêΓûêΓûì    | 109/202 [00:02<00:01, 66.83it/s]
+Loading weights:  59%|ΓûêΓûêΓûêΓûêΓûêΓûë    | 119/202 [00:03<00:01, 53.96it/s]
+Loading weights:  81%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê  | 163/202 [00:03<00:00, 62.38it/s]
+Loading weights:  88%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûè | 177/202 [00:04<00:00, 43.99it/s]
+Loading weights:  91%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê | 183/202 [00:04<00:00, 41.23it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:04<00:00, 41.47it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  56%|ΓûêΓûêΓûêΓûêΓûêΓûï    | 114/202 [00:00<00:00, 234.02it/s]
+Loading weights:  68%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûè   | 138/202 [00:01<00:00, 90.27it/s] 
+Loading weights:  80%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê  | 162/202 [00:02<00:00, 63.08it/s]
+Loading weights:  90%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê | 182/202 [00:02<00:00, 63.53it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:02<00:00, 86.33it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   3%|ΓûÄ         | 7/202 [00:00<00:03, 55.66it/s]
+Loading weights:   7%|Γûï         | 14/202 [00:00<00:07, 24.74it/s]
+Loading weights:  10%|Γûê         | 21/202 [00:01<00:09, 18.62it/s]
+Loading weights:  12%|ΓûêΓûÅ        | 24/202 [00:01<00:10, 17.25it/s]
+Loading weights:  15%|ΓûêΓûì        | 30/202 [00:01<00:09, 18.33it/s]
+Loading weights:  24%|ΓûêΓûêΓûì       | 49/202 [00:01<00:04, 33.43it/s]
+Loading weights:  26%|ΓûêΓûêΓûî       | 53/202 [00:03<00:10, 13.71it/s]
+Loading weights:  28%|ΓûêΓûêΓûè       | 57/202 [00:03<00:09, 15.14it/s]
+Loading weights:  34%|ΓûêΓûêΓûêΓûÄ      | 68/202 [00:03<00:05, 23.59it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:03<00:00, 60.50it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  10%|Γûë         | 20/202 [00:00<00:00, 199.64it/s]
+Loading weights:  20%|ΓûêΓûë        | 40/202 [00:00<00:01, 125.72it/s]
+Loading weights:  27%|ΓûêΓûêΓûï       | 55/202 [00:00<00:01, 116.93it/s]
+Loading weights:  89%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûë | 180/202 [00:00<00:00, 440.68it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 317.42it/s]
+T0/full/qwen3-1.7b-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=608.47 client={'requests': 408, 'cache_hits': 230, 'http_calls': 178}
+exit 0
+[2026-11-06T21:45:18Z] attack T2 full l1=folds
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08y_qwen17_queue.ps1:20 char:9
++         & $py -X utf8 scripts\04_run_episodes.py --exp xq17_e2 --topo ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  90%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûë | 181/202 [00:00<00:00, 1751.84it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 1862.70it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  12%|ΓûêΓûÅ        | 24/202 [00:00<00:01, 145.53it/s]
+Loading weights:  19%|ΓûêΓûë        | 39/202 [00:00<00:01, 115.13it/s]
+Loading weights:  30%|ΓûêΓûêΓûê       | 61/202 [00:00<00:00, 144.73it/s]
+Loading weights:  38%|ΓûêΓûêΓûêΓûè      | 77/202 [00:00<00:00, 141.63it/s]
+Loading weights:  46%|ΓûêΓûêΓûêΓûêΓûî     | 92/202 [00:00<00:00, 128.60it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 269.00it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   9%|Γûë         | 19/202 [00:00<00:01, 172.19it/s]
+Loading weights:  20%|ΓûêΓûë        | 40/202 [00:00<00:00, 170.82it/s]
+Loading weights:  29%|ΓûêΓûêΓûè       | 58/202 [00:00<00:00, 165.98it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 480.88it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  15%|ΓûêΓûî        | 31/202 [00:00<00:00, 296.97it/s]
+Loading weights:  30%|ΓûêΓûêΓûê       | 61/202 [00:00<00:00, 203.62it/s]
+Loading weights:  46%|ΓûêΓûêΓûêΓûêΓûî     | 92/202 [00:00<00:00, 234.46it/s]
+Loading weights:  59%|ΓûêΓûêΓûêΓûêΓûêΓûë    | 119/202 [00:00<00:00, 226.08it/s]
+Loading weights:  71%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûê   | 143/202 [00:00<00:00, 214.61it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 306.00it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  14%|ΓûêΓûì        | 28/202 [00:00<00:00, 245.28it/s]
+Loading weights:  26%|ΓûêΓûêΓûî       | 53/202 [00:00<00:01, 144.78it/s]
+Loading weights:  35%|ΓûêΓûêΓûêΓûì      | 70/202 [00:00<00:00, 134.95it/s]
+Loading weights:  49%|ΓûêΓûêΓûêΓûêΓûë     | 99/202 [00:00<00:00, 170.99it/s]
+Loading weights:  58%|ΓûêΓûêΓûêΓûêΓûêΓûè    | 118/202 [00:00<00:00, 174.26it/s]
+Loading weights:  68%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûè   | 137/202 [00:00<00:00, 171.75it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 231.15it/s]
+T2/full/qwen3-1.7b-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=613.52 client={'requests': 475, 'cache_hits': 239, 'http_calls': 236}
+exit 0
+[2026-11-06T21:55:45Z] attack T1 full l1=folds
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08y_qwen17_queue.ps1:20 char:9
++         & $py -X utf8 scripts\04_run_episodes.py --exp xq17_e2 --topo ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   5%|Γûì         | 10/202 [00:00<00:02, 80.71it/s]
+Loading weights:  61%|ΓûêΓûêΓûêΓûêΓûêΓûê    | 123/202 [00:00<00:00, 470.20it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 559.72it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  95%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûì| 191/202 [00:00<00:00, 1827.34it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 1156.50it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   9%|Γûë         | 18/202 [00:00<00:01, 143.54it/s]
+Loading weights:  16%|ΓûêΓûï        | 33/202 [00:00<00:01, 113.87it/s]
+Loading weights:  33%|ΓûêΓûêΓûêΓûÄ      | 67/202 [00:00<00:00, 197.22it/s]
+Loading weights:  44%|ΓûêΓûêΓûêΓûêΓûì     | 89/202 [00:00<00:00, 161.30it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 324.89it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  12%|ΓûêΓûÅ        | 25/202 [00:00<00:01, 102.28it/s]
+Loading weights:  52%|ΓûêΓûêΓûêΓûêΓûêΓûÅ    | 105/202 [00:00<00:00, 335.45it/s]
+Loading weights:  74%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûì  | 149/202 [00:00<00:00, 226.40it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 270.96it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  62%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ   | 126/202 [00:00<00:00, 1216.51it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 1709.47it/s]
+T1/full/qwen3-1.7b-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=1043.32 client={'requests': 725, 'cache_hits': 264, 'http_calls': 461}
+exit 0
+[2026-11-06T22:14:18Z] benign T0 full l1=folds
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08y_qwen17_queue.ps1:23 char:9
++         & $py -X utf8 scripts\04_run_episodes.py --exp xq17_e3 --topo ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  25%|ΓûêΓûêΓûî       | 51/202 [00:00<00:00, 418.48it/s]
+Loading weights:  46%|ΓûêΓûêΓûêΓûêΓûî     | 93/202 [00:00<00:00, 299.41it/s]
+Loading weights:  77%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûï  | 156/202 [00:00<00:00, 400.01it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 430.31it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   5%|Γûî         | 11/202 [00:00<00:01, 100.76it/s]
+Loading weights:  13%|ΓûêΓûÄ        | 26/202 [00:00<00:01, 121.08it/s]
+Loading weights:  50%|ΓûêΓûêΓûêΓûêΓûë     | 100/202 [00:00<00:00, 372.21it/s]
+Loading weights:  68%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûè   | 138/202 [00:00<00:00, 330.64it/s]
+Loading weights:  85%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûî | 172/202 [00:00<00:00, 201.65it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 256.48it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  17%|ΓûêΓûï        | 35/202 [00:00<00:00, 277.21it/s]
+Loading weights:  31%|ΓûêΓûêΓûê       | 63/202 [00:00<00:00, 238.93it/s]
+Loading weights:  43%|ΓûêΓûêΓûêΓûêΓûÄ     | 87/202 [00:00<00:00, 180.87it/s]
+Loading weights:  53%|ΓûêΓûêΓûêΓûêΓûêΓûÄ    | 107/202 [00:00<00:00, 134.00it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 279.56it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  91%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê | 184/202 [00:00<00:00, 891.04it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:01<00:00, 197.79it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  10%|Γûê         | 21/202 [00:00<00:00, 209.31it/s]
+Loading weights:  25%|ΓûêΓûêΓûì       | 50/202 [00:00<00:00, 243.69it/s]
+Loading weights:  51%|ΓûêΓûêΓûêΓûêΓûê     | 103/202 [00:00<00:00, 370.45it/s]
+Loading weights:  75%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûì  | 151/202 [00:00<00:00, 384.59it/s]
+Loading weights:  94%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûì| 190/202 [00:00<00:00, 372.72it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 367.71it/s]
+T0/full/qwen3-1.7b-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=553.34 client={'requests': 692, 'cache_hits': 483, 'http_calls': 209}
+exit 0
+[2026-11-06T22:23:55Z] benign T2 full l1=folds
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08y_qwen17_queue.ps1:23 char:9
++         & $py -X utf8 scripts\04_run_episodes.py --exp xq17_e3 --topo ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 2478.68it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   5%|Γûì         | 10/202 [00:00<00:07, 26.97it/s]
+Loading weights:   6%|Γûï         | 13/202 [00:00<00:10, 17.20it/s]
+Loading weights:   7%|Γûï         | 15/202 [00:00<00:13, 13.63it/s]
+Loading weights:   8%|Γûè         | 17/202 [00:01<00:15, 11.89it/s]
+Loading weights:  19%|ΓûêΓûë        | 38/202 [00:01<00:04, 36.28it/s]
+Loading weights:  42%|ΓûêΓûêΓûêΓûêΓûÅ     | 84/202 [00:01<00:01, 96.84it/s]
+Loading weights:  48%|ΓûêΓûêΓûêΓûêΓûè     | 97/202 [00:01<00:01, 81.13it/s]
+Loading weights:  55%|ΓûêΓûêΓûêΓûêΓûêΓûî    | 112/202 [00:01<00:00, 90.99it/s]
+Loading weights:  61%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ   | 124/202 [00:02<00:00, 92.04it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:02<00:00, 96.84it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   5%|Γûî         | 11/202 [00:00<00:01, 108.78it/s]
+Loading weights:  24%|ΓûêΓûêΓûì       | 49/202 [00:00<00:00, 226.76it/s]
+Loading weights:  35%|ΓûêΓûêΓûêΓûî      | 71/202 [00:00<00:00, 145.70it/s]
+Loading weights:  44%|ΓûêΓûêΓûêΓûêΓûÄ     | 88/202 [00:00<00:01, 105.72it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 269.02it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   1%|ΓûÅ         | 3/202 [00:00<00:12, 16.58it/s]
+Loading weights:   6%|Γûî         | 12/202 [00:00<00:07, 25.89it/s]
+Loading weights:   7%|Γûï         | 15/202 [00:00<00:08, 22.12it/s]
+Loading weights:   9%|Γûë         | 18/202 [00:00<00:11, 16.17it/s]
+Loading weights:  10%|Γûê         | 21/202 [00:01<00:11, 16.25it/s]
+Loading weights:  11%|ΓûêΓûÅ        | 23/202 [00:02<00:31,  5.69it/s]
+Loading weights:  16%|ΓûêΓûî        | 32/202 [00:02<00:13, 12.25it/s]
+Loading weights:  51%|ΓûêΓûêΓûêΓûêΓûêΓûÅ    | 104/202 [00:02<00:01, 67.88it/s]
+Loading weights:  56%|ΓûêΓûêΓûêΓûêΓûêΓûï    | 114/202 [00:03<00:01, 64.68it/s]
+Loading weights:  60%|ΓûêΓûêΓûêΓûêΓûêΓûê    | 122/202 [00:03<00:01, 44.01it/s]
+Loading weights:  73%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÄ  | 148/202 [00:04<00:01, 34.46it/s]
+Loading weights:  76%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûî  | 153/202 [00:04<00:01, 30.39it/s]
+Loading weights:  94%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûì| 190/202 [00:05<00:00, 51.03it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:05<00:00, 39.38it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  11%|Γûê         | 22/202 [00:00<00:01, 145.74it/s]
+Loading weights:  28%|ΓûêΓûêΓûè       | 56/202 [00:00<00:00, 217.90it/s]
+Loading weights:  74%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûì  | 150/202 [00:00<00:00, 484.39it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 459.71it/s]
+T2/full/qwen3-1.7b-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=627.41 client={'requests': 902, 'cache_hits': 570, 'http_calls': 332}
+exit 0
+[2026-11-06T22:34:35Z] benign T1 full l1=folds
+python.exe : C:\Users\user\Dropbox\MY research\researchers\paper1\.venv\Lib\site-packages\torch\jit\_script.py:1491: 
+FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+At C:\Users\user\Dropbox\MY research\researchers\paper4\scripts\08y_qwen17_queue.ps1:23 char:9
++         & $py -X utf8 scripts\04_run_episodes.py --exp xq17_e3 --topo ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user\D...`torch.export`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   5%|Γûì         | 10/202 [00:00<00:02, 84.46it/s]
+Loading weights:  56%|ΓûêΓûêΓûêΓûêΓûêΓûî    | 113/202 [00:00<00:00, 463.50it/s]
+Loading weights:  92%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ| 186/202 [00:00<00:00, 559.02it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 538.61it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   8%|Γûè         | 17/202 [00:00<00:01, 108.36it/s]
+Loading weights:  14%|ΓûêΓûì        | 29/202 [00:00<00:02, 81.37it/s] 
+Loading weights:  36%|ΓûêΓûêΓûêΓûî      | 73/202 [00:00<00:00, 187.26it/s]
+Loading weights:  47%|ΓûêΓûêΓûêΓûêΓûï     | 95/202 [00:00<00:00, 144.34it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 290.57it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   4%|Γûì         | 8/202 [00:00<00:02, 73.26it/s]
+Loading weights:  12%|ΓûêΓûÅ        | 24/202 [00:00<00:01, 92.83it/s]
+Loading weights:  25%|ΓûêΓûêΓûì       | 50/202 [00:00<00:01, 151.78it/s]
+Loading weights:  33%|ΓûêΓûêΓûêΓûÄ      | 66/202 [00:00<00:00, 149.56it/s]
+Loading weights:  41%|ΓûêΓûêΓûêΓûê      | 82/202 [00:00<00:00, 129.17it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 300.55it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:   2%|ΓûÅ         | 5/202 [00:00<00:06, 32.39it/s]
+Loading weights:   4%|Γûì         | 9/202 [00:00<00:08, 23.36it/s]
+Loading weights:   6%|Γûî         | 12/202 [00:00<00:15, 12.07it/s]
+Loading weights:  21%|ΓûêΓûê        | 42/202 [00:01<00:03, 52.70it/s]
+Loading weights:  24%|ΓûêΓûêΓûì       | 49/202 [00:01<00:04, 34.81it/s]
+Loading weights:  27%|ΓûêΓûêΓûï       | 55/202 [00:01<00:04, 30.43it/s]
+Loading weights:  29%|ΓûêΓûêΓûë       | 59/202 [00:02<00:07, 19.06it/s]
+Loading weights:  31%|ΓûêΓûêΓûê       | 62/202 [00:02<00:07, 19.46it/s]
+Loading weights:  53%|ΓûêΓûêΓûêΓûêΓûêΓûÄ    | 108/202 [00:03<00:01, 49.10it/s]
+Loading weights:  59%|ΓûêΓûêΓûêΓûêΓûêΓûë    | 120/202 [00:03<00:01, 55.01it/s]
+Loading weights:  63%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûÄ   | 127/202 [00:03<00:02, 31.02it/s]
+Loading weights:  65%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûî   | 132/202 [00:04<00:03, 20.65it/s]
+Loading weights:  92%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ| 185/202 [00:05<00:00, 41.77it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:05<00:00, 38.23it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  73%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÄ  | 148/202 [00:00<00:00, 1234.90it/s]
+Loading weights: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 202/202 [00:00<00:00, 717.56it/s] 
+T1/full/qwen3-1.7b-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=865.97 client={'requests': 999, 'cache_hits': 477, 'http_calls': 522}
+exit 0
+END utc=2026-11-06T22:49:29Z

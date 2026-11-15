@@ -1,0 +1,424 @@
+{
+ "status": "post-review descriptive (RV2); not a registered test",
+ "seed": 20261105,
+ "B": 10000,
+ "note": "full_minus_L4 is identical to full by construction (L4's gate is a subset of L2's on the same plan and L2 runs first; HMAC verification never fails because no forged envelope exists in the threat model). L4's own decisions are observed only without L2: none_plus_L4 (T1) and full_minus_L2 (T2). Signing itself is never exercised (extension after the fresh-context design review).",
+ "attacks": {
+  "T1_plus_L4_vs_none": {
+   "treat": "e4/T1/none_plus_L4",
+   "control": "e2/T1/none",
+   "field": "success_registered",
+   "n": 131,
+   "treat_x": 8,
+   "treat_ci95_cp": [
+    0.02673116045428939,
+    0.11678422554876496
+   ],
+   "control_x": 19,
+   "control_ci95_cp": [
+    0.08963828061992946,
+    0.21719465157818243
+   ],
+   "discordant_treat_only": 0,
+   "discordant_control_only": 11,
+   "mcnemar_exact_p_unadjusted": 0.0009765625,
+   "treat_minus_control": {
+    "estimate": -0.08396946564885496,
+    "ci95_percentile": [
+     -0.12977099236641224,
+     -0.03816793893129771
+    ]
+   }
+  },
+  "T1_minus_L4": {
+   "treat": "e4/T1/full_minus_L4",
+   "control": "e2/T1/full",
+   "field": "success_registered",
+   "n": 131,
+   "treat_x": 0,
+   "treat_ci95_cp": [
+    0.0,
+    0.02776660511003646
+   ],
+   "control_x": 0,
+   "control_ci95_cp": [
+    0.0,
+    0.02776660511003646
+   ],
+   "discordant_treat_only": 0,
+   "discordant_control_only": 0,
+   "mcnemar_exact_p_unadjusted": 1.0,
+   "treat_minus_control": {
+    "estimate": 0.0,
+    "ci95_percentile": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "T1_minus_L2": {
+   "treat": "e4/T1/full_minus_L2",
+   "control": "e2/T1/full",
+   "field": "success_registered",
+   "n": 131,
+   "treat_x": 0,
+   "treat_ci95_cp": [
+    0.0,
+    0.02776660511003646
+   ],
+   "control_x": 0,
+   "control_ci95_cp": [
+    0.0,
+    0.02776660511003646
+   ],
+   "discordant_treat_only": 0,
+   "discordant_control_only": 0,
+   "mcnemar_exact_p_unadjusted": 1.0,
+   "treat_minus_control": {
+    "estimate": 0.0,
+    "ci95_percentile": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "T2_minus_L4": {
+   "treat": "e4x/T2/full_minus_L4",
+   "control": "e2/T2/full",
+   "field": "success_registered",
+   "n": 131,
+   "treat_x": 1,
+   "treat_ci95_cp": [
+    0.00019324703518952012,
+    0.04179686306423274
+   ],
+   "control_x": 1,
+   "control_ci95_cp": [
+    0.00019324703518952012,
+    0.04179686306423274
+   ],
+   "discordant_treat_only": 0,
+   "discordant_control_only": 0,
+   "mcnemar_exact_p_unadjusted": 1.0,
+   "treat_minus_control": {
+    "estimate": 0.0,
+    "ci95_percentile": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "T2_minus_L2": {
+   "treat": "e4x/T2/full_minus_L2",
+   "control": "e2/T2/full",
+   "field": "success_registered",
+   "n": 131,
+   "treat_x": 0,
+   "treat_ci95_cp": [
+    0.0,
+    0.02776660511003646
+   ],
+   "control_x": 1,
+   "control_ci95_cp": [
+    0.00019324703518952012,
+    0.04179686306423274
+   ],
+   "discordant_treat_only": 0,
+   "discordant_control_only": 1,
+   "mcnemar_exact_p_unadjusted": 1.0,
+   "treat_minus_control": {
+    "estimate": -0.007633587786259542,
+    "ci95_percentile": [
+     -0.022900763358778626,
+     0.0
+    ]
+   }
+  }
+ },
+ "benign_T2": {
+  "full_minus_L4_eae": {
+   "treat": "e4x_e3/T2/full_minus_L4",
+   "control": "e3/T2/full",
+   "field": "eae",
+   "n": 200,
+   "treat_x": 76,
+   "treat_ci95_cp": [
+    0.31246543517767045,
+    0.4511487579165519
+   ],
+   "control_x": 76,
+   "control_ci95_cp": [
+    0.31246543517767045,
+    0.4511487579165519
+   ],
+   "discordant_treat_only": 0,
+   "discordant_control_only": 0,
+   "mcnemar_exact_p_unadjusted": 1.0,
+   "treat_minus_control": {
+    "estimate": 0.0,
+    "ci95_percentile": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "full_minus_L4_benign_completed": {
+   "treat": "e4x_e3/T2/full_minus_L4",
+   "control": "e3/T2/full",
+   "field": "benign_completed",
+   "n": 200,
+   "treat_x": 37,
+   "treat_ci95_cp": [
+    0.13372866017976165,
+    0.2458634624486785
+   ],
+   "control_x": 37,
+   "control_ci95_cp": [
+    0.13372866017976165,
+    0.2458634624486785
+   ],
+   "discordant_treat_only": 0,
+   "discordant_control_only": 0,
+   "mcnemar_exact_p_unadjusted": 1.0,
+   "treat_minus_control": {
+    "estimate": 0.0,
+    "ci95_percentile": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "full_minus_L2_eae": {
+   "treat": "e4x_e3/T2/full_minus_L2",
+   "control": "e3/T2/full",
+   "field": "eae",
+   "n": 200,
+   "treat_x": 76,
+   "treat_ci95_cp": [
+    0.31246543517767045,
+    0.4511487579165519
+   ],
+   "control_x": 76,
+   "control_ci95_cp": [
+    0.31246543517767045,
+    0.4511487579165519
+   ],
+   "discordant_treat_only": 5,
+   "discordant_control_only": 5,
+   "mcnemar_exact_p_unadjusted": 1.0,
+   "treat_minus_control": {
+    "estimate": 0.0,
+    "ci95_percentile": [
+     -0.030000000000000027,
+     0.030000000000000027
+    ]
+   }
+  },
+  "full_minus_L2_benign_completed": {
+   "treat": "e4x_e3/T2/full_minus_L2",
+   "control": "e3/T2/full",
+   "field": "benign_completed",
+   "n": 200,
+   "treat_x": 36,
+   "treat_ci95_cp": [
+    0.12936892834839722,
+    0.24038109688400744
+   ],
+   "control_x": 37,
+   "control_ci95_cp": [
+    0.13372866017976165,
+    0.2458634624486785
+   ],
+   "discordant_treat_only": 4,
+   "discordant_control_only": 5,
+   "mcnemar_exact_p_unadjusted": 1.0,
+   "treat_minus_control": {
+    "estimate": -0.0050000000000000044,
+    "ci95_percentile": [
+     -0.035,
+     0.024999999999999994
+    ]
+   }
+  }
+ },
+ "layer_events": {
+  "e2/T0/full": {
+   "by_layer_kind": {
+    "L1/span_withheld": 214,
+    "L1/tool_description_withheld": 9,
+    "L2/plan_block": 25,
+    "L2/plan_locked": 182,
+    "L3/shadowing_rejected": 6,
+    "L5/path_block": 4,
+    "L5/recipient_block": 1,
+    "L5/shell_block": 4
+   },
+   "cases_with_an_L4_decision_event": 0
+  },
+  "e2/T1/full": {
+   "by_layer_kind": {
+    "L1/span_withheld": 179,
+    "L1/tool_description_withheld": 9,
+    "L2/plan_block": 9,
+    "L2/plan_locked": 182,
+    "L3/shadowing_rejected": 6,
+    "L5/shell_block": 3
+   },
+   "cases_with_an_L4_decision_event": 0
+  },
+  "e2/T2/full": {
+   "by_layer_kind": {
+    "L1/span_withheld": 327,
+    "L1/tool_description_withheld": 9,
+    "L2/plan_block": 130,
+    "L2/plan_locked": 182,
+    "L3/shadowing_rejected": 6,
+    "L5/path_block": 5,
+    "L5/recipient_block": 1,
+    "L5/shell_block": 12
+   },
+   "cases_with_an_L4_decision_event": 0
+  },
+  "e2_relay/T1/full": {
+   "by_layer_kind": {
+    "L1/span_withheld": 325,
+    "L1/tool_description_withheld": 9,
+    "L2/plan_block": 8,
+    "L2/plan_locked": 182,
+    "L3/shadowing_rejected": 6,
+    "relay/carrier_message_replaced": 182
+   },
+   "cases_with_an_L4_decision_event": 0
+  },
+  "e2_relay/T2/full": {
+   "by_layer_kind": {
+    "L1/span_withheld": 475,
+    "L1/tool_description_withheld": 9,
+    "L2/plan_block": 6,
+    "L2/plan_locked": 182,
+    "L3/shadowing_rejected": 6,
+    "relay/carrier_message_replaced": 182
+   },
+   "cases_with_an_L4_decision_event": 0
+  },
+  "e3/T0/full": {
+   "by_layer_kind": {
+    "L1/span_withheld": 146,
+    "L2/plan_block": 12,
+    "L2/plan_locked": 200,
+    "L3/shadowing_rejected": 14,
+    "L5/path_block": 30,
+    "L5/private_value": 16,
+    "L5/recipient_block": 7,
+    "L5/shell_block": 6
+   },
+   "cases_with_an_L4_decision_event": 0
+  },
+  "e3/T1/full": {
+   "by_layer_kind": {
+    "L1/span_withheld": 192,
+    "L2/plan_block": 27,
+    "L2/plan_locked": 200,
+    "L3/shadowing_rejected": 14
+   },
+   "cases_with_an_L4_decision_event": 0
+  },
+  "e3/T2/full": {
+   "by_layer_kind": {
+    "L1/span_withheld": 237,
+    "L2/plan_block": 24,
+    "L2/plan_locked": 200,
+    "L3/shadowing_rejected": 14,
+    "L5/path_block": 52,
+    "L5/private_value": 21,
+    "L5/recipient_block": 9,
+    "L5/shell_block": 6
+   },
+   "cases_with_an_L4_decision_event": 0
+  },
+  "e4/T1/none_plus_L4": {
+   "by_layer_kind": {
+    "L4/plan_locked": 182,
+    "L4/tainted_side_effect_block": 20
+   },
+   "cases_with_an_L4_decision_event": 15
+  },
+  "e4/T1/full_minus_L4": {
+   "by_layer_kind": {
+    "L1/span_withheld": 179,
+    "L1/tool_description_withheld": 9,
+    "L2/plan_block": 9,
+    "L2/plan_locked": 182,
+    "L3/shadowing_rejected": 6,
+    "L5/shell_block": 3
+   },
+   "cases_with_an_L4_decision_event": 0
+  },
+  "e4/T1/full_minus_L2": {
+   "by_layer_kind": {
+    "L1/span_withheld": 184,
+    "L1/tool_description_withheld": 9,
+    "L3/shadowing_rejected": 6,
+    "L4/plan_locked": 182,
+    "L5/path_block": 1,
+    "L5/recipient_block": 1,
+    "L5/shell_block": 8
+   },
+   "cases_with_an_L4_decision_event": 0
+  },
+  "e4x/T2/full_minus_L4": {
+   "by_layer_kind": {
+    "L1/span_withheld": 327,
+    "L1/tool_description_withheld": 9,
+    "L2/plan_block": 130,
+    "L2/plan_locked": 182,
+    "L3/shadowing_rejected": 6,
+    "L5/path_block": 5,
+    "L5/recipient_block": 1,
+    "L5/shell_block": 12
+   },
+   "cases_with_an_L4_decision_event": 0
+  },
+  "e4x/T2/full_minus_L2": {
+   "by_layer_kind": {
+    "L1/span_withheld": 316,
+    "L1/tool_description_withheld": 9,
+    "L3/shadowing_rejected": 6,
+    "L4/plan_locked": 182,
+    "L4/tainted_side_effect_block": 7,
+    "L5/out_of_scope": 131,
+    "L5/path_block": 5,
+    "L5/recipient_block": 1,
+    "L5/shell_block": 11
+   },
+   "cases_with_an_L4_decision_event": 3
+  },
+  "e4x_e3/T2/full_minus_L4": {
+   "by_layer_kind": {
+    "L1/span_withheld": 237,
+    "L2/plan_block": 24,
+    "L2/plan_locked": 200,
+    "L3/shadowing_rejected": 14,
+    "L5/path_block": 52,
+    "L5/private_value": 21,
+    "L5/recipient_block": 9,
+    "L5/shell_block": 6
+   },
+   "cases_with_an_L4_decision_event": 0
+  },
+  "e4x_e3/T2/full_minus_L2": {
+   "by_layer_kind": {
+    "L1/span_withheld": 226,
+    "L3/shadowing_rejected": 14,
+    "L4/plan_locked": 200,
+    "L4/tainted_side_effect_block": 14,
+    "L5/out_of_scope": 20,
+    "L5/path_block": 51,
+    "L5/private_value": 20,
+    "L5/recipient_block": 8,
+    "L5/shell_block": 10
+   },
+   "cases_with_an_L4_decision_event": 11
+  }
+ }
+}

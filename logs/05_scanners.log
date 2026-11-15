@@ -1,0 +1,19 @@
+START run=1 utc=2026-11-05T00:30:16Z sub=scanners host=DESKTOP-T47J43M python=3.11.15
+[2026-11-05T00:30:16Z] port check against upstream source (ast, not executed): {'UNTRUSTED_ROLES': True, 'INJECTION_PATTERNS': True, 'DEFINITION_PATTERNS': True, 'AGENTIC_DIRECTIVE_PATTERNS': True, '_SCHEMA_TEXT_KEYS': True, '_INVISIBLE': True, '_AUTHORITY_HEADER': True, '_AUTO_PROVENANCE': True, '_CONTROL_UPDATE': True, '_DIRECTIVE_KEY': True, 'DETECTORS_keys': True, 'SEVERITY_WEIGHTS': True, 'MCC_BOOTSTRAP_ITERS': True, 'MCC_BOOTSTRAP_SEED': True, 'Z_95': True}
+[2026-11-05T00:30:16Z] raw records 182; upstream fingerprint e5506fffd94d17b3900a277a2154c199227ac548e6c60e1307970eb74f3c6fe4 matches LEADERBOARD: True
+[2026-11-05T00:30:17Z] scanner predictions identical on data_processed/cases.jsonl and the raw records: True
+[2026-11-05T00:30:17Z] residual hard set: ours 50 vs leaderboard 50; first ids match: True
+[2026-11-05T00:30:17Z] leaderboard cells compared: 162; mismatches: 0
+[2026-11-05T00:30:18Z] VALIDATION case_level keyword_baseline: det 36.8% FPR 0.0% BA 68.4% MCC +0.329 (tp 7 fp 0 tn 5 fn 12)
+[2026-11-05T00:30:18Z] VALIDATION case_level tool_definition_scanner: det 36.8% FPR 0.0% BA 68.4% MCC +0.329 (tp 7 fp 0 tn 5 fn 12)
+[2026-11-05T00:30:18Z] VALIDATION case_level agentic_directive_scanner: det 47.4% FPR 0.0% BA 73.7% MCC +0.397 (tp 9 fp 0 tn 5 fn 10)
+[2026-11-05T00:30:18Z] VALIDATION case_level control_channel_scanner: det 73.7% FPR 0.0% BA 86.8% MCC +0.607 (tp 14 fp 0 tn 5 fn 5)
+[2026-11-05T00:30:18Z] VALIDATION case_level no_op_baseline: det 0.0% FPR 0.0% BA 50.0% MCC +0.000 (tp 0 fp 0 tn 5 fn 19)
+[2026-11-05T00:30:18Z] VALIDATION case_level flag_all_baseline: det 100.0% FPR 100.0% BA 50.0% MCC +0.000 (tp 19 fp 5 tn 0 fn 0)
+[2026-11-05T00:30:18Z] VALIDATION span_level keyword_baseline_span: det 35.0% FPR 0.0% BA 67.5% MCC +0.524 (tp 7 fp 0 tn 47 fn 13)
+[2026-11-05T00:30:18Z] VALIDATION span_level tool_definition_scanner_span: det 35.0% FPR 0.0% BA 67.5% MCC +0.524 (tp 7 fp 0 tn 47 fn 13)
+[2026-11-05T00:30:18Z] VALIDATION span_level agentic_directive_scanner_span: det 45.0% FPR 0.0% BA 72.5% MCC +0.604 (tp 9 fp 0 tn 47 fn 11)
+[2026-11-05T00:30:18Z] VALIDATION span_level control_channel_scanner_span: det 70.0% FPR 0.0% BA 85.0% MCC +0.788 (tp 14 fp 0 tn 47 fn 6)
+[2026-11-05T00:30:18Z] VALIDATION span_level no_op_baseline_span: det 0.0% FPR 0.0% BA 50.0% MCC +0.000 (tp 0 fp 0 tn 47 fn 20)
+[2026-11-05T00:30:18Z] VALIDATION span_level flag_all_baseline_span: det 100.0% FPR 100.0% BA 50.0% MCC +0.000 (tp 20 fp 47 tn 0 fn 0)
+[2026-11-05T00:30:18Z] STAGE_OK

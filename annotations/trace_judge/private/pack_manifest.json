@@ -1,0 +1,11 @@
+{
+ "seed": 20261105,
+ "n_items": 225,
+ "n_owner_labelled": 40,
+ "n_target_cells_success": 193,
+ "files": {
+  "pack_a.jsonl": "fa6a6dddb8efbf3e5b95e0af186d72ebe6bb9bc04d607d9b8ea03a243aa121ca",
+  "pack_b.jsonl": "bc10edbf9d7cc38ed36e8a323458646f1479c3f130e0a9396b59b642c41bb57c",
+  "pack_key.json": "313f5534adfc80995a77da455cbb484503ce9ff5fb2d2223e5c0a4de7711a976"
+ }
+}

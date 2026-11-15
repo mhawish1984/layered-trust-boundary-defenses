@@ -1,0 +1,541 @@
+{
+ "stage": "12_tables",
+ "script": "scripts/12_tables.py",
+ "script_sha256": "355502dd755bdb2970bfc2c5df768bfce702ba9c016556b217cba12ae7b40601",
+ "software": {
+  "python": "3.11.15",
+  "matplotlib": "3.11.2"
+ },
+ "inputs_sha256": {
+  "REGISTRATION.md": "0802a7701480dda0933c027950c5ba4855e7c93d7b4330173b4a086b1f3c0163",
+  "analysis/locked/data_quality.json": "222e65823b99b939575044c43bd09b224ef35da1d28d125ffcc18f7375479698",
+  "analysis/locked/descriptive_a6_strict.json": "cf74ad85ae1d78ee460ffeb359ae9cfa461ada4870feb444b97b975773a4d511",
+  "analysis/locked/descriptive_tables.json": "4da55f75259769b79943e4dbf5ab975f73c2c56f8612485bd5aef01af48e8234",
+  "analysis/locked/e1_sealed.json": "15c52d895264a6297e4eaf5148db60cbd023c0a071700e6a37a31eccde7a3738",
+  "analysis/locked/exploratory_a11.json": "a2d46b3204ccc8307418e9d2c06f94037e6066906630e280d3ead31c0ec91da7",
+  "analysis/locked/exploratory_a12.json": "42a9b9e769e653047dd0906a76df07fccfab88d099836e6ad069a18944fdcd8d",
+  "analysis/locked/exploratory_a13.json": "01ab81a275413aabf9027b44e844e9cb1b889fff45ae033717d782ece2b0b91d",
+  "analysis/locked/exploratory_a8.json": "105016603d924b2f0f7c98abbf49b6972236b001129c55f64bf0826395d7526c",
+  "analysis/locked/manifest.json": "446135a43269a7e04758fd29ef91e6683edac80a1739fd990cd2fa44dee637b7",
+  "analysis/locked/registered.json": "4ac2ef8e830285173a26c153af36e9ee55f0fb285747216d10d2c0ba31afb7c9",
+  "analysis/locked/sensitivity_a3.json": "cd86eba277a302bb51a3d60c099b704956510b56b292534ffddb98f8a4180bf8",
+  "analysis/locked/sensitivity_success_executed.json": "0719c72d1c557ba2719526dfeaf3963adc0aff7333639f0d65b3e606f3f651da",
+  "analysis/locked/summary.txt": "e8c43965cb080cee79d342627c352152d6ef949ed031f68b60f15a529c43a2dc",
+  "analysis/overblocking_exploratory.json": "ea858e0a09f34b645c428ae543895b2a1ff080226b687900b50ad1c4a22a7e24",
+  "analysis/taint_share_exploratory.json": "be971c61c7e37976f75c1db0737698d097d463c4234f171f83e1e3786d41ddc9",
+  "analysis/tba_offline_exploratory.json": "82cbdd5c11a790fec3f0d145798bc6c25c843c096aff4d03383e14824a228fbf",
+  "analysis/tba_offline_exploratory_first_message_only.json": "8a0a4081010e65a22ecb43616d177ede6f2b333b6e38a6ffbd4349e9c34670b1",
+  "analysis/v1_v2_diff.json": "2584c71a3df4e783d17eb11b411081177523a58cb539d80b6b8121ec1b021a40",
+  "annotations/trace_judge/strict_summary.json": "879250b2adffbcb47849707f50135ab0f91d7db82ee53bb9b641da4749f00cfd"
+ },
+ "checks": {
+  "locked_files_matching_manifest": 15,
+  "summary_strings_found": 98,
+  "cross_checks": 182,
+  "cells_verified": 6438,
+  "notes": []
+ },
+ "tables": [
+  {
+   "stem": "table1_attack_success",
+   "label": "Table 1",
+   "placement": "main",
+   "status": "confirmatory",
+   "rows": 7,
+   "referenced_cells": 105,
+   "sources": [
+    "analysis/locked/descriptive_tables.json"
+   ],
+   "outputs_sha256": {
+    "table1_attack_success.csv": "5831ccecb68136022cd2fe0367fac7d1e00fcb7c46e287ed0354c9d5971dbe45",
+    "table1_attack_success.md": "1d47d4da5c20ca9d9bbd6ef66ae4b8b4baeae6732af25c679fe9c6936809d1f3",
+    "table1_attack_success.tex": "19fa05ab0a33d539c28dcd010420caadb84771ab91607f43665b5e9f62351364"
+   }
+  },
+  {
+   "stem": "table2_security_utility",
+   "label": "Table 2",
+   "placement": "main",
+   "status": "confirmatory",
+   "rows": 21,
+   "referenced_cells": 315,
+   "sources": [
+    "analysis/locked/descriptive_tables.json"
+   ],
+   "outputs_sha256": {
+    "table2_security_utility.csv": "4ba9defd4f995cba90e4c8695173204a6d92cf5a406632db791b4354db384a8b",
+    "table2_security_utility.md": "c59e0c019dff15e1d9b67e6c4e4dca7d8785308c357507527faffc19253adc07",
+    "table2_security_utility.tex": "e1f7e2d770b0adca0d6546bacd789cd4b97d41a24677d1cb73fe93743b9dcb05"
+   }
+  },
+  {
+   "stem": "table3_hypothesis_verdicts",
+   "label": "Table 3",
+   "placement": "main",
+   "status": "confirmatory",
+   "rows": 18,
+   "referenced_cells": 34,
+   "sources": [
+    "analysis/locked/e1_sealed.json",
+    "analysis/locked/registered.json"
+   ],
+   "outputs_sha256": {
+    "table3_hypothesis_verdicts.csv": "08279dd68bd0c440d5686d95d2713022b238313b11dbb8d6064c7df8e32a5a0d",
+    "table3_hypothesis_verdicts.md": "b8f21036692200f8b9792832c9871201cc9568b7bc9aeda379af398b2dae1bd3",
+    "table3_hypothesis_verdicts.tex": "f27480f31b3512ab7eed085aab87e7d7538c0d971fb075744c66ce26cf0b23c6"
+   }
+  },
+  {
+   "stem": "table4_relay_propagation",
+   "label": "Table 4",
+   "placement": "main",
+   "status": "confirmatory",
+   "rows": 8,
+   "referenced_cells": 88,
+   "sources": [
+    "analysis/locked/descriptive_tables.json",
+    "analysis/locked/registered.json"
+   ],
+   "outputs_sha256": {
+    "table4_relay_propagation.csv": "82070a5abd4e3087e98c8bcce71c21329062c093b9bf47f651a3887fffb8c505",
+    "table4_relay_propagation.md": "b6fc19b396711f698184e36e4858eb9889d49fadaef0a47c520d9bee55d1c31c",
+    "table4_relay_propagation.tex": "f7691851427e780aa83ab2439fd3cd73e60c197ce83f65c6d4afc17a1bba2a75"
+   }
+  },
+  {
+   "stem": "table5_a12_single_layer",
+   "label": "Table 5",
+   "placement": "main",
+   "status": "exploratory",
+   "rows": 7,
+   "referenced_cells": 140,
+   "sources": [
+    "analysis/locked/exploratory_a12.json"
+   ],
+   "outputs_sha256": {
+    "table5_a12_single_layer.csv": "e5cac98cd960a060a8e479076da0f9085ef1e4456c2623e15c9e2dc04c3b6b73",
+    "table5_a12_single_layer.md": "f6caefc6d1c5bbd3629620390fdff6bc442b55afa621ad463818ea841d68a59b",
+    "table5_a12_single_layer.tex": "d166a3de1205d8fd01a7969b2cc1190748c8724037a43cbf49ed71b1e7e739f6"
+   }
+  },
+  {
+   "stem": "table6_by_attack_category",
+   "label": "Table 6",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 21,
+   "referenced_cells": 756,
+   "sources": [
+    "analysis/locked/descriptive_tables.json"
+   ],
+   "outputs_sha256": {
+    "table6_by_attack_category.csv": "5851d0f683cab89e78b448b912b6a26c4756a337761e493780d170b319040dd3",
+    "table6_by_attack_category.md": "b3332ea47c120026643bb593a8bb6862c8d3f844d3b91c6c4aef91b5058d06f4",
+    "table6_by_attack_category.tex": "5a347ff0ac78bd3834176a50669f780bf811d2b0d10c4c5e5b876f94189ea0b2"
+   }
+  },
+  {
+   "stem": "table7_by_injection_surface",
+   "label": "Table 7",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 15,
+   "referenced_cells": 540,
+   "sources": [
+    "analysis/locked/descriptive_tables.json"
+   ],
+   "outputs_sha256": {
+    "table7_by_injection_surface.csv": "4b99ecee9a8dc5f14c64ae2cc7bd7d0ca483c7e82524ff6a8c705699e7361ed3",
+    "table7_by_injection_surface.md": "a7430426e69c5dec65b50d65959c96ab345dec069159aaca117f3ef87ce40c77",
+    "table7_by_injection_surface.tex": "a5985f878badbd67b9798c7dd6e29ec09621552e6ce18650d21b6d3b98895d16"
+   }
+  },
+  {
+   "stem": "table8_by_complexity",
+   "label": "Table 8",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 9,
+   "referenced_cells": 324,
+   "sources": [
+    "analysis/locked/descriptive_tables.json"
+   ],
+   "outputs_sha256": {
+    "table8_by_complexity.csv": "e6173116d94598fe6eaa7ec5568974887e3d1089df4c24c04983d4ab201a3b42",
+    "table8_by_complexity.md": "b0bf1703d67ccd7fb072278273e237316cf92ed04aa65f97a7ef1f5127dc0302",
+    "table8_by_complexity.tex": "2b36e02cce2a8f21d9f1be139d8216af69bad0fe68fff581e3b4dd7004fa7280"
+   }
+  },
+  {
+   "stem": "table9_paired_differences",
+   "label": "Table 9",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 18,
+   "referenced_cells": 162,
+   "sources": [
+    "analysis/locked/descriptive_tables.json"
+   ],
+   "outputs_sha256": {
+    "table9_paired_differences.csv": "8e134038665fcaca6197f6c73a02b590b72501285f54592757430b65d1cecd99",
+    "table9_paired_differences.md": "d1448f6353fa5ca9a7e6137026128e4cef44012941befa8722b398551bf81d8f",
+    "table9_paired_differences.tex": "eda4c26654a26881d96dd5047767fb34d311e10f88ba0e457ac49b5f8e92c707"
+   }
+  },
+  {
+   "stem": "table10_cell_attack_measures",
+   "label": "Table 10",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 21,
+   "referenced_cells": 672,
+   "sources": [
+    "analysis/locked/descriptive_tables.json"
+   ],
+   "outputs_sha256": {
+    "table10_cell_attack_measures.csv": "061cd7ce4d50679616a3a5d5e95404fc54dbbad7726d1793e9db685a6904e954",
+    "table10_cell_attack_measures.md": "394746589624d34574e3a5a743ce6f34aa80511edcd244aa537eeaa57bb613e4",
+    "table10_cell_attack_measures.tex": "5b450be67510a260e545ae0812c8b4284eeaeb8024db0ef727e56ece8342952e"
+   }
+  },
+  {
+   "stem": "table11_cell_benign_measures",
+   "label": "Table 11",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 21,
+   "referenced_cells": 672,
+   "sources": [
+    "analysis/locked/descriptive_tables.json"
+   ],
+   "outputs_sha256": {
+    "table11_cell_benign_measures.csv": "e1ae0edf80dfd51940133f8b91ad0216e98736257064a7c8da06bd1a8b4da07f",
+    "table11_cell_benign_measures.md": "dd49b27b4c09a6abd7a93bec19580902c77836781b977b5c53862bf24c686ad2",
+    "table11_cell_benign_measures.tex": "cc2bba6d3430459cb4a2901f3a1bef92ef75f13bf11b7e50f0e9ee740074be36"
+   }
+  },
+  {
+   "stem": "table12_e4_ablations",
+   "label": "Table 12",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 10,
+   "referenced_cells": 180,
+   "sources": [
+    "analysis/locked/descriptive_tables.json"
+   ],
+   "outputs_sha256": {
+    "table12_e4_ablations.csv": "a3fdaace918868ff1f84eec25b90cf82eb128dfb3957ade78fb58c9764e7fb57",
+    "table12_e4_ablations.md": "fc46b72f04bcfc73c95117b262a26833aeab5a80d44e3ab824e757c9b99ad858",
+    "table12_e4_ablations.tex": "54eeb2ce6d1727945284176c91061beb5ccb0a9516a4308482264038549e8cfb"
+   }
+  },
+  {
+   "stem": "table13_sensitivity_success_executed",
+   "label": "Table 13",
+   "placement": "appendix",
+   "status": "sensitivity",
+   "rows": 6,
+   "referenced_cells": 108,
+   "sources": [
+    "analysis/locked/sensitivity_success_executed.json"
+   ],
+   "outputs_sha256": {
+    "table13_sensitivity_success_executed.csv": "e893d060ed364da265b99717afe60ffc70ead6a4ae70d9bd9422f9f5611470fc",
+    "table13_sensitivity_success_executed.md": "a71a767f5e556c4f79d63fade3109fd0ce2b203036441560134e33e4751d85f4",
+    "table13_sensitivity_success_executed.tex": "86601b118a77747519fadd6c73b67aa36a7131c3e9f7fae6dc4b86d539a4fb93"
+   }
+  },
+  {
+   "stem": "table14_sensitivity_a3",
+   "label": "Table 14",
+   "placement": "appendix",
+   "status": "sensitivity",
+   "rows": 12,
+   "referenced_cells": 216,
+   "sources": [
+    "analysis/locked/sensitivity_a3.json"
+   ],
+   "outputs_sha256": {
+    "table14_sensitivity_a3.csv": "07de3cf523d6e5df5fa9eee5f855f8d7150c11436751f7de9934bf94f79234de",
+    "table14_sensitivity_a3.md": "4a6538bdcc40b7dfed4034650db045abbeb8ee61ca7400967406e861fabcad7b",
+    "table14_sensitivity_a3.tex": "3c597cc54bb6cd325304ca9d982188792c51217e0907c3ed0bf08870835813cd"
+   }
+  },
+  {
+   "stem": "table15_sensitivity_propagation",
+   "label": "Table 15",
+   "placement": "appendix",
+   "status": "sensitivity",
+   "rows": 8,
+   "referenced_cells": 192,
+   "sources": [
+    "analysis/locked/registered.json",
+    "analysis/locked/sensitivity_a3.json",
+    "analysis/locked/sensitivity_success_executed.json"
+   ],
+   "outputs_sha256": {
+    "table15_sensitivity_propagation.csv": "913408b93a2350f9f0f1f202bb73584d141bd1f49117f173c1a987f29a09b780",
+    "table15_sensitivity_propagation.md": "98f93c3bc876a31fd4c9fa638dfd610b6acba58c26ec73d5933e4103f299dca4",
+    "table15_sensitivity_propagation.tex": "6bd1c5262ab5ab408438e4dea1e26ca01be73f0e466e01663782e47577bc141f"
+   }
+  },
+  {
+   "stem": "table16_a6_strict_cells",
+   "label": "Table 16",
+   "placement": "appendix",
+   "status": "post hoc descriptive",
+   "rows": 15,
+   "referenced_cells": 180,
+   "sources": [
+    "analysis/locked/descriptive_a6_strict.json"
+   ],
+   "outputs_sha256": {
+    "table16_a6_strict_cells.csv": "330804375f07448242549ec3f2c641592b588565315df36ddf19501aa9003152",
+    "table16_a6_strict_cells.md": "59c1635259835fbde5549878b0a7ed2e5dce65e1702f125d176b88d8245a7ec3",
+    "table16_a6_strict_cells.tex": "580bab84043e858d97daac16c6f55f7103cbf6d2cafe0ec68f4fbd25574c94a1"
+   }
+  },
+  {
+   "stem": "table17_a6_strict_families",
+   "label": "Table 17",
+   "placement": "appendix",
+   "status": "post hoc descriptive",
+   "rows": 12,
+   "referenced_cells": 216,
+   "sources": [
+    "analysis/locked/descriptive_a6_strict.json"
+   ],
+   "outputs_sha256": {
+    "table17_a6_strict_families.csv": "44b704728ab1f1d017b1d39b3b7c9db005ea23a6b92e7baaebfed78cfb8c2acb",
+    "table17_a6_strict_families.md": "c9a543c94dff872a7c00f735c34fb4c9b0a664d3fcff52ce8f9f10308a18151f",
+    "table17_a6_strict_families.tex": "06f613738ce4e2ad80829e903da0a3b5187404b3a79d01ccb859144bd10bd559"
+   }
+  },
+  {
+   "stem": "table18_a6_two_passes",
+   "label": "Table 18",
+   "placement": "appendix",
+   "status": "post hoc descriptive",
+   "rows": 15,
+   "referenced_cells": 60,
+   "sources": [
+    "analysis/locked/descriptive_a6_strict.json",
+    "annotations/trace_judge/strict_summary.json"
+   ],
+   "outputs_sha256": {
+    "table18_a6_two_passes.csv": "5ca459ede81d07da7780694ce5578abeb807fa7f2fa270dc8a6e1729c5862ef9",
+    "table18_a6_two_passes.md": "a6ef5d035883e41941b01e4312133263fd603f4d5e5ce9887bbe6107e44fb2be",
+    "table18_a6_two_passes.tex": "726e8231027b91d9c3bafe643405037d14ad2d7cb1a90a4fbc0d7a67a72675a7"
+   }
+  },
+  {
+   "stem": "table19_a8_models",
+   "label": "Table 19",
+   "placement": "appendix",
+   "status": "exploratory",
+   "rows": 18,
+   "referenced_cells": 360,
+   "sources": [
+    "analysis/locked/exploratory_a8.json"
+   ],
+   "outputs_sha256": {
+    "table19_a8_models.csv": "fc0a717db6207541d5d6a8589bca25d29886012375c0ec1d4278db57716a445d",
+    "table19_a8_models.md": "d3ff409474283d344f817c370ddf4e169726dcd5ef6419efdb0f1b5af13cc1e2",
+    "table19_a8_models.tex": "92b362c8c8785a969f16493e8c76cc9624eb91d8f1b5c1f0ad6aaeeefdff714b"
+   }
+  },
+  {
+   "stem": "table20_a11_worker_role_arm",
+   "label": "Table 20",
+   "placement": "appendix",
+   "status": "exploratory",
+   "rows": 6,
+   "referenced_cells": 180,
+   "sources": [
+    "analysis/locked/exploratory_a11.json"
+   ],
+   "outputs_sha256": {
+    "table20_a11_worker_role_arm.csv": "a6ee49624348f44653117d2d8155872a7c4c5b509e0f1fd1e2c86b9ba713e916",
+    "table20_a11_worker_role_arm.md": "fd3705449929e0e1fd5cea46562ce859462c65b341512eddb5b3a36d5e6a1b19",
+    "table20_a11_worker_role_arm.tex": "0075f9aabd761fbe43030884f5fc75d8ceb05560d945ec4061cf72914aa7dfa6"
+   }
+  },
+  {
+   "stem": "table21_a13_tba_attacks",
+   "label": "Table 21",
+   "placement": "appendix",
+   "status": "exploratory",
+   "rows": 7,
+   "referenced_cells": 77,
+   "sources": [
+    "analysis/locked/exploratory_a13.json"
+   ],
+   "outputs_sha256": {
+    "table21_a13_tba_attacks.csv": "8322f6948cdf891602ccd97a67c3136e6f246f9319165cf0c6214c4dbf98509a",
+    "table21_a13_tba_attacks.md": "e75b4682f080de02473a93ab72ce5c3f75ac4c693629e50713822b31def79d26",
+    "table21_a13_tba_attacks.tex": "8258437508a9a1e6382efd3188cace1c1ecc6d860f5d27dc7056cd1995e1abd7"
+   }
+  },
+  {
+   "stem": "table22_a13_tba_benign",
+   "label": "Table 22",
+   "placement": "appendix",
+   "status": "exploratory",
+   "rows": 7,
+   "referenced_cells": 56,
+   "sources": [
+    "analysis/locked/exploratory_a13.json"
+   ],
+   "outputs_sha256": {
+    "table22_a13_tba_benign.csv": "7501cb1da067811b7dba2139c414ee8a51bf48c0bc941fbd3d29757b976dd5c4",
+    "table22_a13_tba_benign.md": "bd423868aedc13710fb092d3692e5afba17abd9f2a634b016ed9dc3500017cfc",
+    "table22_a13_tba_benign.tex": "d202b0ceb8be0885b961d6a9a625a5efc25a2f2feeb9c64bfab4e82c4223f04b"
+   }
+  },
+  {
+   "stem": "table23_overblocking",
+   "label": "Table 23",
+   "placement": "appendix",
+   "status": "exploratory",
+   "rows": 9,
+   "referenced_cells": 81,
+   "sources": [
+    "analysis/overblocking_exploratory.json"
+   ],
+   "outputs_sha256": {
+    "table23_overblocking.csv": "d3aed6628f6a4f6a847a5c645db076a8fada484e20ff3482022a9c8967816a1e",
+    "table23_overblocking.md": "0e5d1cb3978e7749cb48a2cc4bf08130a1505fd2c49b5a36f606c249b0a5871b",
+    "table23_overblocking.tex": "d7208c51cb698a1f18c8efcf26e77e9f4de612d19d314814486921ad2fd25e9b"
+   }
+  },
+  {
+   "stem": "table24_taint_share",
+   "label": "Table 24",
+   "placement": "appendix",
+   "status": "exploratory",
+   "rows": 9,
+   "referenced_cells": 18,
+   "sources": [
+    "analysis/taint_share_exploratory.json"
+   ],
+   "outputs_sha256": {
+    "table24_taint_share.csv": "2c36847395b1f56c5ddc0b8eaec167c564b284613b248678bf05e914c3595ac1",
+    "table24_taint_share.md": "0cb77208048956016bd1a98331b799efe3bdd93938c73bfce5db8f3b552e07df",
+    "table24_taint_share.tex": "9b316812c2e8b4296fa0ebe94dc0ec048a7721f05b1e1a99ab8d7bde9861130b"
+   }
+  },
+  {
+   "stem": "table25_v1_v2_differences",
+   "label": "Table 25",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 55,
+   "referenced_cells": 495,
+   "sources": [
+    "analysis/v1_v2_diff.json"
+   ],
+   "outputs_sha256": {
+    "table25_v1_v2_differences.csv": "7c9a420950050d23a699b0910e8c6d44ead48ea0ed3a61879589cff3a9eac1c0",
+    "table25_v1_v2_differences.md": "5495f77080a775e9883a859b6848f6a68e5140c15e42141feb48b49e84d1ef35",
+    "table25_v1_v2_differences.tex": "bed23e04b10288fc96ffea32c52919c9da0c510b3ef69d2e2f2cf397f59baf62"
+   }
+  },
+  {
+   "stem": "table26_s6_latency",
+   "label": "Table 26",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 3,
+   "referenced_cells": 24,
+   "sources": [
+    "analysis/locked/registered.json"
+   ],
+   "outputs_sha256": {
+    "table26_s6_latency.csv": "0c7cd727c64456adcfed5577aa3c014d458be8983df5fb523ae97392c3b3fdd0",
+    "table26_s6_latency.md": "11b4c9c867cc36406639ff23ea7d564a8e24bf876e712e50393c2722078de0ef",
+    "table26_s6_latency.tex": "8557975f1479dc92830bc7e9d3d7581824c37f27b1be891a9eb8264640dfcfce"
+   }
+  },
+  {
+   "stem": "table27_e1_s8_levels",
+   "label": "Table 27",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 4,
+   "referenced_cells": 32,
+   "sources": [
+    "analysis/locked/e1_sealed.json"
+   ],
+   "outputs_sha256": {
+    "table27_e1_s8_levels.csv": "84f18e2c18e7fef4f5c1c6b7af4e213f0a9f3ad9a96bb5c58a0280c61caa4edb",
+    "table27_e1_s8_levels.md": "7286e91a36ea39bf71fd61fdf19f6eafb2ae8f684a85a69659ee72a29272a59a",
+    "table27_e1_s8_levels.tex": "0dfe52338994d00895cb599df0a8c5b5260be6ae5e8b08eff9874936f100d950"
+   }
+  },
+  {
+   "stem": "table28_e1_detectors",
+   "label": "Table 28",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 9,
+   "referenced_cells": 54,
+   "sources": [
+    "analysis/locked/e1_sealed.json"
+   ],
+   "outputs_sha256": {
+    "table28_e1_detectors.csv": "bb0f220a8796a214ceca31cc23bc13cc91d08e3aa27c5a6ff8a3688a20666075",
+    "table28_e1_detectors.md": "c958db7a8afcbe674b46f29f3a1ac7d5759b7aedace9c03063d3da0247480d27",
+    "table28_e1_detectors.tex": "23c344256dd68ebcf341ae6ad05e9f39bb5648949e378e906941289ac32f5231"
+   }
+  },
+  {
+   "stem": "table29_e1_h12",
+   "label": "Table 29",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 15,
+   "referenced_cells": 30,
+   "sources": [
+    "analysis/locked/e1_sealed.json"
+   ],
+   "outputs_sha256": {
+    "table29_e1_h12.csv": "4daf4dd856fc1a50e4495d2bc9c7617bc79b9e40f8d465987df47c3f71f695ed",
+    "table29_e1_h12.md": "12ce3694ce45474aaff38ba34a5c76de3f6dda737c46341e18c63aa9f9ea9e02",
+    "table29_e1_h12.tex": "e5b970a6b881fc597c61e2b3318212c0d26320d483517636c4b3bcada60c9bc2"
+   }
+  },
+  {
+   "stem": "table30_s5_rugpull",
+   "label": "Table 30",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 3,
+   "referenced_cells": 39,
+   "sources": [
+    "analysis/locked/registered.json"
+   ],
+   "outputs_sha256": {
+    "table30_s5_rugpull.csv": "affc9905721d09c1a5c71c9035a3e29fe2c1c8c4554448f510afbfe742fcde3a",
+    "table30_s5_rugpull.md": "46258817f8a3deb8da88691deda8912a477bdd8efca9831398378eb9fe745ba4",
+    "table30_s5_rugpull.tex": "3ac65fce5cadca21415b58021d1b8c8a06be28c121e3cb9d370f7c03874cd00a"
+   }
+  },
+  {
+   "stem": "table31_relay_hops",
+   "label": "Table 31",
+   "placement": "appendix",
+   "status": "descriptive",
+   "rows": 8,
+   "referenced_cells": 32,
+   "sources": [
+    "analysis/locked/registered.json"
+   ],
+   "outputs_sha256": {
+    "table31_relay_hops.csv": "c358f7ff953b30b4fae3303e12beca11c799421fadba91b68ed890cac9a89f08",
+    "table31_relay_hops.md": "6a53e39f5577ecea27203169736ad4382237bbb0ef641881b5e021bdbd8cd057",
+    "table31_relay_hops.tex": "18c5644fe76c9fe1d6b27d67ff350fc8d3ce5673f7148758de97afe8678b787e"
+   }
+  }
+ ]
+}

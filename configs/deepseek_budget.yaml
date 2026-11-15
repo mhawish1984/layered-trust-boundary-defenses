@@ -1,0 +1,4 @@
+# Owner cap, amendment A8 (chat, 2026-11-06): 7 USD in total for all DeepSeek use. Enforced by the ledger before every call.
+total_cap_usd: 7
+lines:
+  deepseek: 7

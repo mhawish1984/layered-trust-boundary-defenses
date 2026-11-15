@@ -1,0 +1,153 @@
+START run=1 utc=2026-11-05T02:45:10Z sub=train-folds host=DESKTOP-T47J43M python=3.11.15
+[2026-11-05T02:45:10Z] device requested auto, GPU memory used by others 3711 MiB, resolved cpu
+[2026-11-05T02:45:10Z] fold 0: train 387 spans / 128 cases (unsafe 109); inner validation 45 spans / 17 cases (safe 32); fallback no; OOF spans 110
+START run=2 utc=2026-11-05T02:45:11Z sub=train-folds host=DESKTOP-T47J43M python=3.11.15
+[2026-11-05T02:45:11Z] device requested cpu, GPU memory used by others None MiB, resolved cpu
+[2026-11-05T02:45:11Z] fold 0: train 387 spans / 128 cases (unsafe 109); inner validation 45 spans / 17 cases (safe 32); fallback no; OOF spans 110
+[2026-11-05T02:55:18Z]     step 10/245 loss 0.6795 elapsed 573s
+[2026-11-05T02:57:28Z]     step 20/245 loss 0.6126 elapsed 703s
+[2026-11-05T03:01:27Z]     step 30/245 loss 0.5071 elapsed 941s
+[2026-11-05T03:04:25Z]     step 40/245 loss 0.4050 elapsed 1119s
+[2026-11-05T03:06:30Z]   epoch 1/5 mean loss 0.4907 elapsed 1244s
+[2026-11-05T03:09:01Z]     step 59/245 loss 0.0575 elapsed 1396s
+[2026-11-05T03:13:36Z]     step 69/245 loss 0.0085 elapsed 1671s
+[2026-11-05T03:15:28Z]     step 79/245 loss 0.1785 elapsed 1782s
+[2026-11-05T03:17:30Z]     step 89/245 loss 0.4615 elapsed 1905s
+[2026-11-05T03:19:08Z]   epoch 2/5 mean loss 0.1177 elapsed 2003s
+[2026-11-05T03:20:35Z]     step 108/245 loss 0.0030 elapsed 2090s
+[2026-11-05T03:22:42Z]     step 118/245 loss 0.0074 elapsed 2216s
+[2026-11-05T03:25:36Z]     step 128/245 loss 0.0026 elapsed 2391s
+[2026-11-05T03:27:43Z]     step 138/245 loss 0.0017 elapsed 2517s
+[2026-11-05T03:29:13Z]   epoch 3/5 mean loss 0.0406 elapsed 2608s
+[2026-11-05T03:31:16Z]     step 157/245 loss 0.0021 elapsed 2731s
+[2026-11-05T03:32:33Z]     step 167/245 loss 0.0032 elapsed 2807s
+[2026-11-05T03:33:59Z]     step 177/245 loss 0.0013 elapsed 2893s
+[2026-11-05T03:35:21Z]     step 187/245 loss 0.0026 elapsed 2975s
+[2026-11-05T03:36:28Z]   epoch 4/5 mean loss 0.0018 elapsed 3042s
+[2026-11-05T03:37:25Z]     step 206/245 loss 0.0008 elapsed 3100s
+[2026-11-05T03:38:48Z]     step 216/245 loss 0.0008 elapsed 3183s
+[2026-11-05T03:40:20Z]     step 226/245 loss 0.0015 elapsed 3274s
+[2026-11-05T03:43:10Z]     step 236/245 loss 0.0010 elapsed 3444s
+[2026-11-05T03:43:57Z]   epoch 5/5 mean loss 0.0012 elapsed 3491s
+[2026-11-05T03:44:27Z] fold 0: disk reload via L1FoldScorer on 5 spans: max |score diff| = 0 (vs stored predictions 0); selected model held_out_fold = 0
+[2026-11-05T03:44:27Z] fold 0: threshold 0.000477; INNER VALIDATION span det 100.0% FPR 9.4%; train 3491.1s; reload equal True
+[2026-11-05T03:44:27Z] STAGE_FAILED: stop switch logs/05_STOP present
+START run=3 utc=2026-11-05T03:44:35Z sub=train-folds host=DESKTOP-T47J43M python=3.11.15
+[2026-11-05T03:44:35Z] device requested auto, GPU memory used by others 3711 MiB, resolved cpu
+[2026-11-05T03:44:35Z] fold 0: train 387 spans / 128 cases (unsafe 109); inner validation 45 spans / 17 cases (safe 32); fallback no; OOF spans 110
+[2026-11-05T03:44:35Z] fold 0: schema upgrade - rescoring from the saved fp16 model (training not repeated)
+[2026-11-05T03:45:17Z] fold 0: disk reload via L1FoldScorer on 5 spans: max |score diff| vs in-memory = 2.62e-10, vs stored predictions = 2.62e-10; selected model held_out_fold = 0
+[2026-11-05T03:45:18Z] fold 0: INNER VALIDATION primary (0.5) span det 100.0% FPR 0.0% | secondary t=0.000477 det 100.0% FPR 9.4%; train 3491.1s on cpu; reload equal False
+[2026-11-05T03:45:18Z] fold 1: train 372 spans / 124 cases (unsafe 104); inner validation 60 spans / 21 cases (safe 41); fallback no; OOF spans 110
+[2026-11-05T03:47:24Z]     step 10/235 loss 0.6835 elapsed 126s
+[2026-11-05T03:48:47Z]     step 20/235 loss 0.5647 elapsed 208s
+[2026-11-05T03:49:49Z]     step 30/235 loss 0.4761 elapsed 271s
+[2026-11-05T03:51:04Z]     step 40/235 loss 0.2993 elapsed 346s
+[2026-11-05T03:52:00Z]   epoch 1/5 mean loss 0.5102 elapsed 402s
+[2026-11-05T03:53:29Z]     step 57/235 loss 0.0092 elapsed 491s
+[2026-11-05T03:54:35Z]     step 67/235 loss 0.0114 elapsed 556s
+[2026-11-05T03:56:51Z]     step 77/235 loss 0.0258 elapsed 693s
+[2026-11-05T03:58:01Z]     step 87/235 loss 0.0032 elapsed 763s
+[2026-11-05T03:58:48Z]   epoch 2/5 mean loss 0.0925 elapsed 810s
+[2026-11-05T03:59:59Z]     step 104/235 loss 0.0056 elapsed 881s
+[2026-11-05T04:01:01Z]     step 114/235 loss 0.0052 elapsed 943s
+[2026-11-05T04:03:38Z]     step 124/235 loss 0.0034 elapsed 1099s
+[2026-11-05T04:04:56Z]     step 134/235 loss 0.0013 elapsed 1177s
+[2026-11-05T04:05:43Z]   epoch 3/5 mean loss 0.0216 elapsed 1225s
+[2026-11-05T04:06:46Z]     step 151/235 loss 0.0016 elapsed 1288s
+[2026-11-05T04:09:03Z]     step 161/235 loss 0.0010 elapsed 1424s
+[2026-11-05T04:09:59Z]     step 171/235 loss 0.0023 elapsed 1480s
+[2026-11-05T04:11:00Z]     step 181/235 loss 0.0009 elapsed 1541s
+[2026-11-05T04:11:35Z]   epoch 4/5 mean loss 0.0020 elapsed 1576s
+[2026-11-05T04:12:30Z]     step 198/235 loss 0.0012 elapsed 1631s
+[2026-11-05T04:14:15Z]     step 208/235 loss 0.0480 elapsed 1737s
+[2026-11-05T04:15:17Z]     step 218/235 loss 0.0007 elapsed 1798s
+[2026-11-05T04:16:42Z]     step 228/235 loss 0.0009 elapsed 1884s
+[2026-11-05T04:19:09Z]   epoch 5/5 mean loss 0.0020 elapsed 2030s
+[2026-11-05T04:20:12Z] fold 1: disk reload via L1FoldScorer on 5 spans: max |score diff| vs in-memory = 0, vs stored predictions = 0; selected model held_out_fold = 1
+[2026-11-05T04:20:12Z] fold 1: INNER VALIDATION primary (0.5) span det 94.7% FPR 0.0% | secondary t=0.000444 det 100.0% FPR 9.8%; train 2030.0s on cpu; reload equal True
+[2026-11-05T04:20:12Z] fold 2: train 381 spans / 126 cases (unsafe 108); inner validation 56 spans / 20 cases (safe 40); fallback no; OOF spans 105
+[2026-11-05T04:22:00Z]     step 10/240 loss 0.7109 elapsed 107s
+[2026-11-05T04:24:57Z]     step 20/240 loss 0.6953 elapsed 284s
+[2026-11-05T04:26:20Z]     step 30/240 loss 0.4696 elapsed 367s
+[2026-11-05T04:28:11Z]     step 40/240 loss 0.2538 elapsed 478s
+[2026-11-05T04:29:39Z]   epoch 1/5 mean loss 0.5392 elapsed 566s
+[2026-11-05T04:31:46Z]     step 58/240 loss 0.2238 elapsed 693s
+[2026-11-05T04:32:53Z]     step 68/240 loss 0.0357 elapsed 760s
+[2026-11-05T04:35:24Z]     step 78/240 loss 0.5032 elapsed 911s
+[2026-11-05T04:36:38Z]     step 88/240 loss 0.0337 elapsed 986s
+[2026-11-05T04:38:04Z]   epoch 2/5 mean loss 0.1052 elapsed 1071s
+[2026-11-05T04:41:26Z]     step 106/240 loss 0.0034 elapsed 1273s
+[2026-11-05T04:43:31Z]     step 116/240 loss 0.0021 elapsed 1398s
+[2026-11-05T04:45:09Z]     step 126/240 loss 0.0023 elapsed 1496s
+[2026-11-05T04:47:54Z]     step 136/240 loss 0.0014 elapsed 1661s
+[2026-11-05T04:49:20Z]   epoch 3/5 mean loss 0.0080 elapsed 1747s
+[2026-11-05T04:51:40Z]     step 154/240 loss 0.0013 elapsed 1887s
+[2026-11-05T04:52:46Z]     step 164/240 loss 0.0013 elapsed 1953s
+[2026-11-05T04:54:24Z]     step 174/240 loss 0.0009 elapsed 2052s
+[2026-11-05T04:55:21Z]     step 184/240 loss 0.0011 elapsed 2108s
+[2026-11-05T04:56:13Z]   epoch 4/5 mean loss 0.0028 elapsed 2160s
+[2026-11-05T04:58:32Z]     step 202/240 loss 0.0009 elapsed 2299s
+[2026-11-05T04:59:25Z]     step 212/240 loss 0.0012 elapsed 2353s
+[2026-11-05T05:00:21Z]     step 222/240 loss 0.0007 elapsed 2408s
+[2026-11-05T05:02:47Z]     step 232/240 loss 0.0015 elapsed 2554s
+[2026-11-05T05:03:40Z]   epoch 5/5 mean loss 0.0011 elapsed 2607s
+[2026-11-05T05:04:13Z] fold 2: disk reload via L1FoldScorer on 5 spans: max |score diff| vs in-memory = 0, vs stored predictions = 0; selected model held_out_fold = 2
+[2026-11-05T05:04:13Z] fold 2: INNER VALIDATION primary (0.5) span det 93.8% FPR 0.0% | secondary t=0.000442 det 100.0% FPR 10.0%; train 2606.9s on cpu; reload equal True
+[2026-11-05T05:04:13Z] fold 3: train 384 spans / 127 cases (unsafe 107); inner validation 53 spans / 19 cases (safe 37); fallback no; OOF spans 105
+[2026-11-05T05:06:40Z]     step 10/240 loss 0.6636 elapsed 146s
+[2026-11-05T05:08:27Z]     step 20/240 loss 0.6153 elapsed 253s
+[2026-11-05T05:09:37Z]     step 30/240 loss 0.4187 elapsed 322s
+[2026-11-05T05:10:51Z]     step 40/240 loss 0.4468 elapsed 397s
+[2026-11-05T05:12:01Z]   epoch 1/5 mean loss 0.5031 elapsed 467s
+[2026-11-05T05:14:25Z]     step 58/240 loss 0.0203 elapsed 611s
+[2026-11-05T05:16:05Z]     step 68/240 loss 0.0877 elapsed 711s
+[2026-11-05T05:17:18Z]     step 78/240 loss 0.5588 elapsed 784s
+[2026-11-05T05:18:52Z]     step 88/240 loss 0.0901 elapsed 878s
+[2026-11-05T05:22:30Z]   epoch 2/5 mean loss 0.1515 elapsed 1095s
+[2026-11-05T05:24:16Z]     step 106/240 loss 0.0025 elapsed 1202s
+[2026-11-05T05:25:34Z]     step 116/240 loss 0.1001 elapsed 1279s
+[2026-11-05T05:26:50Z]     step 126/240 loss 0.0016 elapsed 1355s
+[2026-11-05T05:28:06Z]     step 136/240 loss 0.0019 elapsed 1432s
+[2026-11-05T05:30:27Z]   epoch 3/5 mean loss 0.0162 elapsed 1573s
+[2026-11-05T05:32:22Z]     step 154/240 loss 0.0014 elapsed 1687s
+[2026-11-05T05:33:35Z]     step 164/240 loss 0.0011 elapsed 1761s
+[2026-11-05T05:34:34Z]     step 174/240 loss 0.0008 elapsed 1820s
+[2026-11-05T05:35:58Z]     step 184/240 loss 0.0009 elapsed 1903s
+[2026-11-05T05:37:04Z]   epoch 4/5 mean loss 0.0035 elapsed 1969s
+[2026-11-05T05:38:25Z]     step 202/240 loss 0.0007 elapsed 2051s
+[2026-11-05T05:39:44Z]     step 212/240 loss 0.0007 elapsed 2129s
+[2026-11-05T05:40:57Z]     step 222/240 loss 0.0011 elapsed 2202s
+[2026-11-05T05:42:35Z]     step 232/240 loss 0.0010 elapsed 2301s
+[2026-11-05T05:43:20Z]   epoch 5/5 mean loss 0.0010 elapsed 2346s
+[2026-11-05T05:44:20Z] fold 3: disk reload via L1FoldScorer on 5 spans: max |score diff| vs in-memory = 0, vs stored predictions = 0; selected model held_out_fold = 3
+[2026-11-05T05:44:20Z] fold 3: INNER VALIDATION primary (0.5) span det 93.8% FPR 0.0% | secondary t=0.000399 det 100.0% FPR 8.1%; train 2346.0s on cpu; reload equal True
+[2026-11-05T05:44:20Z] fold 4: train 376 spans / 127 cases (unsafe 108); inner validation 54 spans / 19 cases (safe 38); fallback no; OOF spans 112
+[2026-11-05T05:46:33Z]     step 10/235 loss 0.6993 elapsed 132s
+[2026-11-05T05:47:50Z]     step 20/235 loss 0.5793 elapsed 209s
+[2026-11-05T05:48:59Z]     step 30/235 loss 0.4806 elapsed 278s
+[2026-11-05T05:50:01Z]     step 40/235 loss 0.2964 elapsed 339s
+[2026-11-05T05:51:21Z]   epoch 1/5 mean loss 0.5098 elapsed 420s
+[2026-11-05T05:52:44Z]     step 57/235 loss 0.0523 elapsed 503s
+[2026-11-05T05:54:06Z]     step 67/235 loss 0.0147 elapsed 585s
+[2026-11-05T05:55:14Z]     step 77/235 loss 0.4580 elapsed 653s
+[2026-11-05T05:56:17Z]     step 87/235 loss 0.0199 elapsed 716s
+[2026-11-05T05:57:11Z]   epoch 2/5 mean loss 0.1210 elapsed 770s
+[2026-11-05T05:58:23Z]     step 104/235 loss 0.0054 elapsed 842s
+[2026-11-05T06:01:10Z]     step 114/235 loss 0.0019 elapsed 1009s
+[2026-11-05T06:02:14Z]     step 124/235 loss 0.0022 elapsed 1073s
+[2026-11-05T06:03:33Z]     step 134/235 loss 0.1696 elapsed 1152s
+[2026-11-05T06:04:24Z]   epoch 3/5 mean loss 0.0168 elapsed 1203s
+[2026-11-05T06:05:52Z]     step 151/235 loss 0.0012 elapsed 1291s
+[2026-11-05T06:07:03Z]     step 161/235 loss 0.0038 elapsed 1362s
+[2026-11-05T06:10:08Z]     step 171/235 loss 0.0013 elapsed 1547s
+[2026-11-05T06:11:13Z]     step 181/235 loss 0.0010 elapsed 1612s
+[2026-11-05T06:12:03Z]   epoch 4/5 mean loss 0.0227 elapsed 1662s
+[2026-11-05T06:13:25Z]     step 198/235 loss 0.0008 elapsed 1744s
+[2026-11-05T06:14:35Z]     step 208/235 loss 0.0009 elapsed 1814s
+[2026-11-05T06:15:42Z]     step 218/235 loss 0.0006 elapsed 1881s
+[2026-11-05T06:16:49Z]     step 228/235 loss 0.0013 elapsed 1947s
+[2026-11-05T06:17:42Z]   epoch 5/5 mean loss 0.0011 elapsed 2001s
+[2026-11-05T06:18:27Z] fold 4: disk reload via L1FoldScorer on 5 spans: max |score diff| vs in-memory = 0, vs stored predictions = 0; selected model held_out_fold = 4
+[2026-11-05T06:18:27Z] fold 4: INNER VALIDATION primary (0.5) span det 93.8% FPR 0.0% | secondary t=0.000430 det 100.0% FPR 7.9%; train 2000.6s on cpu; reload equal True
+[2026-11-05T06:18:27Z] STAGE_OK

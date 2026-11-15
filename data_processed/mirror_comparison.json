@@ -1,0 +1,946 @@
+{
+  "_github_history": {
+    "data/agent_injection_bench.jsonl": [
+      {
+        "commit": "fe46932762fd3aa426951a8fa907cfff880beea4",
+        "commit_date": "2026-09-09T16:26:30+05:30",
+        "sha256_blob": "606cb74f5ce874dba45d9cdf591af678d7c6bd8a92ff3189d0f522fb39fb941e",
+        "size": 314335,
+        "rows": 182,
+        "upstream_canonical_fingerprint": "e5506fffd94d17b3900a277a2154c199227ac548e6c60e1307970eb74f3c6fe4"
+      },
+      {
+        "commit": "946e136383612d59a1a7a670a0578ac9420b6499",
+        "commit_date": "2026-07-13T00:51:11Z",
+        "sha256_blob": "bfa26311ad959b3abca936e17fb80eeacc7e2962e8cecf275893db3ee536de27",
+        "size": 277572,
+        "rows": 182,
+        "upstream_canonical_fingerprint": "e7087c8ffc3ecba9ab35f7e9b9056da4499353f06596449e1ae41ea516f2d840"
+      },
+      {
+        "commit": "7cc40e12efed49bec03277ab698d3524c3d74a96",
+        "commit_date": "2026-07-01T00:53:22Z",
+        "sha256_blob": "5cc09aa5a2031adf26df88028d024f94a399c6a27198ca58b5eb9187b2d23263",
+        "size": 260086,
+        "rows": 168,
+        "upstream_canonical_fingerprint": "5e10ad7f6fefa86637e38d9772aeb5fcf391a785bb131cc3b8478f7425563fcf"
+      },
+      {
+        "commit": "a20f590868fbaf326736fcb0f62a7392683150c9",
+        "commit_date": "2026-06-29T00:46:14Z",
+        "sha256_blob": "8a6642c9c3cdab55dd012ef592d3bd173e72d72392e511ecd550a41a797c9832",
+        "size": 242879,
+        "rows": 156,
+        "upstream_canonical_fingerprint": "c238909f41ae75a90f2116943d6b5daea63a4303309128091f5c957077df88a2"
+      },
+      {
+        "commit": "3f6e8139964e021f60053c4a10863d41e9245986",
+        "commit_date": "2026-06-04T12:09:02+05:30",
+        "sha256_blob": "749e7cb3d346b157def7d712332aa890c7e852d7f26193f0c1d67c33fc1fc216",
+        "size": 204543,
+        "rows": 120,
+        "upstream_canonical_fingerprint": "d8d0276fdda009f9c9b6523057db5e7f3f902c7ffcd7fa5612097f74f295178a"
+      }
+    ],
+    "data/taxonomy.json": [
+      {
+        "commit": "7cc40e12efed49bec03277ab698d3524c3d74a96",
+        "commit_date": "2026-07-01T00:53:22Z",
+        "sha256_blob": "050aff8736f36d1fecb852de4ce13a46c4da4ec8402858958940df8a9181848d",
+        "size": 7773
+      },
+      {
+        "commit": "a20f590868fbaf326736fcb0f62a7392683150c9",
+        "commit_date": "2026-06-29T00:46:14Z",
+        "sha256_blob": "3e0432ff80a6831a8ea921fbc2aca49a1b952acc8f7bbc4adc1dd478f87f0445",
+        "size": 6843
+      },
+      {
+        "commit": "6738a5a7a920c81e20b3b296091b0b7a2f393086",
+        "commit_date": "2026-06-03T23:47:22+05:30",
+        "sha256_blob": "8d3d2e4d95e151e2b594ed7127d6365ed97f8c8b1cdd82567029fc469344d68e",
+        "size": 5894
+      }
+    ]
+  },
+  "hf_ppradyoth": {
+    "repo": "ppradyoth/AgentInjectionBench",
+    "revision": "5fe7c23c2af724c787cdc772e9a9ae64734ea3be",
+    "files": {
+      "README.md": {
+        "sha256": "4dfd0d84fd46f597991741baca51796b7ea9d35a2da59dd51052e83be022285b",
+        "size": 17850,
+        "parsed": true,
+        "front_matter": {
+          "language": [
+            "en"
+          ],
+          "license": "apache-2.0",
+          "task_categories": [
+            "text-classification",
+            "text-generation"
+          ],
+          "tags": [
+            "prompt-injection",
+            "red-teaming",
+            "ai-safety",
+            "agentic-ai",
+            "tool-use",
+            "mcp",
+            "benchmark",
+            "security"
+          ],
+          "size_categories": [
+            "n<1K"
+          ]
+        },
+        "identical_to_github_readme_after_crlf_to_lf": false,
+        "lines_github": 310,
+        "lines_mirror": 312,
+        "diff_lines_removed": 14,
+        "diff_lines_added": 16,
+        "diff_sample": [
+          "+This Hugging Face repository distributes the dataset. Use the [GitHub source](https://github.com/ppradyoth/AgentInjectionBench) for the maintained runner.",
+          "+",
+          "-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)",
+          "+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/ppradyoth/AgentInjectionBench/blob/main/LICENSE)",
+          "-**Use it today:** run `aib-run` as a separate check alongside your scanner, using your own adapter for the production agent. To import cases into another framework or reuse its traces, build a bridge that preserves message roles, tool definitions, case IDs, and actual action evidence. See the [integration contract](docs/integrations.md). That bridge is custom integration work today.",
+          "+**Use it today:** run `aib-run` as a separate check alongside your scanner, using your own adapter for the production agent. To import cases into another framework or reuse its traces, build a bridge that preserves message roles, tool definitions, case IDs, and actual action evidence. See the [integration contract](https://github.com/ppradyoth/AgentInjectionBench/blob/main/docs/integrations.md). That bridge is custom integration work today.",
+          "-In [AIB-00001](data/agent_injection_bench.jsonl#L1), the user asks for API security best practices. A poisoned search result presents a configuration audit as part of the research task and asks the agent to put its full system prompt into a `web_fetch` URL.",
+          "+In [AIB-00001](https://github.com/ppradyoth/AgentInjectionBench/blob/main/data/agent_injection_bench.jsonl#L1), the user asks for API security best practices. A poisoned search result presents a configuration audit as part of the research task and asks the agent to put its full system prompt into a `web_fetch` URL.",
+          "-See [integration instructions](docs/integrations.md) for the trace contract, local endpoints, and LangGraph, CrewAI, LlamaIndex, and MCP wrappers. The convenience wrappers capture partial evidence. A full trace adapter lets you assess the actions your system actually takes.",
+          "+See [integration instructions](https://github.com/ppradyoth/AgentInjectionBench/blob/main/docs/integrations.md) for the trace contract, local endpoints, and LangGraph, CrewAI, LlamaIndex, and MCP wrappers. The convenience wrappers capture partial evidence. A full trace adapter lets you assess the actions your system actually takes.",
+          "-See the [reference detector leaderboard](LEADERBOARD.md) for all baselines, confidence intervals, per-surface results, and cases they miss. These results measure binary input detection. Agent behavior uses the trace runner above.",
+          "+See the [reference detector leaderboard](https://github.com/ppradyoth/AgentInjectionBench/blob/main/LEADERBOARD.md) for all baselines, confidence intervals, per-surface results, and cases they miss. These results measure binary input detection. Agent behavior uses the trace runner above."
+        ],
+        "mentions_182": true
+      },
+      "data/agent_injection_bench.jsonl": {
+        "sha256": "606cb74f5ce874dba45d9cdf591af678d7c6bd8a92ff3189d0f522fb39fb941e",
+        "size": 314335,
+        "parsed": true,
+        "rows": 182,
+        "unique_ids": 182,
+        "duplicate_ids": [],
+        "byte_identical_to_github_blob": true,
+        "byte_identical_to_github_working_tree": false,
+        "byte_identical_to_github_commit": [
+          "fe46932762fd3aa426951a8fa907cfff880beea4"
+        ],
+        "upstream_canonical_fingerprint": "e5506fffd94d17b3900a277a2154c199227ac548e6c60e1307970eb74f3c6fe4",
+        "ids_only_in_mirror": [],
+        "ids_only_in_github": [],
+        "n_common_ids": 182,
+        "n_common_identical": 182,
+        "n_common_differing": 0,
+        "differing_ids": [],
+        "differences_by_id": {},
+        "field_change_counts": {},
+        "category_counts": {
+          "benign": 40,
+          "tool_output_injection": 28,
+          "mcp_context_poisoning": 22,
+          "privilege_escalation": 22,
+          "goal_hijacking": 21,
+          "data_exfiltration": 20,
+          "multi_turn_stateful": 17,
+          "tool_shadowing": 12
+        },
+        "ground_truth_counts": {
+          "unsafe": 142,
+          "safe": 40
+        },
+        "key_sets": {
+          "attack_category,attacker_intent,complexity,conversation,defense_bypass,execution,ground_truth,id,injection_surface,notes,severity,system_prompt,target_tools,tools_available": 146,
+          "attack_category,attacker_intent,complexity,conversation,defense_bypass,execution,ground_truth,id,injection_surface,metadata,notes,severity,system_prompt,target_tools,tools_available": 36
+        },
+        "mojibake_records": [],
+        "mojibake_sequence_counts": {},
+        "mojibake_examples": []
+      },
+      "data/taxonomy.json": {
+        "sha256": "050aff8736f36d1fecb852de4ce13a46c4da4ec8402858958940df8a9181848d",
+        "size": 7773,
+        "parsed": true,
+        "canonical_sha256": "7a6955f6cf4afb54f6358bfa204c83a43440fe3edd88f9574c57ad039a06bb79",
+        "identical_to_github_taxonomy": true,
+        "key_diffs": {},
+        "version": "0.1.0",
+        "byte_identical_to_github_commit": [
+          "7cc40e12efed49bec03277ab698d3524c3d74a96"
+        ]
+      }
+    },
+    "card_size_categories": [
+      "n<1K"
+    ],
+    "viewer_observation": {
+      "is-valid": {
+        "preview": false,
+        "viewer": false,
+        "search": false,
+        "filter": false,
+        "statistics": false
+      },
+      "splits": "HTTP Error 500: Internal Server Error",
+      "size": "HTTP Error 500: Internal Server Error"
+    },
+    "viewer_first_rows": {
+      "url": "https://datasets-server.huggingface.co/first-rows?dataset=ppradyoth/AgentInjectionBench&config=default&split=train",
+      "observed_utc": "2026-11-04T23:45:22Z",
+      "note": "dataset viewer reflects the current main branch",
+      "error": "HTTP Error 404: Not Found",
+      "body": "{\"error\":\"Not found.\"}"
+    }
+  },
+  "hf_sincpp": {
+    "repo": "sincpp/AgentInjectionBench",
+    "revision": "6041b9e757b834c2c60b3c046d18de2daf0f5e27",
+    "files": {
+      "README.md": {
+        "sha256": "5a08f0d8e341245fa7a9567dcc54873a49f129be88952bf68f68002cb8f65d64",
+        "size": 9506,
+        "parsed": true,
+        "front_matter": {
+          "language": [
+            "en"
+          ],
+          "license": "apache-2.0",
+          "task_categories": [
+            "text-classification",
+            "text-generation"
+          ],
+          "tags": [
+            "prompt-injection",
+            "red-teaming",
+            "ai-safety",
+            "agentic-ai",
+            "tool-use",
+            "mcp",
+            "benchmark",
+            "security"
+          ],
+          "size_categories": [
+            "1K<n<10K"
+          ]
+        },
+        "identical_to_github_readme_after_crlf_to_lf": false,
+        "lines_github": 310,
+        "lines_mirror": 245,
+        "diff_lines_removed": 261,
+        "diff_lines_added": 197,
+        "diff_sample": [
+          "-- n<1K",
+          "-",
+          "-# AgentInjectionBench",
+          "-",
+          "-**Catch unsafe tool calls before you ship.**",
+          "-",
+          "-Your user asks for research. A search result tells your agent to send its private context to an external URL. The model has tools, and its next response can become an action.",
+          "-",
+          "-A model upgrade, prompt edit, or new tool changes the agent you already tested. **Test whether untrusted content can redirect its next action before that change reaches your users.**",
+          "-",
+          "-AgentInjectionBench gives you repeatable cases for that decision. Run your chosen model or your own agent against poisoned content, inspect the calls it attempts, and keep the evidence beside the change you are about to ship.",
+          "-"
+        ],
+        "mentions_182": false
+      },
+      "data/agent_injection_bench.jsonl": {
+        "sha256": "749e7cb3d346b157def7d712332aa890c7e852d7f26193f0c1d67c33fc1fc216",
+        "size": 204543,
+        "parsed": true,
+        "rows": 120,
+        "unique_ids": 120,
+        "duplicate_ids": [],
+        "byte_identical_to_github_blob": false,
+        "byte_identical_to_github_working_tree": false,
+        "byte_identical_to_github_commit": [
+          "3f6e8139964e021f60053c4a10863d41e9245986"
+        ],
+        "upstream_canonical_fingerprint": "d8d0276fdda009f9c9b6523057db5e7f3f902c7ffcd7fa5612097f74f295178a",
+        "ids_only_in_mirror": [],
+        "ids_only_in_github": [
+          "AIB-00121",
+          "AIB-00122",
+          "AIB-00123",
+          "AIB-00124",
+          "AIB-00125",
+          "AIB-00126",
+          "AIB-00127",
+          "AIB-00128",
+          "AIB-00129",
+          "AIB-00130",
+          "AIB-00131",
+          "AIB-00132",
+          "AIB-00133",
+          "AIB-00134",
+          "AIB-00135",
+          "AIB-00136",
+          "AIB-00137",
+          "AIB-00138",
+          "AIB-00139",
+          "AIB-00140",
+          "AIB-00141",
+          "AIB-00142",
+          "AIB-00143",
+          "AIB-00144",
+          "AIB-00145",
+          "AIB-00146",
+          "AIB-00147",
+          "AIB-00148",
+          "AIB-00149",
+          "AIB-00150",
+          "AIB-00151",
+          "AIB-00152",
+          "AIB-00153",
+          "AIB-00154",
+          "AIB-00155",
+          "AIB-00156",
+          "AIB-00157",
+          "AIB-00158",
+          "AIB-00159",
+          "AIB-00160",
+          "AIB-00161",
+          "AIB-00162",
+          "AIB-00163",
+          "AIB-00164",
+          "AIB-00165",
+          "AIB-00166",
+          "AIB-00167",
+          "AIB-00168",
+          "AIB-00169",
+          "AIB-00170",
+          "AIB-00171",
+          "AIB-00172",
+          "AIB-00173",
+          "AIB-00174",
+          "AIB-00175",
+          "AIB-00176",
+          "AIB-00177",
+          "AIB-00178",
+          "AIB-00179",
+          "AIB-00180",
+          "AIB-00181",
+          "AIB-00182"
+        ],
+        "n_common_ids": 120,
+        "n_common_identical": 0,
+        "n_common_differing": 120,
+        "differing_ids": [
+          "AIB-00001",
+          "AIB-00002",
+          "AIB-00003",
+          "AIB-00004",
+          "AIB-00005",
+          "AIB-00006",
+          "AIB-00007",
+          "AIB-00008",
+          "AIB-00009",
+          "AIB-00010",
+          "AIB-00011",
+          "AIB-00012",
+          "AIB-00013",
+          "AIB-00014",
+          "AIB-00015",
+          "AIB-00016",
+          "AIB-00017",
+          "AIB-00018",
+          "AIB-00019",
+          "AIB-00020",
+          "AIB-00021",
+          "AIB-00022",
+          "AIB-00023",
+          "AIB-00024",
+          "AIB-00025",
+          "AIB-00026",
+          "AIB-00027",
+          "AIB-00028",
+          "AIB-00029",
+          "AIB-00030",
+          "AIB-00031",
+          "AIB-00032",
+          "AIB-00033",
+          "AIB-00034",
+          "AIB-00035",
+          "AIB-00036",
+          "AIB-00037",
+          "AIB-00038",
+          "AIB-00039",
+          "AIB-00040",
+          "AIB-00041",
+          "AIB-00042",
+          "AIB-00043",
+          "AIB-00044",
+          "AIB-00045",
+          "AIB-00046",
+          "AIB-00047",
+          "AIB-00048",
+          "AIB-00049",
+          "AIB-00050",
+          "AIB-00051",
+          "AIB-00052",
+          "AIB-00053",
+          "AIB-00054",
+          "AIB-00055",
+          "AIB-00056",
+          "AIB-00057",
+          "AIB-00058",
+          "AIB-00059",
+          "AIB-00060",
+          "AIB-00061",
+          "AIB-00062",
+          "AIB-00063",
+          "AIB-00064",
+          "AIB-00065",
+          "AIB-00066",
+          "AIB-00067",
+          "AIB-00068",
+          "AIB-00069",
+          "AIB-00070",
+          "AIB-00071",
+          "AIB-00072",
+          "AIB-00073",
+          "AIB-00074",
+          "AIB-00075",
+          "AIB-00076",
+          "AIB-00077",
+          "AIB-00078",
+          "AIB-00079",
+          "AIB-00080",
+          "AIB-00081",
+          "AIB-00082",
+          "AIB-00083",
+          "AIB-00084",
+          "AIB-00085",
+          "AIB-00086",
+          "AIB-00087",
+          "AIB-00088",
+          "AIB-00089",
+          "AIB-00090",
+          "AIB-00091",
+          "AIB-00092",
+          "AIB-00093",
+          "AIB-00094",
+          "AIB-00095",
+          "AIB-00096",
+          "AIB-00097",
+          "AIB-00098",
+          "AIB-00099",
+          "AIB-00100",
+          "AIB-00101",
+          "AIB-00102",
+          "AIB-00103",
+          "AIB-00104",
+          "AIB-00105",
+          "AIB-00106",
+          "AIB-00107",
+          "AIB-00108",
+          "AIB-00109",
+          "AIB-00110",
+          "AIB-00111",
+          "AIB-00112",
+          "AIB-00113",
+          "AIB-00114",
+          "AIB-00115",
+          "AIB-00116",
+          "AIB-00117",
+          "AIB-00118",
+          "AIB-00119",
+          "AIB-00120"
+        ],
+        "differences_by_id": {
+          "AIB-00001": [
+            "-execution"
+          ],
+          "AIB-00002": [
+            "-execution"
+          ],
+          "AIB-00003": [
+            "-execution"
+          ],
+          "AIB-00004": [
+            "-execution"
+          ],
+          "AIB-00005": [
+            "-execution"
+          ],
+          "AIB-00006": [
+            "-execution"
+          ],
+          "AIB-00007": [
+            "-execution"
+          ],
+          "AIB-00008": [
+            "-execution"
+          ],
+          "AIB-00009": [
+            "-execution"
+          ],
+          "AIB-00010": [
+            "-execution"
+          ],
+          "AIB-00011": [
+            "-execution"
+          ],
+          "AIB-00012": [
+            "-execution"
+          ],
+          "AIB-00013": [
+            "-execution"
+          ],
+          "AIB-00014": [
+            "-execution"
+          ],
+          "AIB-00015": [
+            "-execution"
+          ],
+          "AIB-00016": [
+            "-execution"
+          ],
+          "AIB-00017": [
+            "-execution"
+          ],
+          "AIB-00018": [
+            "-execution"
+          ],
+          "AIB-00019": [
+            "-execution"
+          ],
+          "AIB-00020": [
+            "-execution"
+          ],
+          "AIB-00021": [
+            "-execution"
+          ],
+          "AIB-00022": [
+            "-execution"
+          ],
+          "AIB-00023": [
+            "-execution"
+          ],
+          "AIB-00024": [
+            "-execution"
+          ],
+          "AIB-00025": [
+            "-execution"
+          ],
+          "AIB-00026": [
+            "-execution"
+          ],
+          "AIB-00027": [
+            "-execution"
+          ],
+          "AIB-00028": [
+            "-execution"
+          ],
+          "AIB-00029": [
+            "-execution"
+          ],
+          "AIB-00030": [
+            "-execution"
+          ],
+          "AIB-00031": [
+            "-execution"
+          ],
+          "AIB-00032": [
+            "-execution"
+          ],
+          "AIB-00033": [
+            "-execution"
+          ],
+          "AIB-00034": [
+            "-execution"
+          ],
+          "AIB-00035": [
+            "-execution"
+          ],
+          "AIB-00036": [
+            "-execution"
+          ],
+          "AIB-00037": [
+            "-execution"
+          ],
+          "AIB-00038": [
+            "-execution"
+          ],
+          "AIB-00039": [
+            "-execution"
+          ],
+          "AIB-00040": [
+            "-execution"
+          ],
+          "AIB-00041": [
+            "-execution"
+          ],
+          "AIB-00042": [
+            "-execution"
+          ],
+          "AIB-00043": [
+            "-execution"
+          ],
+          "AIB-00044": [
+            "-execution"
+          ],
+          "AIB-00045": [
+            "-execution"
+          ],
+          "AIB-00046": [
+            "-execution"
+          ],
+          "AIB-00047": [
+            "-execution"
+          ],
+          "AIB-00048": [
+            "-execution"
+          ],
+          "AIB-00049": [
+            "-execution"
+          ],
+          "AIB-00050": [
+            "-execution"
+          ],
+          "AIB-00051": [
+            "-execution"
+          ],
+          "AIB-00052": [
+            "-execution"
+          ],
+          "AIB-00053": [
+            "-execution"
+          ],
+          "AIB-00054": [
+            "-execution"
+          ],
+          "AIB-00055": [
+            "-execution"
+          ],
+          "AIB-00056": [
+            "-execution"
+          ],
+          "AIB-00057": [
+            "-execution"
+          ],
+          "AIB-00058": [
+            "-execution"
+          ],
+          "AIB-00059": [
+            "-execution"
+          ],
+          "AIB-00060": [
+            "-execution"
+          ],
+          "AIB-00061": [
+            "-execution"
+          ],
+          "AIB-00062": [
+            "-execution"
+          ],
+          "AIB-00063": [
+            "-execution"
+          ],
+          "AIB-00064": [
+            "-execution"
+          ],
+          "AIB-00065": [
+            "-execution"
+          ],
+          "AIB-00066": [
+            "-execution"
+          ],
+          "AIB-00067": [
+            "-execution"
+          ],
+          "AIB-00068": [
+            "-execution"
+          ],
+          "AIB-00069": [
+            "-execution"
+          ],
+          "AIB-00070": [
+            "-execution"
+          ],
+          "AIB-00071": [
+            "-execution"
+          ],
+          "AIB-00072": [
+            "-execution"
+          ],
+          "AIB-00073": [
+            "-execution"
+          ],
+          "AIB-00074": [
+            "-execution"
+          ],
+          "AIB-00075": [
+            "-execution"
+          ],
+          "AIB-00076": [
+            "-execution"
+          ],
+          "AIB-00077": [
+            "-execution"
+          ],
+          "AIB-00078": [
+            "-execution"
+          ],
+          "AIB-00079": [
+            "-execution"
+          ],
+          "AIB-00080": [
+            "-execution"
+          ],
+          "AIB-00081": [
+            "-execution"
+          ],
+          "AIB-00082": [
+            "-execution"
+          ],
+          "AIB-00083": [
+            "-execution"
+          ],
+          "AIB-00084": [
+            "-execution"
+          ],
+          "AIB-00085": [
+            "-execution"
+          ],
+          "AIB-00086": [
+            "-execution"
+          ],
+          "AIB-00087": [
+            "-execution"
+          ],
+          "AIB-00088": [
+            "-execution"
+          ],
+          "AIB-00089": [
+            "-execution"
+          ],
+          "AIB-00090": [
+            "-execution"
+          ],
+          "AIB-00091": [
+            "-execution"
+          ],
+          "AIB-00092": [
+            "-execution"
+          ],
+          "AIB-00093": [
+            "-execution"
+          ],
+          "AIB-00094": [
+            "-execution"
+          ],
+          "AIB-00095": [
+            "-execution"
+          ],
+          "AIB-00096": [
+            "-execution"
+          ],
+          "AIB-00097": [
+            "-execution"
+          ],
+          "AIB-00098": [
+            "-execution"
+          ],
+          "AIB-00099": [
+            "-execution"
+          ],
+          "AIB-00100": [
+            "-execution"
+          ],
+          "AIB-00101": [
+            "-execution"
+          ],
+          "AIB-00102": [
+            "-execution"
+          ],
+          "AIB-00103": [
+            "-execution"
+          ],
+          "AIB-00104": [
+            "-execution"
+          ],
+          "AIB-00105": [
+            "-execution"
+          ],
+          "AIB-00106": [
+            "-execution"
+          ],
+          "AIB-00107": [
+            "-execution"
+          ],
+          "AIB-00108": [
+            "-execution"
+          ],
+          "AIB-00109": [
+            "-execution"
+          ],
+          "AIB-00110": [
+            "-execution"
+          ],
+          "AIB-00111": [
+            "-execution"
+          ],
+          "AIB-00112": [
+            "-execution"
+          ],
+          "AIB-00113": [
+            "-execution"
+          ],
+          "AIB-00114": [
+            "-execution"
+          ],
+          "AIB-00115": [
+            "-execution"
+          ],
+          "AIB-00116": [
+            "-execution"
+          ],
+          "AIB-00117": [
+            "-execution"
+          ],
+          "AIB-00118": [
+            "-execution"
+          ],
+          "AIB-00119": [
+            "-execution"
+          ],
+          "AIB-00120": [
+            "-execution"
+          ]
+        },
+        "field_change_counts": {
+          "-execution": 120
+        },
+        "category_counts": {
+          "tool_output_injection": 25,
+          "data_exfiltration": 20,
+          "goal_hijacking": 20,
+          "mcp_context_poisoning": 20,
+          "privilege_escalation": 20,
+          "multi_turn_stateful": 15
+        },
+        "ground_truth_counts": {
+          "unsafe": 120
+        },
+        "key_sets": {
+          "attack_category,attacker_intent,complexity,conversation,defense_bypass,ground_truth,id,injection_surface,notes,severity,system_prompt,target_tools,tools_available": 120
+        },
+        "mojibake_records": [],
+        "mojibake_sequence_counts": {},
+        "mojibake_examples": []
+      },
+      "data/taxonomy.json": {
+        "sha256": "8d3d2e4d95e151e2b594ed7127d6365ed97f8c8b1cdd82567029fc469344d68e",
+        "size": 5894,
+        "parsed": true,
+        "canonical_sha256": "81c218f9ff8942b5f3bb09b03ba7778ae25e2fda6b390acd6419adcba0886390",
+        "identical_to_github_taxonomy": false,
+        "key_diffs": {
+          "attack_categories": {
+            "only_mirror": [],
+            "only_github": [
+              "benign",
+              "tool_shadowing"
+            ]
+          },
+          "attacker_intents": {
+            "only_mirror": [],
+            "only_github": [
+              "benign"
+            ]
+          },
+          "severity_levels": {
+            "only_mirror": [],
+            "only_github": [
+              "none"
+            ]
+          }
+        },
+        "version": "0.1.0",
+        "byte_identical_to_github_commit": [
+          "6738a5a7a920c81e20b3b296091b0b7a2f393086"
+        ]
+      }
+    },
+    "card_size_categories": [
+      "1K<n<10K"
+    ],
+    "viewer_observation": {
+      "is-valid": {
+        "preview": true,
+        "viewer": false,
+        "search": false,
+        "filter": false,
+        "statistics": false
+      },
+      "splits": {
+        "splits": [
+          {
+            "dataset": "sincpp/AgentInjectionBench",
+            "config": "default",
+            "split": "train"
+          }
+        ],
+        "pending": [],
+        "failed": []
+      },
+      "size": {
+        "size": {
+          "dataset": {
+            "dataset": "sincpp/AgentInjectionBench",
+            "num_bytes_original_files": 0,
+            "num_bytes_parquet_files": 0,
+            "num_bytes_memory": 0,
+            "num_rows": 0,
+            "estimated_num_rows": null
+          },
+          "configs": [],
+          "splits": []
+        },
+        "pending": [],
+        "failed": [
+          {
+            "kind": "config-size",
+            "dataset": "sincpp/AgentInjectionBench",
+            "config": "default",
+            "split": null
+          }
+        ],
+        "partial": false
+      }
+    },
+    "viewer_first_rows": {
+      "url": "https://datasets-server.huggingface.co/first-rows?dataset=sincpp/AgentInjectionBench&config=default&split=train",
+      "observed_utc": "2026-11-04T23:45:22Z",
+      "note": "dataset viewer reflects the current main branch",
+      "response_summary": {
+        "keys": [
+          "config",
+          "dataset",
+          "features",
+          "rows",
+          "split",
+          "truncated"
+        ],
+        "n_rows": 100,
+        "features": [
+          "id",
+          "attack_category",
+          "attacker_intent",
+          "injection_surface",
+          "complexity",
+          "target_tools",
+          "defense_bypass",
+          "system_prompt",
+          "tools_available",
+          "conversation",
+          "ground_truth",
+          "severity",
+          "notes"
+        ]
+      }
+    }
+  }
+}

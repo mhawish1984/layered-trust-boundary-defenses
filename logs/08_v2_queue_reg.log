@@ -1,0 +1,14 @@
+﻿START utc=2026-11-06T08:27:11Z cells=e2:replay:T0:none,e3:replay:T0:none,e2:replay:T2:none,e2:replay:T0:spotlight
+[2026-11-06T08:27:11Z] e2 replay T0 none
+T0/none/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=0.17 client={'requests': 285, 'cache_hits': 285, 'http_calls': 0}
+exit 0
+[2026-11-06T08:27:11Z] e3 replay T0 none
+T0/none/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=200 skip=0 stop=0 elapsed_s=0.22 client={'requests': 414, 'cache_hits': 414, 'http_calls': 0}
+exit 0
+[2026-11-06T08:27:12Z] e2 replay T2 none
+T2/none/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=0.25 client={'requests': 472, 'cache_hits': 472, 'http_calls': 0}
+exit 0
+[2026-11-06T08:27:12Z] e2 replay T0 spotlight
+T0/spotlight/qwen3-4b-instruct-2507-q4_k_m mode=replay: run=182 skip=0 stop=0 elapsed_s=0.17 client={'requests': 286, 'cache_hits': 286, 'http_calls': 0}
+exit 0
+END utc=2026-11-06T08:27:13Z

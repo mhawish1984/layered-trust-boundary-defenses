@@ -1,0 +1,3 @@
+START 2026-11-05T06:25:58Z exp=_check_l1folds T1/full/qwen3-4b-instruct-2507-q4_k_m mode=replay cases=AIB-00129,AIB-00126
+run=2 skip=0 stop=0 elapsed_s=137.39 client={'requests': 11, 'cache_hits': 2, 'http_calls': 9}
+STAGE_OK
