@@ -40,10 +40,10 @@ with fourteen dated amendments appended); `DEVIATIONS.md` lists every departure 
 
 - **Episode traces and outcomes** of every cell under both runtime versions (amendment A10), the **request cache** that
   lets a rerun reproduce every model output without a model, and the **fine-tuned L1 detector folds** (DeBERTa-v3-base,
-  five folds, fp16): in the data deposit on Zenodo (see `CITATION.cff`). The folds can also be retrained with
+  five folds, fp16): in the data deposit on Zenodo, https://doi.org/10.5281/zenodo.24252943. The folds can also be retrained with
   `scripts/05_e1_detectors.py train-folds` (seed and folds as registered); GPU training need not reproduce the weights
   bit for bit.
-- **The supplementary tables** of the paper: in the paper's supplementary deposit (Zenodo).
+- **The supplementary tables** of the paper: in the same Zenodo deposit, https://doi.org/10.5281/zenodo.24252943.
 - **The manuscript** is not included while the paper is under review.
 - **The benchmark itself** is not redistributed here: `scripts/01_intake.py` reads a clone of
   https://github.com/ppradyoth/AgentInjectionBench at commit `540669a836e98063278fb0586e5e178818a20d88` (Apache-2.0)

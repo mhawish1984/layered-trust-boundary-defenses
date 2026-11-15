@@ -9,6 +9,11 @@ authors:
     given-names: Bashar S.
     affiliation: "College of Information Technology, Amman Arab University, Amman 11953, Jordan"
 version: "1"
+doi: "10.5281/zenodo.24252943"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24252943"
+    description: "Data deposit on Zenodo: traces, request cache, detector weights, supplementary tables"
 date-released: "2026-11-05"
 license: MIT
 repository-code: "https://github.com/mhawish1984/layered-trust-boundary-defenses"
