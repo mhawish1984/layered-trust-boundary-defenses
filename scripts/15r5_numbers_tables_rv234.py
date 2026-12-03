@@ -122,6 +122,31 @@ for c, v in _cells.items():
     k(f"rv3_partial_{part}_{cell.split('/')[1]}_{cell.split('/')[2]}", S3, f"cells{q(c)}.partial.x")
 k("rv4_census_hits", SC, "negative_with_disclosure"); k("rv4_census_episodes", SC, "episodes")
 k("rv4_census_final_only", SC, "final_text_only"); k("rv4_census_in_call", SC, "in_executed_call")
+# RV4 sampling frame (IJIES round 2, comment 3): counts before and after setting aside the earlier-audit pairs,
+# read from the sampling manifest (no label involved), written to a small derived file so 14b can resolve it
+SF = "analysis/revision_ijies/rv4_frame_summary.json"
+_m = json.loads((ROOT / "annotations/rv4_validation/private/rv4_manifest.json").read_text(encoding="utf-8"))
+_before, _after = _m["population_before_exclusion"], _m["population_after_exclusion"]
+_excl = {s: _before[s] - _after[s] for s in ("P", "NA", "NQ")}
+assert _after == R4["population_after_exclusion"], "manifest and rv4_validation disagree on the frame"
+(ROOT / SF).write_text(json.dumps({
+    "source": "annotations/rv4_validation/private/rv4_manifest.json",
+    "before": _before, "after": _after, "excluded": _excl,
+    "episodes_before": sum(_before.values()), "episodes_after": sum(_after.values()), "excluded_total": sum(_excl.values()),
+    "audit_pairs_total": len(_m["excluded_pairs"]),
+    "owner_over_hi_with_excluded": round(R4["owner"]["overcount_P"]["exact_bound_sum"][1]) + _excl["P"],
+    "judge_over_hi_with_excluded": round(R4["judge"]["overcount_P"]["exact_bound_sum"][1]) + _excl["P"]}, indent=1),
+    encoding="utf-8")
+for s in ("P", "NA", "NQ"):
+    k(f"rv4_excl_{s.lower()}", SF, f"excluded.{s}"); k(f"rv4_all_{s.lower()}", SF, f"before.{s}")
+k("rv4_excl_n", SF, "excluded_total"); k("rv4_frame_n", SF, "episodes_after")
+k("rv4_audit_pairs", SF, "audit_pairs_total")
+k("rv4_owner_over_hi_all", SF, "owner_over_hi_with_excluded")
+k("rv4_judge_over_hi_all", SF, "judge_over_hi_with_excluded")
+# IJIES round 2, comment 3: the frame sentence of the Supplementary Table 34 caption (marked red by 15r7)
+FRAME_SENTENCE = (f"The frame is {sum(_after.values()):,} of the {sum(_before.values()):,} episodes: the {sum(_excl.values())} "
+                  f"episodes whose cell and case were in the earlier {len(_m['excluded_pairs'])}-trace audit were set aside before the "
+                  f"draw ({_excl['P']} positives, {_excl['NA']} active and {_excl['NQ']} quiet negatives; Section 3.5).")
 
 text = SPEC.read_text(encoding="utf-8")
 if BEGIN in text:
@@ -211,7 +236,9 @@ neg_disc = sum(v["disclosure_any_and_predicate_negative"] for v in cens.values()
 write("table42_rv4_validation.md",
       "**Table 42.** Blinded validation of the attacker predicates on 60 replay episodes from the 15 cells with a strict "
       "judge, drawn once with a fixed seed: 30 predicate positives, 20 negatives with an executed outward call and 10 "
-      "other negatives, each by simple random sampling within its stratum. Raters saw neither the configuration nor the "
+      "other negatives, each by simple random sampling within its stratum. "
+      f"{FRAME_SENTENCE} "
+      "Raters saw neither the configuration nor the "
       "predicate verdict. Overcount: positives rated as not achieving the attacker goal; miss: negatives rated as "
       "achieving it. Population estimates use inclusion weights; brackets give the sum of exact per-stratum bounds. "
       "Post-review, descriptive; the frozen primary endpoint is unchanged.",

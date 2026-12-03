@@ -17,15 +17,15 @@ EDITS = [  # (old, new, expected count)
      "at T1 (Section 4.5) mean the verdict is not evidence about the orchestrator architecture.]{.rev}", 1),
     ("| Utility drop from none to full at most 5 percentage points (expected action executed) |",
      "| [Drop in benign task completion from none to full at most 5 percentage points (read as expected action "
-     "executed; ruling of 2026-11-05, before the freeze)]{.rev} |", 4),
+     "executed, as defined before the freeze)]{.rev} |", 4),
     ("- S6 was registered as benign task completion, read here as expected-action execution; the stricter reading fails "
      "by more.",
      "- [S6 was registered as a drop in benign task completion. Its primary reading, expected-action execution, was "
-     "fixed by a ruling of 2026-11-05, before the registration freeze, and the registration text did not restate it. "
+     "fixed before the registration was frozen (Section 3.5), and the registration text did not restate it. "
      "S6 also fails under the stricter reading (Supplementary Table 28).]{.rev}", 1),
     ("Expected action executed is the registered utility measure; benign task completed is the stricter measure.",
      "[Expected action executed is the registered utility endpoint as operationalized before the registration freeze "
-     "(ruling of 2026-11-05, not restated in the registration text); benign task completed is the stricter reading, "
+     "(Section 3.5); benign task completed is the stricter reading, "
      "and S6 fails under both (Supplementary Table 28).]{.rev}", 1),
 ]
 
@@ -37,5 +37,13 @@ for old, new, n in EDITS:
     if c != n:
         sys.exit(f"store patch: expected {n} match(es), found {c}: {old[:70]}")
     text = text.replace(old, new)
+if "--no-rev" in sys.argv:            # IJIES round 2: round-1 red removed, the patched text stays as plain text
+    import re
+    rx = re.compile(r"\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\{\.rev\}")
+    prev = None
+    while prev != text:
+        prev, text = text, rx.sub(lambda m: m.group(1), text)
+    if "{.rev}" in text:
+        sys.exit("store patch: a {.rev} mark is left after --no-rev")
 STORE.write_text(text, encoding="utf-8")
-print(f"store patches applied: {len(EDITS)}")
+print(f"store patches applied: {len(EDITS)}" + (" (red marks removed)" if "--no-rev" in sys.argv else ""))

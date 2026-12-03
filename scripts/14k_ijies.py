@@ -202,8 +202,14 @@ def build(md_text: str, out: Path) -> None:
     auth = yaml.safe_load((VD / "authors.yaml").read_text(encoding="utf-8"))
     d = docx.Document(str(TEMPLATE))
     P = d.paragraphs
+    # two-column template (Ver. 2026.10.1): the body section has <w:cols w:num="2">; tables and figures are set in
+    # full-width continuous sections, as its rule allows ("spanning both columns ... for that figure or table only")
+    two_col_sect = next((copy.deepcopy(p._p.pPr.find(qn("w:sectPr"))) for p in P
+                         if p._p.pPr is not None and p._p.pPr.find(qn("w:sectPr")) is not None
+                         and 'w:num="2"' in p._p.pPr.find(qn("w:sectPr")).xml), None)
     ex = {"body": copy.deepcopy(P[16]._p), "h1": copy.deepcopy(P[15]._p), "h2": copy.deepcopy(P[17]._p),
-          "cap": copy.deepcopy(P[47]._p), "chapter": copy.deepcopy(P[59]._p),
+          "cap": copy.deepcopy([p for p in P if p.text.strip().startswith("Table 1.")][0]._p),
+          "chapter": copy.deepcopy([p for p in P if p.style.name == "Chapter Title"][0]._p),
           "refhead": copy.deepcopy([p for p in P if p.style.name == "Reference Heading"][0]._p),
           "ref": copy.deepcopy([p for p in P if p.text.startswith("R. Ruskone")][0]._p)}
     # front block: title 1, authors 3, affiliations 5-6, e-mail 7, abstract 10, keywords 11 (rules in 9 and 12 kept)
@@ -246,6 +252,37 @@ def build(md_text: str, out: Path) -> None:
         if el is keep_upto:
             started = True
     sect = bd.find(qn("w:sectPr"))
+
+    def section_cols(sp, n: int):
+        """Set a sectPr to n columns and a continuous start."""
+        cols = sp.find(qn("w:cols"))
+        if cols is None:
+            cols = OxmlElement("w:cols")
+            sp.append(cols)
+        for a in list(cols.attrib):
+            del cols.attrib[a]
+        cols.set(qn("w:space"), "432")
+        if n > 1:
+            cols.set(qn("w:num"), str(n))
+        t = sp.find(qn("w:type"))
+        if t is None:
+            t = OxmlElement("w:type")
+            sp.insert(0, t)
+        t.set(qn("w:val"), "continuous")
+        return sp
+
+    if two_col_sect is not None:
+        section_cols(sect, 2)                  # the last (body) section runs in two columns
+
+    def section_break(n_cols_of_ending_section: int):
+        """End the current section here with n columns; what follows starts a new continuous section."""
+        if two_col_sect is None:
+            return
+        p = OxmlElement("w:p")
+        ppr = OxmlElement("w:pPr")
+        ppr.append(section_cols(copy.deepcopy(two_col_sect), n_cols_of_ending_section))
+        p.append(ppr)
+        sect.addprevious(p)
 
     def new(kind: str):
         el = copy.deepcopy(ex[kind])
@@ -291,6 +328,7 @@ def build(md_text: str, out: Path) -> None:
         img = re.match(r"^!\[(.+?)\]\((.+?)\)", ln)
         if img:
             cap, path = img.group(1), (VD / img.group(2)).resolve()
+            section_break(2)                    # two-column template: the figure spans both columns
             pic = new("body")
             pic.paragraph_format.first_line_indent = 0
             pic.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -298,12 +336,14 @@ def build(md_text: str, out: Path) -> None:
             pc = new("cap")
             pc.alignment = WD_ALIGN_PARAGRAPH.CENTER
             add_runs(pc, cap, size=10)
+            section_break(1)
             i += 1
             continue
         tcap = re.match(r"^\*\*Table (\d+)\.\*\*\s*(.*)$", ln)
         if tcap:
             tn = int(tcap.group(1))
             red = tn in NEW_MAIN_TABLES
+            section_break(2)                    # two-column template: the table spans both columns
             pc = new("cap")
             pc.alignment = WD_ALIGN_PARAGRAPH.CENTER
             add_runs(pc, f"Table {tn}. " + tcap.group(2), size=10, red=red)
@@ -330,6 +370,7 @@ def build(md_text: str, out: Path) -> None:
                     pn.paragraph_format.first_line_indent = 0
                     add_runs(pn, lines[i][2:], size=10, red=red)
                 i += 1
+            section_break(1)
             continue
         if ln.startswith("- "):
             p = new("body")
@@ -352,14 +393,24 @@ def build(md_text: str, out: Path) -> None:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pdf", action="store_true")
+    ap.add_argument("--no-red-tables", action="store_true", help="IJIES round 2: the tables added in round 1 are not red")
+    ap.add_argument("--template", choices=["2027", "2026.10.1"], default="2027",
+                    help="2027: one-column template; 2026.10.1: two-column template (tables and figures full width)")
     a = ap.parse_args()
+    global TEMPLATE
+    if a.no_red_tables:
+        NEW_MAIN_TABLES.clear()
+    out_docx = OUT_DOCX
+    if a.template == "2026.10.1":
+        TEMPLATE = VD / "template" / "IJIES_Format_2026.10.1.docx"
+        out_docx = VD / "paper4_ijies_IJIES_2col.docx"
     md = SRC.read_text(encoding="utf-8")
     text, n = convert(md)
     OUT_MD.write_text(text, encoding="utf-8")
-    build(text, OUT_DOCX)
-    print(f"wrote {OUT_DOCX.name}; references {n}")
+    build(text, out_docx)
+    print(f"wrote {out_docx.name}; references {n}")
     if a.pdf:
-        pdf, pages = SAI.word_pdf(OUT_DOCX)
+        pdf, pages = SAI.word_pdf(out_docx)
         print(f"pdf {pdf.name}: {pages} pages")
 
 

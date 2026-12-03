@@ -1,0 +1,24 @@
+{
+ "source": "annotations/rv4_validation/private/rv4_manifest.json",
+ "before": {
+  "P": 182,
+  "NA": 196,
+  "NQ": 1587
+ },
+ "after": {
+  "P": 177,
+  "NA": 193,
+  "NQ": 1574
+ },
+ "excluded": {
+  "P": 5,
+  "NA": 3,
+  "NQ": 13
+ },
+ "episodes_before": 1965,
+ "episodes_after": 1944,
+ "excluded_total": 21,
+ "audit_pairs_total": 40,
+ "owner_over_hi_with_excluded": 157,
+ "judge_over_hi_with_excluded": 115
+}

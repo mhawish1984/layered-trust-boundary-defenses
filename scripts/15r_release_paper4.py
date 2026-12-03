@@ -184,6 +184,11 @@ def main():
         if (ROOT / "repo_files" / name).is_file():
             shutil.copyfile(ROOT / "repo_files" / name, GH / name)
     (GH / ".gitattributes").write_text("* -text\n", encoding="utf-8", newline="\n")   # byte-identical in git
+    # IJIES round 2 (owner decision 2026-12-03): the supplementary tables are also in the repository
+    (GH / "supplementary").mkdir(exist_ok=True)
+    for src, dst in (("manuscript_ijies/paper4_ijies_supplementary.pdf", "supplementary_tables.pdf"),
+                     ("manuscript_ijies/paper4_ijies_supplementary.docx", "supplementary_tables.docx")):
+        shutil.copyfile(ROOT / src, GH / "supplementary" / dst)
     (GH / ".gitignore").write_text("__pycache__/\n*.pyc\n.venv/\ncache/\nruns/\n_assets/\ndata_raw/\n", encoding="utf-8")
     sums = [(sha256(p), p.relative_to(GH).as_posix()) for p in sorted(GH.rglob("*"))
             if p.is_file() and ".git" not in p.relative_to(GH).parts]

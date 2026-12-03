@@ -22,7 +22,8 @@ with fourteen dated amendments appended); `DEVIATIONS.md` lists every departure 
 | `scripts/` | numbered stage scripts, from intake (`01_intake.py`) to the locked analysis (`11_locked_analysis.py`), tables (`12_tables.py`) and the manuscript build (`14*`); `08_*.ps1` are the run queues that list every experiment cell; `00_check_all.py` re-runs the consistency checks |
 | `tests/` | tests for the runtime, defenses, grader, detectors and analysis (run each file with Python; no pytest) |
 | `configs/` | registered constants (`study.yaml`), models and decoding, detector prompts, tool classification (`tool_classes.yaml` and its hash) |
-| `specs/` | the runtime specification (`HARNESS_SPEC.md`) and the dated rulings on it (`HARNESS_NOTES.md`) |
+| `specs/` | the runtime specification (`HARNESS_SPEC.md`), with the corrections made to the earlier runtime version listed by specification section under Versions, and the dated rulings on it (`HARNESS_NOTES.md`) |
+| `supplementary/` | the supplementary tables of the paper (PDF and DOCX), the same files as in the data deposit |
 | `splits/` | group graph, seeded group-aware 70/15/15 partition and five cross-fitting folds, with the registered hash |
 | `data_processed/` | canonical case records and untrusted spans derived from the benchmark, the data card, and the 200 synthetic benign tasks |
 | `annotations/predicates/` | the frozen attacker-goal predicates: both blinded annotator files, the agreement, the rulings and the merged set |
@@ -40,10 +41,16 @@ with fourteen dated amendments appended); `DEVIATIONS.md` lists every departure 
 
 - **Episode traces and outcomes** of every cell under both runtime versions (amendment A10), the **request cache** that
   lets a rerun reproduce every model output without a model, and the **fine-tuned L1 detector folds** (DeBERTa-v3-base,
-  five folds, fp16): in the data deposit on Zenodo, https://doi.org/10.5281/zenodo.24252943. The folds can also be retrained with
+  five folds, fp16): in the data deposit on Zenodo, https://doi.org/10.5281/zenodo.24252942. The folds can also be retrained with
   `scripts/05_e1_detectors.py train-folds` (seed and folds as registered); GPU training need not reproduce the weights
   bit for bit.
-- **The supplementary tables** of the paper: in the same Zenodo deposit, https://doi.org/10.5281/zenodo.24252943.
+- **The supplementary tables** of the paper: in `supplementary/` and in the same Zenodo deposit.
+- **The earlier runtime version's code** (`p4-harness-v1`): not released. When the conformance audit found its eleven
+  defects (amendment A10 in `REGISTRATION.md`), the code was corrected in place and no separate copy was kept. The
+  runtime in `src/p4/` is the final version (`p4-harness-v2`), which produced every episode behind the reported rates;
+  `tests/test_harness_v2.py` holds its conformance tests. The corrections are listed by specification section in
+  `specs/HARNESS_SPEC.md` (Versions), the per-cell differences between the versions are in `analysis/v1_v2_diff.json`
+  (`scripts/10d_compare_v1_v2.py`), and the earlier version's episode traces are in the data deposit.
 - **The manuscript** is not included while the paper is under review.
 - **The benchmark itself** is not redistributed here: `scripts/01_intake.py` reads a clone of
   https://github.com/ppradyoth/AgentInjectionBench at commit `540669a836e98063278fb0586e5e178818a20d88` (Apache-2.0)
